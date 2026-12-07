@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Service Quote Calculator — Interactive Widget (DEMO)</title>
+  <style>
+    :root {
+      --bg: #f6f7f5;
+      --surface: #ffffff;
+      --surface-alt: #f0f2ee;
+      --ink: #161b18;
+      --muted: #526058;
+      --line: #d8dfd9;
+      --accent: #14532d;
+      --accent-hover: #0f3f22;
+      --accent-soft: #e7f3eb;
+      --warn-bg: #fef3c7;
+      --warn-ink: #78350f;
+      --radius: 12px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      padding: 20px 14px 48px;
+    }
+
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .demo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--warn-bg);
+      color: var(--warn-ink);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+
+    .lang-group {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    h1 {
+      font-size: clamp(1.45rem, 2.8vw, 2.05rem);
+      line-height: 1.2;
+      margin: 0 0 6px;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 0.96rem;
+      max-width: 66ch;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.95fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    @media (max-width: 780px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+
+    .section-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+
+    .item-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .item-row {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 12px;
+      align-items: center;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--surface);
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .item-row.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .item-row input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .item-title {
+      font-weight: 600;
+      font-size: 0.95rem;
+      display: block;
+    }
+
+    .item-meta {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .qty-box {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .qty-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .qty-input {
+      width: 52px;
+      height: 28px;
+      text-align: center;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      font-family: var(--mono);
+      font-size: 0.9rem;
+    }
+
+    .controls-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    @media (max-width: 520px) {
+      .controls-grid { grid-template-columns: 1fr; }
+      .item-row { grid-template-columns: auto 1fr; }
+      .qty-box { grid-column: 2; justify-self: start; }
+    }
+
+    label.field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    select {
+      height: 36px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 0 8px;
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 0.9rem;
+    }
+
+    .summary-card {
+      position: sticky;
+      top: 16px;
+    }
+
+    .line-items {
+      margin: 0 0 14px;
+      padding: 0;
+      list-style: none;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 10px;
+      min-height: 54px;
+    }
+
+    .line-items li {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.88rem;
+      padding: 4px 0;
+    }
+
+    .line-items .empty {
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .totals {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+    }
+
+    .totals-row {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .totals-row.grand {
+      margin-top: 6px;
+      padding-top: 10px;
+      border-top: 2px solid var(--ink);
+      font-size: 1.18rem;
+      font-weight: 700;
+    }
+
+    .num { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 9px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-primary:hover { background: var(--accent-hover); }
+
+    .btn-secondary {
+      background: var(--surface-alt);
+      color: var(--ink);
+      border-color: var(--line);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .status {
+      margin-top: 10px;
+      font-size: 0.83rem;
+      color: var(--accent);
+      min-height: 1.2em;
+      font-weight: 600;
+    }
+
+    .footnote {
+      margin-top: 16px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <span class="demo-badge" id="demoBadge">INTERACTIVE DEMO · ZERO BACKEND</span>
+      <div class="lang-group" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="ua" aria-pressed="true">UA</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+      </div>
+    </div>
+
+    <h1 id="pageTitle">Калькулятор вартості послуг (Інтерактивне демо)</h1>
+    <p class="subtitle" id="pageSubtitle">
+      Приклад легкого мобільного HTML5/JS-віджета для сайту малого бізнесу: клієнт обирає послуги, миттєво бачить кошторис і може скопіювати заявку або завантажити Excel-сумісний CSV.
+    </p>
+
+    <div class="grid">
+      <section class="card" aria-labelledby="itemsHeading">
+        <h2 class="section-label" id="itemsHeading">1. Оберіть послуги та обсяг</h2>
+        <div class="item-list" id="itemList"></div>
+
+        <div class="controls-grid">
+          <label class="field">
+            <span id="lblCurrency">Валюта</span>
+            <select id="currencySelect">
+              <option value="UAH">UAH (₴)</option>
+              <option value="EUR">EUR (€)</option>
+              <option value="USD">USD ($)</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span id="lblUrgency">Терміновість</span>
+            <select id="urgencySelect">
+              <option value="1" data-i18n="urg_std">Стандарт (48 год · 1.0×)</option>
+              <option value="1.25" data-i18n="urg_fast">Експрес (24 год · +25%)</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span id="lblDiscount">Знижка</span>
+            <select id="discountSelect">
+              <option value="0">0%</option>
+              <option value="5">5%</option>
+              <option value="10">10%</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <aside class="card summary-card" aria-labelledby="summaryHeading">
+        <h2 class="section-label" id="summaryHeading">2. Попередній кошторис</h2>
+        <ul class="line-items" id="lineItems"></ul>
+
+        <div class="totals">
+          <div class="totals-row">
+            <span id="lblSubtotal">Базова сума</span>
+            <span class="num" id="valSubtotal">0.00</span>
+          </div>
+          <div class="totals-row">
+            <span id="lblUrgencyFee">Надбавка за терміновість</span>
+            <span class="num" id="valUrgencyFee">0.00</span>
+          </div>
+          <div class="totals-row">
+            <span id="lblDiscountAmt">Знижка</span>
+            <span class="num" id="valDiscountAmt">0.00</span>
+          </div>
+          <div class="totals-row grand">
+            <span id="lblTotal">Разом</span>
+            <span class="num" id="valTotal">0.00</span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="copyBtn">Скопіювати кошторис текстом</button>
+          <button type="button" class="btn btn-secondary" id="csvBtn">Завантажити Excel CSV (UTF-8 BOM)</button>
+        </div>
+        <div class="status" id="statusMsg" role="status" aria-live="polite"></div>
+        <p class="footnote" id="footnote">
+          Демонстраційний калькулятор із тестовими цінами. Працює повністю офлайн у браузері без сторонніх трекерів та абонплат.
+        </p>
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const RATES = { UAH: { symbol: "₴", mult: 1 }, EUR: { symbol: "€", mult: 1 / 49 }, USD: { symbol: "$", mult: 1 / 45.3 } };
+
+      const CATALOG = [
+        {
+          id: "csv-clean",
+          unitPriceUah: 900,
+          defaultQty: 1,
+          min: 1,
+          max: 10,
+          checked: true,
+          ua: { name: "Очищення Excel / CSV (до 1 000 рядків)", unit: "файл" },
+          en: { name: "Excel / CSV Cleanup (up to 1,000 rows)", unit: "file" },
+          ru: { name: "Очистка Excel / CSV (до 1 000 строк)", unit: "файл" }
+        },
+        {
+          id: "catalog-100",
+          unitPriceUah: 1400,
+          defaultQty: 1,
+          min: 1,
+          max: 10,
+          checked: false,
+          ua: { name: "Збір каталогу / бази (до 100 позицій із посиланнями)", unit: "блок 100 рядків" },
+          en: { name: "Sourced Catalog / Directory (up to 100 rows)", unit: "100-row batch" },
+          ru: { name: "Сбор каталога / базы (до 100 позиций со ссылками)", unit: "блок 100 строк" }
+        },
+        {
+          id: "widget-static",
+          unitPriceUah: 1800,
+          defaultQty: 1,
+          min: 1,
+          max: 5,
+          checked: false,
+          ua: { name: "Адаптивний HTML5/JS калькулятор або міні-віджет", unit: "віджет" },
+          en: { name: "Responsive HTML5/JS Calculator or Mini-Widget", unit: "widget" },
+          ru: { name: "Адаптивный HTML5/JS калькулятор или мини-виджет", unit: "виджет" }
+        },
+        {
+          id: "localization",
+          unitPriceUah: 500,
+          defaultQty: 1,
+          min: 1,
+          max: 10,
+          checked: false,
+          ua: { name: "Коротка локалізація / вичитка UA ↔ EN ↔ RU (до 500 слів)", unit: "блок" },
+          en: { name: "Short UA ↔ EN ↔ RU Localization (up to 500 words)", unit: "block" },
+          ru: { name: "Короткая локализация / вычитка UA ↔ EN ↔ RU (до 500 слов)", unit: "блок" }
+        }
+      ];
+
+      const UI = {
+        ua: {
+          badge: "ІНТЕРАКТИВНЕ ДЕМО · БЕЗ СЕРВЕРА",
+          title: "Калькулятор вартості послуг (Інтерактивне демо)",
+          subtitle: "Приклад легкого мобільного HTML5/JS-віджета для сайту малого бізнесу: клієнт обирає послуги, миттєво бачить кошторис і може скопіювати заявку або завантажити Excel-сумісний CSV.",
+          itemsHeading: "1. Оберіть послуги та обсяг",
+          summaryHeading: "2. Попередній кошторис",
+          currency: "Валюта",
+          urgency: "Терміновість",
+          discount: "Знижка",
+          urgStd: "Стандарт (48 год · 1.0×)",
+          urgFast: "Експрес (24 год · +25%)",
+          subtotal: "Базова сума",
+          urgencyFee: "Надбавка за терміновість",
+          discountAmt: "Знижка",
+          total: "Разом",
+          copyBtn: "Скопіювати кошторис текстом",
+          csvBtn: "Завантажити Excel CSV (UTF-8 BOM)",
+          empty: "Оберіть хоча б одну позицію зліва.",
+          copied: "Кошторис скопійовано в буфер обміну.",
+          csvDone: "Файл quote_estimate_DEMO.csv завантажено (UTF-8 BOM).",
+          footnote: "Демонстраційний калькулятор із тестовими цінами. Працює повністю офлайн у браузері без сторонніх трекерів та абонплат."
+        },
+        en: {
+          badge: "INTERACTIVE DEMO · ZERO BACKEND",
+          title: "Service Quote Calculator (Interactive Demo)",
+          subtitle: "Sample lightweight mobile-ready HTML5/JS widget for small businesses: visitors pick services, see an instant estimate, and copy the summary or download an Excel-ready CSV.",
+          itemsHeading: "1. Select services & quantities",
+          summaryHeading: "2. Instant Estimate",
+          currency: "Currency",
+          urgency: "Turnaround",
+          discount: "Discount",
+          urgStd: "Standard (48h · 1.0×)",
+          urgFast: "Express (24h · +25%)",
+          subtotal: "Base Subtotal",
+          urgencyFee: "Express Fee",
+          discountAmt: "Discount",
+          total: "Estimated Total",
+          copyBtn: "Copy Estimate Summary",
+          csvBtn: "Download Excel CSV (UTF-8 BOM)",
+          empty: "Select at least one item on the left.",
+          copied: "Estimate copied to clipboard.",
+          csvDone: "Downloaded quote_estimate_DEMO.csv (UTF-8 BOM).",
+          footnote: "Demo calculator with sample prices. Runs 100% offline in the browser with zero SaaS fees or trackers."
+        },
+        ru: {
+          badge: "ИНТЕРАКТИВНОЕ ДЕМО · БЕЗ СЕРВЕРА",
+          title: "Калькулятор стоимости услуг (Интерактивное демо)",
+          subtitle: "Пример легкого мобильного HTML5/JS-виджета для сайта малого бизнеса: клиент выбирает услуги, сразу видит расчет и может скопировать смету или скачать CSV для Excel.",
+          itemsHeading: "1. Выберите услуги и объем",
+          summaryHeading: "2. Предварительная смета",
+          currency: "Валюта",
+          urgency: "Срочность",
+          discount: "Скидка",
+          urgStd: "Стандарт (48 ч · 1.0×)",
+          urgFast: "Экспресс (24 ч · +25%)",
+          subtotal: "Базовая сумма",
+          urgencyFee: "Доплата за срочность",
+          discountAmt: "Скидка",
+          total: "Итого",
+          copyBtn: "Скопировать смету текстом",
+          csvBtn: "Скачать Excel CSV (UTF-8 BOM)",
+          empty: "Выберите хотя бы одну позицию слева.",
+          copied: "Смета скопирована в буфер обмена.",
+          csvDone: "Файл quote_estimate_DEMO.csv скачан (UTF-8 BOM).",
+          footnote: "Демонстрационный калькулятор с тестовыми ценами. Работает полностью офлайн в браузере без трекеров и подписок."
+        }
+      };
+
+      const state = {
+        lang: "ua",
+        currency: "UAH",
+        urgency: 1,
+        discountPct: 0,
+        items: CATALOG.map((c) => ({ id: c.id, checked: c.checked, qty: c.defaultQty }))
+      };
+
+      function convertCents(uahAmount) {
+        const rate = RATES[state.currency].mult;
+        return Math.round(uahAmount * rate * 100);
+      }
+
+      function fmtCents(cents) {
+        const sign = cents < 0 ? "-" : "";
+        const abs = Math.abs(cents);
+        const val = (abs / 100).toFixed(2);
+        return `${sign}${val} ${RATES[state.currency].symbol}`;
+      }
+
+      function computeTotals() {
+        const selected = [];
+        let baseCents = 0;
+        for (const stItem of state.items) {
+          if (!stItem.checked) continue;
+          const meta = CATALOG.find((c) => c.id === stItem.id);
+          const unitCents = convertCents(meta.unitPriceUah);
+          const lineCents = unitCents * stItem.qty;
+          baseCents += lineCents;
+          selected.push({ meta, qty: stItem.qty, unitCents, lineCents });
+        }
+        const urgencyFeeCents = Math.round(baseCents * (state.urgency - 1));
+        const preDiscount = baseCents + urgencyFeeCents;
+        const discountCents = Math.round(preDiscount * (state.discountPct / 100));
+        const totalCents = preDiscount - discountCents;
+        return { selected, baseCents, urgencyFeeCents, discountCents, totalCents };
+      }
+
+      function csvEscape(val) {
+        let s = String(val ?? "");
+        if (/^[=+\-@\t\r]/.test(s)) s = "'" + s;
+        if (/[",\n\r]/.test(s)) s = '"' + s.replace(/"/g, '""') + '"';
+        return s;
+      }
+
+      function renderItems() {
+        const container = document.getElementById("itemList");
+        container.innerHTML = "";
+        for (const stItem of state.items) {
+          const meta = CATALOG.find((c) => c.id === stItem.id);
+          const label = meta[state.lang];
+          const unitDisplay = fmtCents(convertCents(meta.unitPriceUah));
+
+          const row = document.createElement("div");
+          row.className = "item-row" + (stItem.checked ? " active" : "");
+
+          const cb = document.createElement("input");
+          cb.type = "checkbox";
+          cb.checked = stItem.checked;
+          cb.id = "chk-" + meta.id;
+          cb.addEventListener("change", () => {
+            stItem.checked = cb.checked;
+            renderAll();
+          });
+
+          const info = document.createElement("label");
+          info.htmlFor = cb.id;
+          info.style.cursor = "pointer";
+          info.innerHTML = `<span class="item-title">${label.name}</span><span class="item-meta">${unitDisplay} / ${label.unit}</span>`;
+
+          const qtyBox = document.createElement("div");
+          qtyBox.className = "qty-box";
+
+          const minus = document.createElement("button");
+          minus.type = "button";
+          minus.className = "qty-btn";
+          minus.textContent = "−";
+          minus.setAttribute("aria-label", "Decrease quantity");
+          minus.addEventListener("click", () => {
+            stItem.qty = Math.max(meta.min, stItem.qty - 1);
+            stItem.checked = true;
+            renderAll();
+          });
+
+          const inp = document.createElement("input");
+          inp.type = "number";
+          inp.className = "qty-input";
+          inp.min = String(meta.min);
+          inp.max = String(meta.max);
+          inp.value = String(stItem.qty);
+          inp.setAttribute("aria-label", label.name + " quantity");
+          inp.addEventListener("change", () => {
+            const parsed = parseInt(inp.value, 10);
+            stItem.qty = Number.isFinite(parsed) ? Math.min(meta.max, Math.max(meta.min, parsed)) : meta.min;
+            stItem.checked = true;
+            renderAll();
+          });
+
+          const plus = document.createElement("button");
+          plus.type = "button";
+          plus.className = "qty-btn";
+          plus.textContent = "+";
+          plus.setAttribute("aria-label", "Increase quantity");
+          plus.addEventListener("click", () => {
+            stItem.qty = Math.min(meta.max, stItem.qty + 1);
+            stItem.checked = true;
+            renderAll();
+          });
+
+          qtyBox.append(minus, inp, plus);
+          row.append(cb, info, qtyBox);
+          container.appendChild(row);
+        }
+      }
+
+      function renderSummary() {
+        const t = UI[state.lang];
+        const { selected, baseCents, urgencyFeeCents, discountCents, totalCents } = computeTotals();
+        const ul = document.getElementById("lineItems");
+        ul.innerHTML = "";
+
+        if (!selected.length) {
+          const li = document.createElement("li");
+          li.className = "empty";
+          li.textContent = t.empty;
+          ul.appendChild(li);
+        } else {
+          for (const s of selected) {
+            const li = document.createElement("li");
+            li.innerHTML = `<span>${s.meta[state.lang].name} × ${s.qty}</span><span class="num">${fmtCents(s.lineCents)}</span>`;
+            ul.appendChild(li);
+          }
+        }
+
+        document.getElementById("valSubtotal").textContent = fmtCents(baseCents);
+        document.getElementById("valUrgencyFee").textContent = fmtCents(urgencyFeeCents);
+        document.getElementById("valDiscountAmt").textContent = discountCents ? fmtCents(-discountCents) : fmtCents(0);
+        document.getElementById("valTotal").textContent = fmtCents(totalCents);
+
+        const disabled = selected.length === 0;
+        document.getElementById("copyBtn").disabled = disabled;
+        document.getElementById("csvBtn").disabled = disabled;
+      }
+
+      function renderChrome() {
+        const t = UI[state.lang];
+        document.documentElement.lang = state.lang === "ua" ? "uk" : state.lang;
+        document.getElementById("demoBadge").textContent = t.badge;
+        document.getElementById("pageTitle").textContent = t.title;
+        document.getElementById("pageSubtitle").textContent = t.subtitle;
+        document.getElementById("itemsHeading").textContent = t.itemsHeading;
+        document.getElementById("summaryHeading").textContent = t.summaryHeading;
+        document.getElementById("lblCurrency").textContent = t.currency;
+        document.getElementById("lblUrgency").textContent = t.urgency;
+        document.getElementById("lblDiscount").textContent = t.discount;
+        document.querySelector('#urgencySelect option[value="1"]').textContent = t.urgStd;
+        document.querySelector('#urgencySelect option[value="1.25"]').textContent = t.urgFast;
+        document.getElementById("lblSubtotal").textContent = t.subtotal;
+        document.getElementById("lblUrgencyFee").textContent = t.urgencyFee;
+        document.getElementById("lblDiscountAmt").textContent = t.discountAmt;
+        document.getElementById("lblTotal").textContent = t.total;
+        document.getElementById("copyBtn").textContent = t.copyBtn;
+        document.getElementById("csvBtn").textContent = t.csvBtn;
+        document.getElementById("footnote").textContent = t.footnote;
+        document.querySelectorAll(".lang-btn").forEach((b) => {
+          b.setAttribute("aria-pressed", String(b.dataset.lang === state.lang));
+        });
+      }
+
+      function renderAll() {
+        renderChrome();
+        renderItems();
+        renderSummary();
+      }
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.lang = btn.dataset.lang;
+          document.getElementById("statusMsg").textContent = "";
+          renderAll();
+        });
+      });
+
+      document.getElementById("currencySelect").addEventListener("change", (e) => {
+        state.currency = e.target.value;
+        renderAll();
+      });
+
+      document.getElementById("urgencySelect").addEventListener("change", (e) => {
+        state.urgency = parseFloat(e.target.value);
+        renderSummary();
+      });
+
+      document.getElementById("discountSelect").addEventListener("change", (e) => {
+        state.discountPct = parseInt(e.target.value, 10);
+        renderSummary();
+      });
+
+      document.getElementById("copyBtn").addEventListener("click", async () => {
+        const t = UI[state.lang];
+        const { selected, baseCents, urgencyFeeCents, discountCents, totalCents } = computeTotals();
+        const lines = [
+          `[DEMO] ${t.title}`,
+          ...selected.map((s) => `- ${s.meta[state.lang].name} x${s.qty}: ${fmtCents(s.lineCents)}`),
+          `${t.subtotal}: ${fmtCents(baseCents)}`,
+          `${t.urgencyFee}: ${fmtCents(urgencyFeeCents)}`,
+          `${t.discountAmt}: ${fmtCents(-discountCents)}`,
+          `${t.total}: ${fmtCents(totalCents)}`
+        ];
+        const text = lines.join("\n");
+        try {
+          await navigator.clipboard.writeText(text);
+        } catch {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          ta.remove();
+        }
+        document.getElementById("statusMsg").textContent = t.copied;
+      });
+
+      document.getElementById("csvBtn").addEventListener("click", () => {
+        const t = UI[state.lang];
+        const { selected, baseCents, urgencyFeeCents, discountCents, totalCents } = computeTotals();
+        const rows = [
+          ["Item", "Qty", "Unit Price", "Line Total", "Currency"],
+          ...selected.map((s) => [
+            s.meta[state.lang].name,
+            s.qty,
+            (s.unitCents / 100).toFixed(2),
+            (s.lineCents / 100).toFixed(2),
+            state.currency
+          ]),
+          ["Base Subtotal", "", "", (baseCents / 100).toFixed(2), state.currency],
+          ["Express Fee", "", "", (urgencyFeeCents / 100).toFixed(2), state.currency],
+          ["Discount", "", "", (-discountCents / 100).toFixed(2), state.currency],
+          ["TOTAL", "", "", (totalCents / 100).toFixed(2), state.currency]
+        ];
+        const csv = "\uFEFF" + rows.map((r) => r.map(csvEscape).join(",")).join("\r\n");
+        const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "quote_estimate_DEMO.csv";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        document.getElementById("statusMsg").textContent = t.csvDone;
+      });
+
+      window.__QUOTE_WIDGET_API__ = { computeTotals, state, csvEscape };
+      renderAll();
+    })();
+  </script>
+</body>
+</html>

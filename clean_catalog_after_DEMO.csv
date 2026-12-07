@@ -1,0 +1,17 @@
+﻿sku,product_name,category,price_amount,currency,phone,postal_code,email,notes,data_flags
+00105,Кавомолка «Карпати» Про,Кухня,1250.00,UAH,380-50-123-45-67,01001,sales@karpaty-demo.test,Основна позиція [DEMO],DEDUPED_FROM_2_ROWS
+00482,Набір посуду — Кераміка (6 шт),Посуд,29.90,EUR,380-67-234-56-78,04070,orders@keramika-demo.test,Повний запис [DEMO],DEDUPED_FROM_2_ROWS
+00019,Термос сталевий 1.0л,Туризм,850.50,UAH,380-93-555-11-22,02094,info@thermos-demo.test,'=CMD|' /C calc'!A0,FORMULA_SANITIZED
+00910,Чайник скляний 1.8л,Кухня,45.00,USD,380-99-888-77-66,03115,shop@kettle-demo.test,Хіт продажів [DEMO],DEDUPED_FROM_2_ROWS
+00231,Лампа настільна LED USB,Освітлення,690.00,UAH,380-66-777-88-99,01032,light@led-demo.test,'@SUM(A1:A5) тестовий рядок,FORMULA_SANITIZED
+00504,Рюкзак міський 20L,Аксесуари,1890.00,UAH,380-63-111-22-33,07400,,Немає пошти постачальника [DEMO],MISSING_EMAIL
+00612,Кишеньковий повербанк 10000mAh,Електроніка,,,380-95-444-33-22,08132,power@bank-demo.test,Ціна не вказана [DEMO],MISSING_PRICE
+00777,Органайзер для кабелів,Аксесуари,240.00,UAH,380-97-222-33-44,01054,hello@org-demo.test,'-2+3+cmd|' /C calc'!A0,FORMULA_SANITIZED
+00808,Пляшка для води BPA-Free,Спорт,14.50,EUR,380-50-999-00-11,04210,sport@bottle-demo.test,Нова партія [DEMO],OK
+00340,Підставка під ноутбук алюмінієва,Офіс,1450.00,UAH,380-68-321-65-43,03057,office@stand-demo.test,Знижка опт [DEMO],DEDUPED_FROM_2_ROWS
+00999,Килимок для миші XL 900x400,Офіс,18.75,USD,380-73-456-78-90,02140,desk@mat-demo.test,'+1+1 перевірка формули,FORMULA_SANITIZED
+00007,Навушники дротові Type-C,Електроніка,520.00,UAH,380-50-202-30-40,01004,audio@c-demo.test,Перевірка провідних нулів [DEMO],OK
+00188,Тримач для смартфона авто,Авто,380.00,UAH,380-96-101-20-30,04112,,Відсутній email [DEMO],MISSING_EMAIL
+00415,Ваги кухонні цифрові 5кг,Кухня,495.00,UAH,380-67-808-90-10,03148,scale@kitchen-demo.test,Упаковка UA/EN [DEMO],OK
+00660,Фільтр-глечик для води,Кухня,22.00,EUR,380-63-707-60-50,02002,water@filter-demo.test,Склад Київ [DEMO],OK
+00845,Набір викруток прецизійних 24в1,Інструменти,740.00,UAH,380-98-606-50-40,04080,tools@kit-demo.test,Синтетичний DEMO запис,OK

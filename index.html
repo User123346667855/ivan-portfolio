@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clean Spreadsheets, Sourced Catalogs &amp; Lightweight Web Widgets</title>
+  <meta name="description" content="Fixed-scope Excel/CSV cleanup, structured public catalog building, and responsive HTML5/JS micro-widgets in UA, EN, and RU. Inspect live demos before ordering.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav-bar">
+    <div class="wrap nav-inner">
+      <a class="wordmark" href="#top">FASTSTACK<span>.DATA</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#reels">Video Reels</a>
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#live-demo" data-i18n="nav_demo">Live Demo</a>
+        <a href="#proofs" data-i18n="nav_proofs">Demo Files</a>
+        <a href="#book" data-i18n="nav_book">Request Sample</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button id="btnLangEn" class="lang-btn is-active" type="button" aria-pressed="true">EN</button>
+        <button id="btnLangUa" class="lang-btn" type="button" aria-pressed="false">UA</button>
+        <button id="btnLangRu" class="lang-btn" type="button" aria-pressed="false">RU</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="top" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero_eyebrow">CET TIMEZONE &middot; UA / EN / RU &middot; FIXED SCOPE</p>
+          <h1 data-i18n="hero_h1">Clean Excel/CSV tables, sourced catalogs, and lightweight web widgets.</h1>
+          <p class="lead" data-i18n="hero_lead">Clear scope caps, Excel-safe UTF-8 BOM encoding, transparent change logs, and zero monthly SaaS fees. Inspect the labeled demos below or send a small sample task first.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#book" data-i18n="hero_cta_primary">Request Small Sample</a>
+            <a class="btn btn-outline" href="#live-demo" data-i18n="hero_cta_secondary">Try Live Extractor Demo</a>
+          </div>
+          <dl class="facts-row">
+            <div>
+              <dt data-i18n="fact_1_k">Turnaround</dt>
+              <dd data-i18n="fact_1_v">24–48h fixed scope</dd>
+            </div>
+            <div>
+              <dt data-i18n="fact_2_k">Settlement</dt>
+              <dd data-i18n="fact_2_v">Approved platform or agreed terms</dd>
+            </div>
+            <div>
+              <dt data-i18n="fact_3_k">Revisions</dt>
+              <dd data-i18n="fact_3_v">1 scope revision included</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-proof-frame" aria-label="Demo cleaner output snapshot">
+          <div class="frame-bar">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="frame-title">clean_sheet.py &middot; DEMO audit output</span>
+          </div>
+          <pre class="terminal-preview"><code>$ python clean_sheet.py --key sku --input messy_DEMO.csv
+Input rows:               20 (synthetic DEMO)
+Unique output rows:       16 (4 duplicates merged/removed)
+Leading-zero SKUs kept:   16 (00007, 00482, 01001 intact)
+Formula cells sanitized:   4 (=, +, -, @ neutralized)
+Missing values flagged:    3 (1 price, 2 emails)
+Exports: UTF-8 BOM CSV + 2-sheet .xlsx + Change Log</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <!-- VIDEO REELS SHOWCASE -->
+    <section id="reels" class="section-block">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">9:16 VERTICAL EDITING &middot; REELS / TIKTOK / SHORTS</p>
+          <h2>Short-Form Video Editing Showcases (1080&times;1920 &middot; -14 LUFS)</h2>
+          <p class="subcopy">Self-produced 15-second vertical demo edits demonstrating dynamic pacing, safe-zone typography, transitions, color grading, and balanced stereo sound for events, hospitality, and real estate brands.</p>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:780px;margin:0 auto;">
+          <article class="product-card" style="text-align:center;">
+            <div class="service-top"><span class="tag tag-accent">DEMO REEL #1 &middot; EVENTS</span><strong class="price-tag">15s &middot; 9:16</strong></div>
+            <h3 style="margin-bottom:12px;">Warsaw Nightlife &amp; VIP Events Promo</h3>
+            <video controls playsinline preload="metadata" style="width:100%;max-height:520px;border-radius:10px;background:#000;">
+              <source src="Reel_1_Warsaw_Events_Promo_9x16.mp4" type="video/mp4">
+            </video>
+            <p style="margin-top:10px;font-size:0.9rem;">Beat-synced cuts, warm champagne contrast, high-contrast captions, original 124 BPM club bed.</p>
+          </article>
+          <article class="product-card" style="text-align:center;">
+            <div class="service-top"><span class="tag tag-accent">DEMO REEL #2 &middot; REAL ESTATE</span><strong class="price-tag">15s &middot; 9:16</strong></div>
+            <h3 style="margin-bottom:12px;">Luxury Mediterranean &amp; Bali Villa Showcase</h3>
+            <video controls playsinline preload="metadata" style="width:100%;max-height:520px;border-radius:10px;background:#000;">
+              <source src="Reel_2_Luxury_Real_Estate_9x16.mp4" type="video/mp4">
+            </video>
+            <p style="margin-top:10px;font-size:0.9rem;">Smooth architectural motion, clean property callouts, golden-hour grade, -14 LUFS lounge audio.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section-block section-alt">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="svc_eyebrow">FIXED-SCOPE SERVICES &middot; CLEAR CAPS</p>
+          <h2 data-i18n="svc_h2">Three focused deliverables with explicit acceptance criteria</h2>
+          <p class="subcopy" data-i18n="svc_sub">Every job starts with agreed columns, row caps, and one included revision. Short UA / EN / RU localization &amp; proofreading (up to 500 words) is also available on request.</p>
+        </div>
+
+        <div class="cards-3">
+          <article class="service-card is-featured">
+            <div class="service-top">
+              <span class="tag tag-accent" data-i18n="s1_tag">CORE OFFER #1</span>
+              <strong class="price-tag" data-i18n="s1_price">900 ₴ / $20</strong>
+            </div>
+            <h3 data-i18n="s1_title">Excel / CSV Cleanup &amp; Deduplication</h3>
+            <p data-i18n="s1_desc">Clean and normalize up to 1,000 rows using an agreed duplicate key, delivered as UTF-8 BOM CSV, formatted .xlsx, and a row-level Change Log.</p>
+            <ul class="bullet-list">
+              <li data-i18n="s1_b1">Preserves Cyrillic text and leading zeros (SKUs, postal codes, IDs)</li>
+              <li data-i18n="s1_b2">Neutralizes Excel formula-injection characters (=, +, -, @)</li>
+              <li data-i18n="s1_b3">Normalizes currencies &amp; flags every missing required field</li>
+            </ul>
+            <a class="btn btn-primary full" href="#book" data-service="cleanup" data-i18n="s_cta">Request Scope &amp; Sample</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="tag" data-i18n="s2_tag">CORE OFFER #2</span>
+              <strong class="price-tag" data-i18n="s2_price">1,400 ₴ / $30</strong>
+            </div>
+            <h3 data-i18n="s2_title">Sourced Catalog or Directory (Up to 100 Rows)</h3>
+            <p data-i18n="s2_desc">Build a clean, structured product catalog or company directory from your export or permitted public pages — with verified source URLs on every row.</p>
+            <ul class="bullet-list">
+              <li data-i18n="s2_b1">Publicly accessible sources only (no login/access-control bypass)</li>
+              <li data-i18n="s2_b2">Exact source URL and verification date recorded per entry</li>
+              <li data-i18n="s2_b3">Missing fields explicitly flagged — zero invented contacts</li>
+            </ul>
+            <a class="btn btn-outline full" href="#book" data-service="catalog" data-i18n="s_cta">Request Scope &amp; Sample</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="tag" data-i18n="s3_tag">WEB TOOL</span>
+              <strong class="price-tag" data-i18n="s3_price">1,800 ₴ / $40</strong>
+            </div>
+            <h3 data-i18n="s3_title">Responsive HTML5/JS Calculator or Mini-Widget</h3>
+            <p data-i18n="s3_desc">A lightweight, single-file interactive quote calculator, order estimator, or promo widget you can embed on any site with zero monthly SaaS cost.</p>
+            <ul class="bullet-list">
+              <li data-i18n="s3_b1">Works cleanly on mobile and desktop with zero external dependencies</li>
+              <li data-i18n="s3_b2">Includes instant text-copy summary and Excel UTF-8 BOM CSV export</li>
+              <li data-i18n="s3_b3">Optional UA / EN / RU interface switch + 1 revision included</li>
+            </ul>
+            <a class="btn btn-outline full" href="#book" data-service="widget" data-i18n="s_cta">Request Scope &amp; Sample</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE PROOF DEMO -->
+    <section id="live-demo" class="section-block">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="demo_eyebrow">INTERACTIVE DEMO — RUNS IN YOUR BROWSER</p>
+          <h2 data-i18n="demo_h2">Test the live Table-to-CSV &amp; Markdown cleaner right now</h2>
+          <p class="subcopy" data-i18n="demo_sub">Switch synthetic demo datasets or toggle currency normalization below. CSV exports include UTF-8 BOM and formula-injection sanitization.</p>
+        </div>
+
+        <div class="demo-workbench">
+          <div class="demo-toolbar">
+            <div class="demo-presets">
+              <button id="presetEu" class="chip is-active" type="button" data-i18n="demo_p1">Synthetic Supplier Table (DEMO)</button>
+              <button id="presetSaas" class="chip" type="button" data-i18n="demo_p2">Formula &amp; Leading-Zero Test (DEMO)</button>
+            </div>
+            <label class="toggle-inline">
+              <input id="demoCleanCurrency" type="checkbox" checked>
+              <span data-i18n="demo_strip">Normalize currency to pure numbers</span>
+            </label>
+          </div>
+
+          <div class="demo-split">
+            <div class="demo-pane">
+              <h3 data-i18n="demo_source_h">Source Demo Table (Cyrillic, leading zeros &amp; mixed currencies)</h3>
+              <div tabindex="0" role="region" aria-label="Sample HTML table" class="table-wrapper">
+                <table id="demoSourceTable"></table>
+              </div>
+            </div>
+
+            <div class="demo-pane">
+              <div class="output-head">
+                <h3 data-i18n="demo_out_h">Cleaned Output Preview</h3>
+                <div class="output-btns">
+                  <button id="btnDemoCsv" class="btn btn-primary btn-sm" type="button" data-i18n="demo_dl_csv">Download Excel CSV</button>
+                  <button id="btnDemoMd" class="btn btn-outline btn-sm" type="button" data-i18n="demo_cp_md">Copy Markdown</button>
+                </div>
+              </div>
+              <pre id="demoOutput" class="code-output"></pre>
+              <p id="demoStatus" class="status-line" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VERIFIED WORKING DEMO FILES -->
+    <section id="proofs" class="section-block section-alt">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="proofs_eyebrow">VERIFIED DEMO SAMPLES &middot; INSPECT BEFORE HIRING</p>
+          <h2 data-i18n="proofs_h2">Three labeled demo deliverables you can inspect right now</h2>
+          <p class="subcopy" data-i18n="proofs_sub">All files below are clearly labeled as demonstration samples (synthetic or public-homepage test data) so you can inspect real formatting quality before agreeing on a task.</p>
+        </div>
+
+        <div class="cards-3">
+          <article class="product-card">
+            <div class="service-top">
+              <span class="tag">DEMO #1 &middot; XLSX + CSV</span>
+            </div>
+            <h3 data-i18n="d1_title">Before/After Spreadsheet Cleanup</h3>
+            <p data-i18n="d1_desc">20 messy synthetic rows deduplicated to 16 clean records with preserved leading-zero SKUs, neutralized formula cells, and a 2-sheet .xlsx Change Log.</p>
+            <div class="output-btns" style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px;">
+              <a class="btn btn-primary btn-sm" href="clean_catalog_after_DEMO.xlsx" download data-i18n="d_dl_xlsx">Download .xlsx</a>
+              <a class="btn btn-outline btn-sm" href="clean_catalog_after_DEMO.csv" download data-i18n="d_dl_csv">Download .csv</a>
+              <a class="btn btn-outline btn-sm" href="cleanup_changelog_DEMO.md" target="_blank" rel="noopener noreferrer" data-i18n="d_view_log">Change Log</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="service-top">
+              <span class="tag">DEMO #2 &middot; 10 LIVE URLS</span>
+            </div>
+            <h3 data-i18n="d2_title">10-Row Sourced Public Directory</h3>
+            <p data-i18n="d2_desc">10 public Ukrainian B2B SaaS homepages verified HTTP 200 with direct source URLs, observed contacts, and explicit missing-field flags.</p>
+            <div class="output-btns" style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px;">
+              <a class="btn btn-primary btn-sm" href="ua_b2b_saas_directory_10rows_DEMO.xlsx" download data-i18n="d_dl_xlsx">Download .xlsx</a>
+              <a class="btn btn-outline btn-sm" href="ua_b2b_saas_directory_10rows_DEMO.csv" download data-i18n="d_dl_csv">Download .csv</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="service-top">
+              <span class="tag">DEMO #3 &middot; HTML5 / JS</span>
+            </div>
+            <h3 data-i18n="d3_title">Interactive Service Quote Calculator</h3>
+            <p data-i18n="d3_desc">Mobile-ready trilingual (UA / EN / RU) price estimator with express turnaround, discounts, copyable summary, and formula-safe CSV export.</p>
+            <div class="output-btns" style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px;">
+              <a class="btn btn-primary btn-sm" href="quote-calculator-DEMO.html" target="_blank" rel="noopener noreferrer" data-i18n="d_open_widget">Open Interactive Widget</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING / DIRECT CONTACT -->
+    <section id="book" class="section-block">
+      <div class="wrap book-box">
+        <div>
+          <p class="eyebrow" data-i18n="book_eyebrow">FAST START &middot; CLEAR SCOPE BEFORE PAYMENT</p>
+          <h2 data-i18n="book_h2">Send your sample file or task brief</h2>
+          <p class="subcopy" data-i18n="book_sub">Share your columns, row count, or widget requirements in Ukrainian, English, or Russian. I confirm exact scope, turnaround, and approved settlement channel before work begins.</p>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-methods">
+            <a id="ctaEmail" class="btn btn-primary" href="#book" data-i18n="book_btn_email">Email Task Brief</a>
+            <a id="ctaKabanchik" class="btn btn-outline" href="#book" target="_blank" rel="noopener noreferrer" hidden data-i18n="book_btn_kabanchik">Order via Kabanchik.ua</a>
+            <a id="ctaUseme" class="btn btn-outline" href="#book" target="_blank" rel="noopener noreferrer" hidden data-i18n="book_btn_useme">Settle via Useme</a>
+            <button id="btnCopyBrief" class="btn btn-outline" type="button" data-i18n="book_btn_copy">Copy Task Brief Template</button>
+          </div>
+          <p id="contactStatus" class="status-line" role="status" aria-live="polite"></p>
+          <p class="payment-note" data-i18n="book_pay_note">Payment and platform terms are confirmed upfront before starting any paid order.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>FASTSTACK.DATA &middot; CET (UTC+1)</span>
+      <span data-i18n="footer_note">Static zero-tracker portfolio &middot; UA / EN / RU</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
