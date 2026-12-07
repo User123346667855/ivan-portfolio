@@ -1,67 +1,112 @@
-/* FastStack Trilingual Portfolio (UA / EN / RU)
- * Fill in SITE_CONFIG with your approved contact email and verified profile links before deploying.
+/* FASTSTACK.DATA Trilingual Portfolio (UA / EN / RU)
+ * Verified contact endpoints configured for live client inquiries.
  */
 const SITE_CONFIG = {
-  contactEmail: 'riazantsevivan123@gmail.com',        // e.g. 'your.approved.email@example.com' (leave blank to use Copy Brief button only)
-  kabanchikProfileUrl: '', // Paste your verified Kabanchik.ua performer profile URL once live
-  usemeProfileUrl: ''      // Paste your Useme.com profile URL only after written support confirmation
+  contactEmail: 'riazantsevivan123@gmail.com',
+  usemeProfileUrl: 'https://useme.com/en/roles/contractor/735232/',
+  kabanchikProfileUrl: ''
+};
+
+const SPECIMEN_DATA = {
+  before: {
+    rows: [
+      { sku: '7', item: 'Кавомолка «Карпати» (дубль ×2)', price: '1 250 ₴', status: { en: 'SKU zero lost', ua: 'Нуль зрізано', ru: 'Ноль срезан' }, bad: true },
+      { sku: '00482', item: '=CMD|"/C calc"!A0', price: '€29,90', status: { en: 'Formula risk', ua: 'Ризик формули', ru: 'Риск формулы' }, bad: true },
+      { sku: '00910', item: 'Ð§Ð°Ð¹Ð½Ð¸Ðº 1.8Ð»', price: '$45.00', status: { en: 'Broken UTF-8', ua: 'Битий UTF-8', ru: 'Битый UTF-8' }, bad: true },
+      { sku: '00482', item: 'Набір кераміки (порожній email)', price: '—', status: { en: 'Duplicate row', ua: 'Дублікат рядка', ru: 'Дубликат строки' }, muted: true }
+    ],
+    mRows: { en: '20 raw', ua: '20 сирих', ru: '20 сырых' },
+    mSku: { en: 'Broken', ua: 'Зрізано', ru: 'Срезаны' },
+    mSafe: { en: '4 unsafe', ua: '4 ризики', ru: '4 риска' }
+  },
+  after: {
+    rows: [
+      { sku: '00007', item: 'Кавомолка «Карпати» Про', price: '1250', status: { en: 'SKU preserved', ua: 'SKU збережено', ru: 'SKU сохранен' }, ok: true },
+      { sku: '00482', item: '\'=CMD|"/C calc"!A0', price: '29.90', status: { en: 'Sanitized', ua: 'Знешкоджено', ru: 'Обезврежено' }, ok: true },
+      { sku: '00910', item: 'Чайник скляний 1.8л', price: '45.00', status: { en: 'UTF-8 BOM', ua: 'UTF-8 BOM', ru: 'UTF-8 BOM' }, ok: true },
+      { sku: '01001', item: 'Набір кераміки · [MISSING_EMAIL]', price: '690', status: { en: 'Flagged clean', ua: 'Позначено', ru: 'Помечено' }, ok: true }
+    ],
+    mRows: { en: '16 / 20', ua: '16 / 20', ru: '16 / 20' },
+    mSku: { en: '100%', ua: '100%', ru: '100%' },
+    mSafe: { en: '4 / 4', ua: '4 / 4', ru: '4 / 4' }
+  }
 };
 
 const I18N = {
   en: {
     nav_services: 'Services',
-    nav_demo: 'Live Demo',
-    nav_proofs: 'Demo Files',
-    nav_book: 'Request Sample',
-    hero_eyebrow: 'CET TIMEZONE · UA / EN / RU · FIXED SCOPE',
+    nav_demo: 'Live Cleaner',
+    nav_reels: '9:16 Reels',
+    nav_proofs: 'Sample Files',
+    nav_book: 'Send Brief',
     hero_h1: 'Clean Excel/CSV tables, sourced catalogs, and lightweight web widgets.',
-    hero_lead: 'Clear scope caps, Excel-safe UTF-8 BOM encoding, transparent change logs, and zero monthly SaaS fees. Inspect the labeled demos below or send a small sample task first.',
-    hero_cta_primary: 'Request Small Sample',
-    hero_cta_secondary: 'Try Live Extractor Demo',
+    hero_lead: 'Fixed scope with zero subscriptions: Excel-safe UTF-8 BOM encoding, preserved leading-zero SKUs, neutralized formula cells, and a row-level change log in 24–48h.',
+    hero_cta_primary: 'Send Sample or Brief',
+    hero_cta_reels: 'Watch 9:16 Reels',
     fact_1_k: 'Turnaround',
-    fact_1_v: '24–48h fixed scope',
-    fact_2_k: 'Settlement',
-    fact_2_v: 'Approved platform or agreed terms',
-    fact_3_k: 'Revisions',
-    fact_3_v: '1 scope revision included',
-    svc_eyebrow: 'FIXED-SCOPE SERVICES · CLEAR CAPS',
-    svc_h2: 'Three focused deliverables with explicit acceptance criteria',
-    svc_sub: 'Every job starts with agreed columns, row caps, and one included revision. Short UA / EN / RU localization & proofreading (up to 500 words) is also available on request.',
-    s1_tag: 'CORE OFFER #1',
+    fact_1_v: '24–48h · fixed scope',
+    fact_2_k: 'Languages',
+    fact_2_v: 'UA / EN / RU · CET (UTC+1)',
+    fact_3_k: 'Guarantee',
+    fact_3_v: 'Change Log + 1 revision',
+    spec_synthetic: 'Synthetic DEMO dataset · 20 rows',
+    spec_before: 'Before (raw)',
+    spec_after: 'After (clean)',
+    spec_col_item: 'Item / Note',
+    spec_col_price: 'Price',
+    spec_col_status: 'Audit',
+    spec_m_rows: 'Unique rows',
+    spec_m_sku: 'Leading zeros',
+    spec_m_safe: 'Formulas neutralized',
+    spec_m_enc: 'Excel compatible',
+    svc_h2: 'Three fixed-scope deliverables with explicit acceptance criteria',
+    svc_sub: 'Every job starts with agreed columns, row limits, and one included revision. Short UA / EN / RU localization & proofreading (up to 500 words) is available on request.',
+    s1_tag: 'Core service',
     s1_price: '900 ₴ / $20',
+    s1_cap: 'up to 1,000 rows · 24h',
     s1_title: 'Excel / CSV Cleanup & Deduplication',
-    s1_desc: 'Clean and normalize up to 1,000 rows using an agreed duplicate key, delivered as UTF-8 BOM CSV, formatted .xlsx, and a row-level Change Log.',
+    s1_desc: 'Normalize up to 1,000 rows on an agreed duplicate key: delivered as UTF-8 BOM CSV, formatted .xlsx, and a row-level Change Log.',
     s1_b1: 'Preserves Cyrillic text and leading zeros (SKUs, postal codes, IDs)',
     s1_b2: 'Neutralizes Excel formula-injection characters (=, +, -, @)',
-    s1_b3: 'Normalizes currencies & flags every missing required field',
-    s2_tag: 'CORE OFFER #2',
+    s1_b3: 'Normalizes currencies and flags every missing required field',
+    s2_tag: 'Data research',
     s2_price: '1,400 ₴ / $30',
-    s2_title: 'Sourced Catalog or Directory (Up to 100 Rows)',
-    s2_desc: 'Build a clean, structured product catalog or company directory from your export or permitted public pages — with verified source URLs on every row.',
-    s2_b1: 'Publicly accessible sources only (no login/access-control bypass)',
+    s2_cap: 'up to 100 rows · 24–48h',
+    s2_title: 'Sourced Catalog or B2B Directory',
+    s2_desc: 'Structured product catalog or company directory built from your export or permitted public pages — with verified source URLs on every row.',
+    s2_b1: 'Publicly accessible sources only (no login or access-control bypass)',
     s2_b2: 'Exact source URL and verification date recorded per entry',
     s2_b3: 'Missing fields explicitly flagged — zero invented contacts',
-    s3_tag: 'WEB TOOL',
+    s3_tag: 'Web tool',
     s3_price: '1,800 ₴ / $40',
+    s3_cap: 'single HTML file · 48h',
     s3_title: 'Responsive HTML5/JS Calculator or Mini-Widget',
-    s3_desc: 'A lightweight, single-file interactive quote calculator, order estimator, or promo widget you can embed on any site with zero monthly SaaS cost.',
+    s3_desc: 'Lightweight single-file quote calculator, order estimator, or promo widget you can embed on any site with zero monthly SaaS fees.',
     s3_b1: 'Works cleanly on mobile and desktop with zero external dependencies',
-    s3_b2: 'Includes instant text-copy summary and Excel UTF-8 BOM CSV export',
+    s3_b2: 'Instant text-copy summary and Excel UTF-8 BOM CSV export',
     s3_b3: 'Optional UA / EN / RU interface switch + 1 revision included',
-    s_cta: 'Request Scope & Sample',
-    demo_eyebrow: 'INTERACTIVE DEMO — RUNS IN YOUR BROWSER',
-    demo_h2: 'Test the live Table-to-CSV & Markdown cleaner right now',
-    demo_sub: 'Switch synthetic demo datasets or toggle currency normalization below. CSV exports include UTF-8 BOM and formula-injection sanitization.',
-    demo_p1: 'Synthetic Supplier Table (DEMO)',
-    demo_p2: 'Formula & Leading-Zero Test (DEMO)',
-    demo_strip: 'Normalize currency to pure numbers',
-    demo_source_h: 'Source Demo Table (Cyrillic, leading zeros & mixed currencies)',
-    demo_out_h: 'Cleaned Output Preview',
+    s_cta: 'Confirm scope',
+    demo_h2: 'Test the live Table-to-CSV & Markdown cleaner in your browser',
+    demo_sub: 'Switch synthetic demo datasets below — everything runs locally in your browser with UTF-8 BOM encoding and formula-injection sanitization.',
+    demo_p1: 'Supplier Table (DEMO)',
+    demo_p2: 'Formulas & Leading Zeros (DEMO)',
+    demo_strip: 'Normalize currencies to pure numbers',
+    demo_source_h: 'Source Table (Cyrillic, leading zeros, currencies)',
+    demo_out_h: 'Cleaned Output',
     demo_dl_csv: 'Download Excel CSV',
     demo_cp_md: 'Copy Markdown',
-    proofs_eyebrow: 'VERIFIED DEMO SAMPLES · INSPECT BEFORE HIRING',
-    proofs_h2: 'Three labeled demo deliverables you can inspect right now',
-    proofs_sub: 'All files below are clearly labeled as demonstration samples (synthetic or public-homepage test data) so you can inspect real formatting quality before agreeing on a task.',
+    reels_h2: '9:16 Vertical Editing for Reels, TikTok & Shorts',
+    reels_sub: 'Self-produced 15-second vertical showcase edits demonstrating beat-synced cuts, safe-zone typography, color grading, and balanced -14 LUFS stereo audio.',
+    reel1_tag: 'Events · Promo',
+    reel1_title: 'Warsaw Nightlife & VIP Events',
+    reel1_desc: 'Beat-synced cuts on a 124 BPM club bed, warm champagne contrast, high-contrast safe-zone captions built for nightlife and event launches.',
+    reel2_tag: 'Real Estate · Luxury',
+    reel2_title: 'Luxury Mediterranean & Bali Villa',
+    reel2_desc: 'Smooth architectural pacing, clean property callouts, golden-hour grade, and balanced -14 LUFS lounge sound design.',
+    reels_cta_note: 'Need a 24-hour 15-second test edit built from your own raw footage?',
+    reels_cta_btn: 'Request a Test Edit',
+    proofs_h2: 'Verified demo deliverables you can inspect before hiring',
+    proofs_sub: 'Every sample below is clearly labeled as synthetic or public-homepage test data so you can inspect exact formatting standards upfront.',
     d1_title: 'Before/After Spreadsheet Cleanup',
     d1_desc: '20 messy synthetic rows deduplicated to 16 clean records with preserved leading-zero SKUs, neutralized formula cells, and a 2-sheet .xlsx Change Log.',
     d2_title: '10-Row Sourced Public Directory',
@@ -71,73 +116,92 @@ const I18N = {
     d_dl_xlsx: 'Download .xlsx',
     d_dl_csv: 'Download .csv',
     d_view_log: 'Change Log',
-    d_open_widget: 'Open Interactive Widget',
-    book_eyebrow: 'FAST START · CLEAR SCOPE BEFORE PAYMENT',
-    book_h2: 'Send your sample file or task brief',
-    book_sub: 'Share your columns, row count, or widget requirements in Ukrainian, English, or Russian. I confirm exact scope, turnaround, and approved settlement channel before work begins.',
+    d_open_widget: 'Open Live Widget',
+    book_h2: 'Send your sample file, raw clips, or task brief',
+    book_sub: 'Share your requirements in Ukrainian, English, or Russian — we lock exact scope, turnaround, and settlement channel before work begins.',
+    book_direct_lbl: 'Direct email:',
     book_btn_email: 'Email Task Brief',
+    book_btn_useme: 'Profile & Deal on Useme',
     book_btn_kabanchik: 'Order via Kabanchik.ua',
-    book_btn_useme: 'Settle via Useme',
-    book_btn_copy: 'Copy Task Brief Template',
-    book_pay_note: 'Payment and platform terms are confirmed upfront before starting any paid order.',
+    book_btn_copy: 'Copy Brief Template',
+    book_pay_note: 'Scope caps, delivery date, and settlement channel are agreed upfront before starting.',
     footer_note: 'Static zero-tracker portfolio · UA / EN / RU',
-    brief_copied: 'Task brief template copied — paste it into Kabanchik, Useme, Telegram, or email.',
-    email_unconfigured: 'Direct email is set after approval — use the Copy Task Brief button or message on your chosen platform.'
+    brief_copied: 'Task brief template copied — paste it into email, Useme, Telegram, or Freelancehunt.'
   },
   ua: {
     nav_services: 'Послуги',
     nav_demo: 'Живе демо',
+    nav_reels: 'Відео Reels',
     nav_proofs: 'Зразки файлів',
-    nav_book: 'Запит зразка',
-    hero_eyebrow: 'ЧАСОВИЙ ПОЯС CET · UA / EN / RU · ФІКСОВАНИЙ ОБСЯГ',
-    hero_h1: 'Чисті таблиці Excel/CSV, каталоги з посиланнями та легкі веб-віджети.',
-    hero_lead: 'Чіткі ліміти рядків, правильне кодування UTF-8 BOM для Excel, прозорий журнал змін і нуль щомісячних підписок. Перевірте позначені демо нижче перед замовленням.',
-    hero_cta_primary: 'Запросити тестовий фрагмент',
-    hero_cta_secondary: 'Перевірити демо наживо',
+    nav_book: 'Надіслати ТЗ',
+    hero_h1: 'Чисті таблиці Excel/CSV, каталоги з джерелами та легкі веб-віджети.',
+    hero_lead: 'Фіксований обсяг без підписок: правильне кодування UTF-8 BOM, збережені артикули з нулями, знешкоджені формули та прозорий журнал змін за 24–48 год.',
+    hero_cta_primary: 'Надіслати тестовий фрагмент',
+    hero_cta_reels: 'Дивитись 9:16 Reels',
     fact_1_k: 'Термін',
-    fact_1_v: '24–48 год у фіксованому обсязі',
-    fact_2_k: 'Оплата',
-    fact_2_v: 'Погоджена платформа або умови до старту',
-    fact_3_k: 'Правки',
-    fact_3_v: '1 раунд правок у межах ТЗ',
-    svc_eyebrow: 'ПОСЛУГИ У ФІКСОВАНОМУ ОБСЯЗІ · ПРОЗОРІ ЛІМІТИ',
-    svc_h2: 'Три чіткі формати робіт із зрозумілими критеріями приймання',
-    svc_sub: 'Перед початком погоджуємо колонки, обсяг рядків та 1 включену правку. Також доступна коротка локалізація/вичитка UA / EN / RU (до 500 слів).',
-    s1_tag: 'ОСНОВНА ПОСЛУГА #1',
+    fact_1_v: '24–48 год · фіксований обсяг',
+    fact_2_k: 'Мови',
+    fact_2_v: 'UA / EN / RU · CET (UTC+1)',
+    fact_3_k: 'Гарантія',
+    fact_3_v: 'Change Log + 1 раунд правок',
+    spec_synthetic: 'Синтетичний демо-набір · 20 рядків',
+    spec_before: 'До (брудний)',
+    spec_after: 'Після (чистий)',
+    spec_col_item: 'Позиція / Примітка',
+    spec_col_price: 'Ціна',
+    spec_col_status: 'Аудит',
+    spec_m_rows: 'Унікальних рядків',
+    spec_m_sku: 'Нулі збережено',
+    spec_m_safe: 'Формули знешкоджено',
+    spec_m_enc: 'Сумісно з Excel',
+    svc_h2: 'Три фіксовані формати робіт із чіткими критеріями приймання',
+    svc_sub: 'До старту погоджуємо колонки, ліміт рядків та 1 включену правку. Короткий переклад або вичитка UA / EN / RU (до 500 слів) — за запитом.',
+    s1_tag: 'Основна послуга',
     s1_price: '900 ₴ / $20',
+    s1_cap: 'до 1 000 рядків · 24 год',
     s1_title: 'Очищення та дедуплікація Excel / CSV',
-    s1_desc: 'Очищення та нормалізація до 1 000 рядків за узгодженим ключем дублів: готовий UTF-8 BOM CSV, оформлений .xlsx і детальний Change Log.',
+    s1_desc: 'Нормалізація таблиці за узгодженим ключем дублів: готовий UTF-8 BOM CSV, оформлений .xlsx і порядковий журнал змін.',
     s1_b1: 'Зберігає кирилицю та провідні нулі (артикули, індекси, ID)',
     s1_b2: 'Знешкоджує небезпечні формули Excel (=, +, -, @)',
     s1_b3: 'Нормалізує валюти та позначає кожне порожнє обов’язкове поле',
-    s2_tag: 'ОСНОВНА ПОСЛУГА #2',
+    s2_tag: 'Збір даних',
     s2_price: '1 400 ₴ / $30',
-    s2_title: 'Збір каталогу чи бази (до 100 позицій)',
-    s2_desc: 'Структурований каталог товарів або довідник компаній із вашої вигрузки чи відкритих публічних сторінок із посиланням на джерело у кожному рядку.',
+    s2_cap: 'до 100 позицій · 24–48 год',
+    s2_title: 'Каталог або B2B-довідник із посиланнями',
+    s2_desc: 'Структурована база товарів чи компаній із вашої вигрузки або відкритих публічних сторінок із точним URL джерела в кожному рядку.',
     s2_b1: 'Лише відкриті публічні сторінки (без обходу авторизації чи обмежень)',
-    s2_b2: 'Точне посилання на джерело та дата перевірки для кожного запису',
+    s2_b2: 'Точний URL джерела та дата перевірки для кожного запису',
     s2_b3: 'Відсутні дані чесно позначені прапорцями — нуль вигаданих контактів',
-    s3_tag: 'ВЕБ-ВІДЖЕТ',
+    s3_tag: 'Веб-інструмент',
     s3_price: '1 800 ₴ / $40',
+    s3_cap: '1 HTML-файл · 48 год',
     s3_title: 'Адаптивний HTML5/JS калькулятор або віджет',
-    s3_desc: 'Легкий автономний калькулятор вартості, форма розрахунку замовлення чи промо-віджет для вашого сайту без бекенду та абонплат.',
+    s3_desc: 'Легкий автономний калькулятор вартості, форма кошторису чи промо-віджет для вашого сайту без бекенду та щомісячних платежів.',
     s3_b1: 'Коректно працює на смартфонах і ПК без сторонніх залежностей',
     s3_b2: 'Копіювання кошторису текстом та експорт у Excel UTF-8 BOM CSV',
-    s3_b3: 'Перемикач мов UA / EN / RU + 1 правка включена у вартість',
-    s_cta: 'Узгодити обсяг і тест',
-    demo_eyebrow: 'ІНТЕРАКТИВНЕ ДЕМО — ПРАЦЮЄ У БРАУЗЕРІ',
-    demo_h2: 'Перевірте очищення таблиці у Excel CSV та Markdown прямо зараз',
-    demo_sub: 'Перемикайте синтетичні демо-набори нижче. Експорт CSV додає UTF-8 BOM та захист від ін’єкції формул.',
-    demo_p1: 'Тестова таблиця постачальників (DEMO)',
-    demo_p2: 'Перевірка формул і нулів (DEMO)',
-    demo_strip: 'Очистити символи валют у чисті числа',
-    demo_source_h: 'Вихідна демо-таблиця (кирилиця, провідні нулі та валюти)',
-    demo_out_h: 'Попередній перегляд очищеного результату',
+    s3_b3: 'Опціональний перемикач UA / EN / RU + 1 правка у вартості',
+    s_cta: 'Узгодити обсяг',
+    demo_h2: 'Перевірте очищення таблиці в Excel CSV та Markdown наживо',
+    demo_sub: 'Перемикайте синтетичні демо-набори нижче — уся обробка працює локально в браузері з UTF-8 BOM і захистом від формул.',
+    demo_p1: 'Таблиця постачальників (DEMO)',
+    demo_p2: 'Формули та нулі (DEMO)',
+    demo_strip: 'Очистити валюти в чисті числа',
+    demo_source_h: 'Вихідна таблиця (кирилиця, нулі, валюти)',
+    demo_out_h: 'Очищений результат',
     demo_dl_csv: 'Завантажити Excel CSV',
     demo_cp_md: 'Копіювати Markdown',
-    proofs_eyebrow: 'ПЕРЕВІРЕНІ ДЕМО-ЗРАЗКИ · ОЦІНІТЬ ЯКІСТЬ ДО СТАРТУ',
-    proofs_h2: 'Три позначені демо-файли для перевірки формату',
-    proofs_sub: 'Усі файли нижче чесно позначені як демонстраційні (синтетичні або публічні тестові дані), щоб ви бачили реальний стандарт оформлення.',
+    reels_h2: 'Вертикальний монтаж 9:16 для Reels, TikTok та Shorts',
+    reels_sub: '15-секундні демонстраційні ролики власного монтажу: ритм під біт, безпечні зони титрів, кольорокорекція та зведений стереозвук -14 LUFS.',
+    reel1_tag: 'Івенти · Промо',
+    reel1_title: 'Warsaw Nightlife & VIP Events',
+    reel1_desc: 'Монтаж у біт 124 BPM, теплий контраст шампанського, читабельні титри в safe-zone для івентів і клубних промо.',
+    reel2_tag: 'Нерухомість · Преміум',
+    reel2_title: 'Luxury Mediterranean & Bali Villa',
+    reel2_desc: 'Плавна архітектурна динаміка, акцентні виноски об’єкта, золотий грейд та збалансована лаунж-доріжка -14 LUFS.',
+    reels_cta_note: 'Потрібен тестовий 15-секундний монтаж із ваших сирих матеріалів за 24 години?',
+    reels_cta_btn: 'Замовити тестовий ролик',
+    proofs_h2: 'Перевірені демо-файли для оцінки стандарту роботи',
+    proofs_sub: 'Усі файли чесно позначені як демонстраційні (синтетичні або відкриті тестові дані), щоб ви перевірили якість оформлення до початку задачі.',
     d1_title: 'Очищення таблиці «До / Після»',
     d1_desc: '20 брудних синтетичних рядків очищено до 16 унікальних: збережено артикули з нулями, знешкоджено формули, додано 2-аркушевий .xlsx з Change Log.',
     d2_title: 'Довідник на 10 публічних компаній',
@@ -148,72 +212,91 @@ const I18N = {
     d_dl_csv: 'Завантажити .csv',
     d_view_log: 'Журнал змін',
     d_open_widget: 'Відкрити живий віджет',
-    book_eyebrow: 'ШВИДКИЙ СТАРТ · ПОГОДЖЕННЯ ДО ОПЛАТИ',
-    book_h2: 'Надішліть приклад файлу або коротке ТЗ',
-    book_sub: 'Опишіть колонки, кількість рядків або вимоги до віджета українською, англійською чи російською. Погоджуємо обсяг, термін і спосіб розрахунку до старту робіт.',
+    book_h2: 'Надішліть приклад файлу, сирі відео або коротке ТЗ',
+    book_sub: 'Опишіть задачу українською, англійською чи російською — погоджуємо точний обсяг, термін і платформу розрахунку до старту робіт.',
+    book_direct_lbl: 'Пряма пошта:',
     book_btn_email: 'Надіслати ТЗ на пошту',
+    book_btn_useme: 'Профіль і угода на Useme',
     book_btn_kabanchik: 'Замовити на Kabanchik.ua',
-    book_btn_useme: 'Оформити через Useme',
     book_btn_copy: 'Скопіювати шаблон ТЗ',
-    book_pay_note: 'Спосіб оплати та умови платформи узгоджуються заздалегідь до початку виконання.',
+    book_pay_note: 'Усі умови, ліміти та спосіб оплати фіксуємо прозоро до початку виконання.',
     footer_note: 'Статичне портфоліо без трекерів · UA / EN / RU',
-    brief_copied: 'Шаблон ТЗ скопійовано — вставте його в Kabanchik, Useme, Telegram або лист.',
-    email_unconfigured: 'Пряма пошта вказується після підтвердження — скористайтеся шаблоном ТЗ або платформою.'
+    brief_copied: 'Шаблон ТЗ скопійовано — вставте його в лист, Useme, Telegram або Freelancehunt.'
   },
   ru: {
     nav_services: 'Услуги',
     nav_demo: 'Живое демо',
+    nav_reels: 'Видео Reels',
     nav_proofs: 'Примеры файлов',
-    nav_book: 'Запрос образца',
-    hero_eyebrow: 'ЧАСОВОЙ ПОЯС CET · UA / EN / RU · ФИКСИРОВАННЫЙ ОБЪЕМ',
-    hero_h1: 'Чистые таблицы Excel/CSV, каталоги со ссылками и легкие веб-виджеты.',
-    hero_lead: 'Понятные лимиты строк, кодировка UTF-8 BOM для Excel, прозрачный журнал изменений и ноль ежемесячных подписок. Проверьте помеченные демо ниже до заказа.',
-    hero_cta_primary: 'Запросить тестовый фрагмент',
-    hero_cta_secondary: 'Проверить демо вживую',
+    nav_book: 'Отправить ТЗ',
+    hero_h1: 'Чистые таблицы Excel/CSV, каталоги с источниками и легкие веб-виджеты.',
+    hero_lead: 'Фиксированный объем без подписок: кодировка UTF-8 BOM, сохраненные артикулы с нулями, обезвреженные формулы и прозрачный журнал изменений за 24–48 ч.',
+    hero_cta_primary: 'Отправить тестовый фрагмент',
+    hero_cta_reels: 'Смотреть 9:16 Reels',
     fact_1_k: 'Срок',
-    fact_1_v: '24–48ч в фиксированном объеме',
-    fact_2_k: 'Оплата',
-    fact_2_v: 'Согласованная платформа или условия до старта',
-    fact_3_k: 'Правки',
-    fact_3_v: '1 раунд правок по ТЗ включен',
-    svc_eyebrow: 'УСЛУГИ В ФИКСИРОВАННОМ ОБЪЕМЕ · ЧЕТКИЕ ЛИМИТЫ',
-    svc_h2: 'Три сфокусированных формата с прозрачными критериями приемки',
-    svc_sub: 'До старта фиксируем колонки, лимит строк и 1 включенную правку. Также доступна короткая локализация/вычитка UA / EN / RU (до 500 слов).',
-    s1_tag: 'ОСНОВНАЯ УСЛУГА #1',
+    fact_1_v: '24–48 ч · фиксированный объем',
+    fact_2_k: 'Языки',
+    fact_2_v: 'UA / EN / RU · CET (UTC+1)',
+    fact_3_k: 'Гарантия',
+    fact_3_v: 'Change Log + 1 раунд правок',
+    spec_synthetic: 'Синтетический демо-набор · 20 строк',
+    spec_before: 'До (грязный)',
+    spec_after: 'После (чистый)',
+    spec_col_item: 'Позиция / Заметка',
+    spec_col_price: 'Цена',
+    spec_col_status: 'Аудит',
+    spec_m_rows: 'Уникальных строк',
+    spec_m_sku: 'Нули сохранены',
+    spec_m_safe: 'Формулы обезврежены',
+    spec_m_enc: 'Совместимо с Excel',
+    svc_h2: 'Три фиксированных формата работ с прозрачной приемкой',
+    svc_sub: 'До старта фиксируем колонки, лимит строк и 1 включенную правку. Короткая локализация или вычитка UA / EN / RU (до 500 слов) — по запросу.',
+    s1_tag: 'Основная услуга',
     s1_price: '900 ₴ / $20',
+    s1_cap: 'до 1 000 строк · 24 ч',
     s1_title: 'Очистка и дедупликация Excel / CSV',
-    s1_desc: 'Очистка и нормализация до 1 000 строк по согласованному ключу дублей: готовый UTF-8 BOM CSV, оформленный .xlsx и подробный Change Log.',
+    s1_desc: 'Нормализация таблицы по согласованному ключу дублей: готовый UTF-8 BOM CSV, оформленный .xlsx и построчный журнал изменений.',
     s1_b1: 'Сохраняет кириллицу и ведущие нули (артикулы, индексы, ID)',
     s1_b2: 'Обезвреживает опасные формулы Excel (=, +, -, @)',
     s1_b3: 'Нормализует валюты и помечает каждое пустое обязательное поле',
-    s2_tag: 'ОСНОВНАЯ УСЛУГА #2',
+    s2_tag: 'Сбор данных',
     s2_price: '1 400 ₴ / $30',
-    s2_title: 'Сбор каталога или базы (до 100 позиций)',
-    s2_desc: 'Структурированный каталог товаров или справочник компаний из вашей выгрузки или открытых публичных страниц со ссылкой на источник в каждой строке.',
+    s2_cap: 'до 100 позиций · 24–48 ч',
+    s2_title: 'Каталог или B2B-справочник со ссылками',
+    s2_desc: 'Структурированная база товаров или компаний из вашей выгрузки или открытых публичных страниц с точным URL источника в каждой строке.',
     s2_b1: 'Только открытые публичные страницы (без обхода авторизации и защит)',
     s2_b2: 'Точный URL источника и дата проверки для каждой записи',
     s2_b3: 'Отсутствующие данные явно помечены — ноль выдуманных контактов',
-    s3_tag: 'ВЕБ-ВИДЖЕТ',
+    s3_tag: 'Веб-инструмент',
     s3_price: '1 800 ₴ / $40',
+    s3_cap: '1 HTML-файл · 48 ч',
     s3_title: 'Адаптивный HTML5/JS калькулятор или виджет',
-    s3_desc: 'Легкий автономный калькулятор стоимости, форма расчета заказа или промо-виджет для сайта без бэкенда и абонплат.',
+    s3_desc: 'Легкий автономный калькулятор стоимости, форма сметы или промо-виджет для сайта без бэкенда и ежемесячных подписок.',
     s3_b1: 'Корректно работает на смартфонах и ПК без внешних зависимостей',
     s3_b2: 'Копирование сметы текстом и экспорт в Excel UTF-8 BOM CSV',
-    s3_b3: 'Переключатель языков UA / EN / RU + 1 правка включена',
-    s_cta: 'Согласовать объем и тест',
-    demo_eyebrow: 'ИНТЕРАКТИВНОЕ ДЕМО — РАБОТАЕТ В БРАУЗЕРЕ',
-    demo_h2: 'Проверьте очистку таблицы в Excel CSV и Markdown прямо сейчас',
-    demo_sub: 'Переключайте синтетические демо-наборы ниже. Экспорт CSV включает UTF-8 BOM и защиту от инъекции формул.',
-    demo_p1: 'Тестовая таблица поставщиков (DEMO)',
-    demo_p2: 'Проверка формул и нулей (DEMO)',
-    demo_strip: 'Очистить символы валют в чистые числа',
-    demo_source_h: 'Исходная демо-таблица (кириллица, ведущие нули и валюты)',
-    demo_out_h: 'Предпросмотр очищенного результата',
+    s3_b3: 'Опциональный переключатель UA / EN / RU + 1 правка в цене',
+    s_cta: 'Согласовать объем',
+    demo_h2: 'Проверьте очистку таблицы в Excel CSV и Markdown вживую',
+    demo_sub: 'Переключайте синтетические демо-наборы ниже — обработка идет локально в браузере с UTF-8 BOM и защитой от формул.',
+    demo_p1: 'Таблица поставщиков (DEMO)',
+    demo_p2: 'Формулы и нули (DEMO)',
+    demo_strip: 'Очистить валюты в чистые числа',
+    demo_source_h: 'Исходная таблица (кириллица, нули, валюты)',
+    demo_out_h: 'Очищенный результат',
     demo_dl_csv: 'Скачать Excel CSV',
     demo_cp_md: 'Копировать Markdown',
-    proofs_eyebrow: 'ПРОВЕРЕННЫЕ ДЕМО-ОБРАЗЦЫ · ОЦЕНИТЕ КАЧЕСТВО ДО СТАРТА',
-    proofs_h2: 'Три помеченных демо-файла для проверки формата',
-    proofs_sub: 'Все файлы ниже честно помечены как демонстрационные (синтетические или публичные тестовые данные), чтобы вы видели реальный стандарт оформления.',
+    reels_h2: 'Вертикальный монтаж 9:16 для Reels, TikTok и Shorts',
+    reels_sub: '15-секундные демонстрационные ролики собственного монтажа: ритм под бит, безопасные зоны титров, цветокоррекция и сведенный стереозвук -14 LUFS.',
+    reel1_tag: 'Ивенты · Промо',
+    reel1_title: 'Warsaw Nightlife & VIP Events',
+    reel1_desc: 'Монтаж в бит 124 BPM, теплый контраст шампанского, читаемые титры в safe-zone для ивентов и клубных анонсов.',
+    reel2_tag: 'Недвижимость · Премиум',
+    reel2_title: 'Luxury Mediterranean & Bali Villa',
+    reel2_desc: 'Плавная архитектурная динамика, аккуратные выноски объекта, золотой грейд и сбалансированная лаунж-дорожка -14 LUFS.',
+    reels_cta_note: 'Нужен тестовый 15-секундный монтаж из ваших исходников за 24 часа?',
+    reels_cta_btn: 'Заказать тестовый ролик',
+    proofs_h2: 'Проверенные демо-файлы для оценки стандарта работы',
+    proofs_sub: 'Все файлы честно помечены как демонстрационные (синтетические или открытые тестовые данные), чтобы вы видели реальное оформление до старта.',
     d1_title: 'Очистка таблицы «До / После»',
     d1_desc: '20 грязных синтетических строк очищено до 16 уникальных: сохранены артикулы с нулями, обезврежены формулы, добавлен 2-листовой .xlsx с Change Log.',
     d2_title: 'Справочник на 10 публичных компаний',
@@ -224,17 +307,16 @@ const I18N = {
     d_dl_csv: 'Скачать .csv',
     d_view_log: 'Журнал изменений',
     d_open_widget: 'Открыть живой виджет',
-    book_eyebrow: 'БЫСТРЫЙ СТАРТ · СОГЛАСОВАНИЕ ДО ОПЛАТЫ',
-    book_h2: 'Пришлите пример файла или короткое ТЗ',
-    book_sub: 'Опишите колонки, объем строк или требования к виджету на украинском, английском или русском. Согласуем объем, срок и способ расчета до начала работы.',
+    book_h2: 'Пришлите пример файла, исходники видео или короткое ТЗ',
+    book_sub: 'Опишите задачу на украинском, английском или русском — согласуем точный объем, срок и способ расчета до старта работ.',
+    book_direct_lbl: 'Прямая почта:',
     book_btn_email: 'Отправить ТЗ на почту',
+    book_btn_useme: 'Профиль и сделка на Useme',
     book_btn_kabanchik: 'Заказать на Kabanchik.ua',
-    book_btn_useme: 'Оформить через Useme',
     book_btn_copy: 'Скопировать шаблон ТЗ',
-    book_pay_note: 'Способ оплаты и условия платформы согласуются заранее до начала выполнения.',
+    book_pay_note: 'Все условия, лимиты и способ оплаты фиксируются заранее до начала выполнения.',
     footer_note: 'Статическое портфолио без трекеров · UA / EN / RU',
-    brief_copied: 'Шаблон ТЗ скопирован — вставьте его в Kabanchik, Useme, Telegram или письмо.',
-    email_unconfigured: 'Прямая почта добавляется после подтверждения — используйте шаблон ТЗ или выбранную платформу.'
+    brief_copied: 'Шаблон ТЗ скопирован — вставьте его в письмо, Useme, Telegram или Freelancehunt.'
   }
 };
 
@@ -258,11 +340,20 @@ const PRESETS = {
 
   let currentLang = 'ua';
   let currentPreset = 'eu';
+  let specimenMode = 'after';
 
   const els = {
     btnEn: document.getElementById('btnLangEn'),
     btnUa: document.getElementById('btnLangUa'),
     btnRu: document.getElementById('btnLangRu'),
+    btnMenuToggle: document.getElementById('btnMenuToggle'),
+    mobileNav: document.getElementById('mobileNav'),
+    btnSpecBefore: document.getElementById('btnSpecBefore'),
+    btnSpecAfter: document.getElementById('btnSpecAfter'),
+    specimenBody: document.getElementById('specimenBody'),
+    mRows: document.getElementById('mRows'),
+    mSku: document.getElementById('mSku'),
+    mSafe: document.getElementById('mSafe'),
     presetEu: document.getElementById('presetEu'),
     presetSaas: document.getElementById('presetSaas'),
     chkCurrency: document.getElementById('demoCleanCurrency'),
@@ -273,6 +364,7 @@ const PRESETS = {
     btnCsv: document.getElementById('btnDemoCsv'),
     btnMd: document.getElementById('btnDemoMd'),
     ctaEmail: document.getElementById('ctaEmail'),
+    directEmailText: document.getElementById('directEmailText'),
     ctaKabanchik: document.getElementById('ctaKabanchik'),
     ctaUseme: document.getElementById('ctaUseme'),
     btnCopyBrief: document.getElementById('btnCopyBrief')
@@ -280,17 +372,14 @@ const PRESETS = {
 
   function applyConfigLinks() {
     if (SITE_CONFIG.contactEmail && SITE_CONFIG.contactEmail.includes('@')) {
-      els.ctaEmail.href = `mailto:${SITE_CONFIG.contactEmail}?subject=Fixed-Scope%20Task%20Brief`;
+      els.ctaEmail.href = `mailto:${SITE_CONFIG.contactEmail}?subject=FASTSTACK.DATA%20Task%20Brief`;
       els.ctaEmail.hidden = false;
+      if (els.directEmailText) {
+        els.directEmailText.href = `mailto:${SITE_CONFIG.contactEmail}`;
+        els.directEmailText.textContent = SITE_CONFIG.contactEmail;
+      }
     } else {
       els.ctaEmail.hidden = true;
-    }
-
-    if (SITE_CONFIG.kabanchikProfileUrl && SITE_CONFIG.kabanchikProfileUrl.startsWith('https://')) {
-      els.ctaKabanchik.href = SITE_CONFIG.kabanchikProfileUrl;
-      els.ctaKabanchik.hidden = false;
-    } else {
-      els.ctaKabanchik.hidden = true;
     }
 
     if (SITE_CONFIG.usemeProfileUrl && SITE_CONFIG.usemeProfileUrl.startsWith('https://')) {
@@ -299,6 +388,53 @@ const PRESETS = {
     } else {
       els.ctaUseme.hidden = true;
     }
+
+    if (SITE_CONFIG.kabanchikProfileUrl && SITE_CONFIG.kabanchikProfileUrl.startsWith('https://')) {
+      els.ctaKabanchik.href = SITE_CONFIG.kabanchikProfileUrl;
+      els.ctaKabanchik.hidden = false;
+    } else {
+      els.ctaKabanchik.hidden = true;
+    }
+  }
+
+  function renderSpecimen() {
+    const state = SPECIMEN_DATA[specimenMode];
+    els.specimenBody.textContent = '';
+    state.rows.forEach((r) => {
+      const tr = document.createElement('tr');
+      const tdSku = document.createElement('td');
+      tdSku.textContent = r.sku;
+      if (r.bad) tdSku.className = 'cell-bad';
+      if (r.ok) tdSku.className = 'cell-ok';
+      if (r.muted) tdSku.className = 'cell-muted';
+
+      const tdItem = document.createElement('td');
+      tdItem.textContent = r.item;
+      if (r.muted) tdItem.className = 'cell-muted';
+
+      const tdPrice = document.createElement('td');
+      tdPrice.textContent = r.price;
+      if (r.muted) tdPrice.className = 'cell-muted';
+
+      const tdStatus = document.createElement('td');
+      const pill = document.createElement('span');
+      pill.className = 'audit-pill ' + (r.ok ? 'is-ok' : 'is-bad');
+      pill.textContent = r.status[currentLang] || r.status.en;
+      tdStatus.appendChild(pill);
+
+      tr.append(tdSku, tdItem, tdPrice, tdStatus);
+      els.specimenBody.appendChild(tr);
+    });
+
+    els.mRows.textContent = state.mRows[currentLang] || state.mRows.en;
+    els.mSku.textContent = state.mSku[currentLang] || state.mSku.en;
+    els.mSafe.textContent = state.mSafe[currentLang] || state.mSafe.en;
+
+    const isBefore = specimenMode === 'before';
+    els.btnSpecBefore.classList.toggle('is-active', isBefore);
+    els.btnSpecBefore.setAttribute('aria-pressed', String(isBefore));
+    els.btnSpecAfter.classList.toggle('is-active', !isBefore);
+    els.btnSpecAfter.setAttribute('aria-pressed', String(!isBefore));
   }
 
   function cleanCurrency(val) {
@@ -391,11 +527,35 @@ const PRESETS = {
       btn.classList.toggle('is-active', k === currentLang);
       btn.setAttribute('aria-pressed', String(k === currentLang));
     });
+    renderSpecimen();
   }
 
   els.btnEn.addEventListener('click', () => setLang('en'));
   els.btnUa.addEventListener('click', () => setLang('ua'));
   els.btnRu.addEventListener('click', () => setLang('ru'));
+
+  els.btnMenuToggle.addEventListener('click', () => {
+    const open = els.mobileNav.hidden;
+    els.mobileNav.hidden = !open;
+    els.btnMenuToggle.setAttribute('aria-expanded', String(open));
+  });
+
+  els.mobileNav.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      els.mobileNav.hidden = true;
+      els.btnMenuToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  els.btnSpecBefore.addEventListener('click', () => {
+    specimenMode = 'before';
+    renderSpecimen();
+  });
+
+  els.btnSpecAfter.addEventListener('click', () => {
+    specimenMode = 'after';
+    renderSpecimen();
+  });
 
   els.presetEu.addEventListener('click', () => {
     currentPreset = 'eu';
@@ -443,20 +603,20 @@ const PRESETS = {
 
   els.btnCopyBrief.addEventListener('click', async () => {
     const template = currentLang === 'ua'
-      ? 'Тип задачі (Очищення CSV/Excel | Каталог до 100 рядків | HTML5/JS віджет):\nКількість рядків / колонок або посилання:\nБажаний формат (XLSX / CSV / HTML):\nБажаний термін (24–48 год):'
+      ? 'Тип задачі (Очищення CSV/Excel | Каталог до 100 рядків | HTML5/JS віджет | 9:16 Reels монтаж):\nОбсяг / посилання на зразок або сирі кліпи:\nПотрібний формат (XLSX / CSV / HTML / MP4 9:16):\nБажаний термін (24–48 год):'
       : (currentLang === 'ru'
-        ? 'Тип задачи (Очистка CSV/Excel | Каталог до 100 строк | HTML5/JS виджет):\nКоличество строк / колонок или ссылки:\nНужный формат (XLSX / CSV / HTML):\nЖелаемый срок (24–48 ч):'
-        : 'Task type (CSV/Excel Cleanup | 100-Row Sourced Catalog | HTML5/JS Widget):\nRow count / target columns or public URLs:\nRequired format (XLSX / CSV / HTML):\nTarget turnaround (24–48h):');
+        ? 'Тип задачи (Очистка CSV/Excel | Каталог до 100 строк | HTML5/JS виджет | 9:16 Reels монтаж):\nОбъем / ссылка на пример или исходники:\nНужный формат (XLSX / CSV / HTML / MP4 9:16):\nЖелаемый срок (24–48 ч):'
+        : 'Task type (CSV/Excel Cleanup | 100-Row Sourced Catalog | HTML5/JS Widget | 9:16 Reels Edit):\nVolume / link to sample file or raw clips:\nRequired format (XLSX / CSV / HTML / MP4 9:16):\nTarget turnaround (24–48h):');
     try {
       await navigator.clipboard.writeText(template);
       els.contactStatus.textContent = I18N[currentLang].brief_copied;
     } catch {
-      els.contactStatus.textContent = I18N[currentLang].email_unconfigured;
+      els.contactStatus.textContent = SITE_CONFIG.contactEmail;
     }
   });
 
   applyConfigLinks();
   setLang('ua');
+  renderSpecimen();
   renderDemo();
 })();
-

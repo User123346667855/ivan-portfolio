@@ -1,201 +1,244 @@
 <!doctype html>
-<html lang="en">
+<html lang="uk">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Clean Spreadsheets, Sourced Catalogs &amp; Lightweight Web Widgets</title>
-  <meta name="description" content="Fixed-scope Excel/CSV cleanup, structured public catalog building, and responsive HTML5/JS micro-widgets in UA, EN, and RU. Inspect live demos before ordering.">
+  <title>FASTSTACK.DATA — Excel/CSV Cleanup, Sourced Catalogs, Web Widgets &amp; 9:16 Reels</title>
+  <meta name="description" content="Fixed-scope Excel/CSV cleanup, verified public catalogs, lightweight HTML5/JS widgets, and 9:16 vertical Reels editing in UA, EN, and RU. Inspect live proof before ordering.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="nav-bar">
-    <div class="wrap nav-inner">
-      <a class="wordmark" href="#top">FASTSTACK<span>.DATA</span></a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#reels">Video Reels</a>
-        <a href="#services" data-i18n="nav_services">Services</a>
-        <a href="#live-demo" data-i18n="nav_demo">Live Demo</a>
-        <a href="#proofs" data-i18n="nav_proofs">Demo Files</a>
-        <a href="#book" data-i18n="nav_book">Request Sample</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="FASTSTACK.DATA home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">FASTSTACK<strong>.DATA</strong></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#services" data-i18n="nav_services">Послуги</a>
+        <a href="#live-demo" data-i18n="nav_demo">Живе демо</a>
+        <a href="#reels" data-i18n="nav_reels">Відео Reels</a>
+        <a href="#proofs" data-i18n="nav_proofs">Зразки файлів</a>
+        <a href="#book" data-i18n="nav_book">Надіслати ТЗ</a>
       </nav>
-      <div class="lang-switch" role="group" aria-label="Language switch">
-        <button id="btnLangEn" class="lang-btn is-active" type="button" aria-pressed="true">EN</button>
-        <button id="btnLangUa" class="lang-btn" type="button" aria-pressed="false">UA</button>
-        <button id="btnLangRu" class="lang-btn" type="button" aria-pressed="false">RU</button>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button id="btnLangEn" class="lang-btn" type="button" aria-pressed="false">EN</button>
+          <button id="btnLangUa" class="lang-btn is-active" type="button" aria-pressed="true">UA</button>
+          <button id="btnLangRu" class="lang-btn" type="button" aria-pressed="false">RU</button>
+        </div>
+        <button id="btnMenuToggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle navigation">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5.5H17M3 10H17M3 14.5H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/>
+          </svg>
+        </button>
       </div>
     </div>
+
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <div class="wrap mobile-nav-list">
+        <a href="#services" data-i18n="nav_services">Послуги</a>
+        <a href="#live-demo" data-i18n="nav_demo">Живе демо</a>
+        <a href="#reels" data-i18n="nav_reels">Відео Reels</a>
+        <a href="#proofs" data-i18n="nav_proofs">Зразки файлів</a>
+        <a href="#book" data-i18n="nav_book">Надіслати ТЗ</a>
+      </div>
+    </nav>
   </header>
 
   <main id="main">
-    <!-- HERO -->
+    <!-- FIRST VIEWPORT THESIS: IMMEDIATE LIVE BEFORE/AFTER SPECIMEN -->
     <section id="top" class="hero">
-      <div class="wrap hero-grid">
+      <div class="wrap hero-layout">
         <div class="hero-copy">
-          <p class="eyebrow" data-i18n="hero_eyebrow">CET TIMEZONE &middot; UA / EN / RU &middot; FIXED SCOPE</p>
-          <h1 data-i18n="hero_h1">Clean Excel/CSV tables, sourced catalogs, and lightweight web widgets.</h1>
-          <p class="lead" data-i18n="hero_lead">Clear scope caps, Excel-safe UTF-8 BOM encoding, transparent change logs, and zero monthly SaaS fees. Inspect the labeled demos below or send a small sample task first.</p>
+          <h1 data-i18n="hero_h1">Чисті таблиці Excel/CSV, каталоги з джерелами та легкі веб-віджети.</h1>
+          <p class="hero-lead" data-i18n="hero_lead">Фіксований обсяг без підписок: правильне кодування UTF-8 BOM, збережені артикули з нулями, знешкоджені формули та прозорий журнал змін за 24–48 год.</p>
+
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#book" data-i18n="hero_cta_primary">Request Small Sample</a>
-            <a class="btn btn-outline" href="#live-demo" data-i18n="hero_cta_secondary">Try Live Extractor Demo</a>
+            <a class="btn btn-primary" href="#book" data-i18n="hero_cta_primary">Надіслати тестовий фрагмент</a>
+            <a class="btn btn-secondary" href="#reels" data-i18n="hero_cta_reels">Дивитись 9:16 Reels</a>
           </div>
-          <dl class="facts-row">
-            <div>
-              <dt data-i18n="fact_1_k">Turnaround</dt>
-              <dd data-i18n="fact_1_v">24–48h fixed scope</dd>
+
+          <dl class="sla-strip">
+            <div class="sla-item">
+              <dt data-i18n="fact_1_k">Термін</dt>
+              <dd data-i18n="fact_1_v">24–48 год · фіксований обсяг</dd>
             </div>
-            <div>
-              <dt data-i18n="fact_2_k">Settlement</dt>
-              <dd data-i18n="fact_2_v">Approved platform or agreed terms</dd>
+            <div class="sla-item">
+              <dt data-i18n="fact_2_k">Мови</dt>
+              <dd data-i18n="fact_2_v">UA / EN / RU · CET (UTC+1)</dd>
             </div>
-            <div>
-              <dt data-i18n="fact_3_k">Revisions</dt>
-              <dd data-i18n="fact_3_v">1 scope revision included</dd>
+            <div class="sla-item">
+              <dt data-i18n="fact_3_k">Гарантія</dt>
+              <dd data-i18n="fact_3_v">Change Log + 1 раунд правок</dd>
             </div>
           </dl>
         </div>
 
-        <aside class="hero-proof-frame" aria-label="Demo cleaner output snapshot">
-          <div class="frame-bar">
-            <span class="dot"></span>
-            <span class="dot"></span>
-            <span class="dot"></span>
-            <span class="frame-title">clean_sheet.py &middot; DEMO audit output</span>
+        <!-- LIVE INTERACTIVE BEFORE -> AFTER SPREADSHEET SPECIMEN -->
+        <aside class="specimen" aria-label="Interactive before and after spreadsheet audit">
+          <div class="specimen-top">
+            <div class="specimen-id">
+              <span class="specimen-file">messy_DEMO.csv &rarr; clean_catalog.xlsx</span>
+              <span class="specimen-note" data-i18n="spec_synthetic">Синтетичний демо-набір · 20 рядків</span>
+            </div>
+            <div class="specimen-switch" role="group" aria-label="Before and after toggle">
+              <button id="btnSpecBefore" class="spec-btn" type="button" aria-pressed="false" data-i18n="spec_before">До (брудний)</button>
+              <button id="btnSpecAfter" class="spec-btn is-active" type="button" aria-pressed="true" data-i18n="spec_after">Після (чистий)</button>
+            </div>
           </div>
-          <pre class="terminal-preview"><code>$ python clean_sheet.py --key sku --input messy_DEMO.csv
-Input rows:               20 (synthetic DEMO)
-Unique output rows:       16 (4 duplicates merged/removed)
-Leading-zero SKUs kept:   16 (00007, 00482, 01001 intact)
-Formula cells sanitized:   4 (=, +, -, @ neutralized)
-Missing values flagged:    3 (1 price, 2 emails)
-Exports: UTF-8 BOM CSV + 2-sheet .xlsx + Change Log</code></pre>
+
+          <div class="specimen-table-wrap">
+            <table class="specimen-table">
+              <thead>
+                <tr>
+                  <th>SKU</th>
+                  <th data-i18n="spec_col_item">Позиція / Примітка</th>
+                  <th data-i18n="spec_col_price">Ціна</th>
+                  <th data-i18n="spec_col_status">Аудит</th>
+                </tr>
+              </thead>
+              <tbody id="specimenBody"></tbody>
+            </table>
+          </div>
+
+          <div class="specimen-metrics" id="specimenMetrics">
+            <div class="metric-cell">
+              <span class="metric-val" id="mRows">16 / 20</span>
+              <span class="metric-lbl" data-i18n="spec_m_rows">Унікальних рядків</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-val" id="mSku">100%</span>
+              <span class="metric-lbl" data-i18n="spec_m_sku">Нулі збережено</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-val" id="mSafe">4 / 4</span>
+              <span class="metric-lbl" data-i18n="spec_m_safe">Формули знешкоджено</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-val">UTF-8 BOM</span>
+              <span class="metric-lbl" data-i18n="spec_m_enc">Сумісно з Excel</span>
+            </div>
+          </div>
         </aside>
       </div>
     </section>
 
-    <!-- VIDEO REELS SHOWCASE -->
-    <section id="reels" class="section-block">
+    <!-- FIXED-SCOPE SERVICES: HAIRLINE ARCHITECTURAL LEDGER (NO COOKIE-CUTTER CARDS) -->
+    <section id="services" class="section-light">
       <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">9:16 VERTICAL EDITING &middot; REELS / TIKTOK / SHORTS</p>
-          <h2>Short-Form Video Editing Showcases (1080&times;1920 &middot; -14 LUFS)</h2>
-          <p class="subcopy">Self-produced 15-second vertical demo edits demonstrating dynamic pacing, safe-zone typography, transitions, color grading, and balanced stereo sound for events, hospitality, and real estate brands.</p>
+        <div class="section-header-split">
+          <h2 data-i18n="svc_h2">Три фіксовані формати робіт із чіткими критеріями приймання</h2>
+          <p class="section-lead" data-i18n="svc_sub">До старту погоджуємо колонки, ліміт рядків та 1 включену правку. Короткий переклад або вичитка UA / EN / RU (до 500 слів) — за запитом.</p>
         </div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:780px;margin:0 auto;">
-          <article class="product-card" style="text-align:center;">
-            <div class="service-top"><span class="tag tag-accent">DEMO REEL #1 &middot; EVENTS</span><strong class="price-tag">15s &middot; 9:16</strong></div>
-            <h3 style="margin-bottom:12px;">Warsaw Nightlife &amp; VIP Events Promo</h3>
-            <video controls playsinline preload="metadata" style="width:100%;max-height:520px;border-radius:10px;background:#000;">
-              <source src="Reel_1_Warsaw_Events_Promo_9x16.mp4" type="video/mp4">
-            </video>
-            <p style="margin-top:10px;font-size:0.9rem;">Beat-synced cuts, warm champagne contrast, high-contrast captions, original 124 BPM club bed.</p>
+
+        <div class="ledger">
+          <article class="ledger-row is-primary">
+            <div class="ledger-price-col">
+              <span class="ledger-scope" data-i18n="s1_tag">Основна послуга</span>
+              <div class="ledger-price" data-i18n="s1_price">900 ₴ / $20</div>
+              <span class="ledger-cap" data-i18n="s1_cap">до 1 000 рядків · 24 год</span>
+            </div>
+            <div class="ledger-body">
+              <h3 data-i18n="s1_title">Очищення та дедуплікація Excel / CSV</h3>
+              <p data-i18n="s1_desc">Нормалізація таблиці за узгодженим ключем дублів: готовий UTF-8 BOM CSV, оформлений .xlsx і порядковий журнал змін.</p>
+              <ul class="spec-list">
+                <li data-i18n="s1_b1">Зберігає кирилицю та провідні нулі (артикули, індекси, ID)</li>
+                <li data-i18n="s1_b2">Знешкоджує небезпечні формули Excel (=, +, -, @)</li>
+                <li data-i18n="s1_b3">Нормалізує валюти та позначає кожне порожнє обов’язкове поле</li>
+              </ul>
+            </div>
+            <div class="ledger-action">
+              <a class="btn btn-primary" href="#book" data-service="cleanup" data-i18n="s_cta">Узгодити обсяг</a>
+            </div>
           </article>
-          <article class="product-card" style="text-align:center;">
-            <div class="service-top"><span class="tag tag-accent">DEMO REEL #2 &middot; REAL ESTATE</span><strong class="price-tag">15s &middot; 9:16</strong></div>
-            <h3 style="margin-bottom:12px;">Luxury Mediterranean &amp; Bali Villa Showcase</h3>
-            <video controls playsinline preload="metadata" style="width:100%;max-height:520px;border-radius:10px;background:#000;">
-              <source src="Reel_2_Luxury_Real_Estate_9x16.mp4" type="video/mp4">
-            </video>
-            <p style="margin-top:10px;font-size:0.9rem;">Smooth architectural motion, clean property callouts, golden-hour grade, -14 LUFS lounge audio.</p>
+
+          <article class="ledger-row">
+            <div class="ledger-price-col">
+              <span class="ledger-scope" data-i18n="s2_tag">Збір даних</span>
+              <div class="ledger-price" data-i18n="s2_price">1 400 ₴ / $30</div>
+              <span class="ledger-cap" data-i18n="s2_cap">до 100 позицій · 24–48 год</span>
+            </div>
+            <div class="ledger-body">
+              <h3 data-i18n="s2_title">Каталог або B2B-довідник із посиланнями</h3>
+              <p data-i18n="s2_desc">Структурована база товарів чи компаній із вашої вигрузки або відкритих публічних сторінок із точним URL джерела в кожному рядку.</p>
+              <ul class="spec-list">
+                <li data-i18n="s2_b1">Лише відкриті публічні сторінки (без обходу авторизації чи обмежень)</li>
+                <li data-i18n="s2_b2">Точний URL джерела та дата перевірки для кожного запису</li>
+                <li data-i18n="s2_b3">Відсутні дані чесно позначені прапорцями — нуль вигаданих контактів</li>
+              </ul>
+            </div>
+            <div class="ledger-action">
+              <a class="btn btn-secondary" href="#book" data-service="catalog" data-i18n="s_cta">Узгодити обсяг</a>
+            </div>
+          </article>
+
+          <article class="ledger-row">
+            <div class="ledger-price-col">
+              <span class="ledger-scope" data-i18n="s3_tag">Веб-інструмент</span>
+              <div class="ledger-price" data-i18n="s3_price">1 800 ₴ / $40</div>
+              <span class="ledger-cap" data-i18n="s3_cap">1 HTML-файл · 48 год</span>
+            </div>
+            <div class="ledger-body">
+              <h3 data-i18n="s3_title">Адаптивний HTML5/JS калькулятор або віджет</h3>
+              <p data-i18n="s3_desc">Легкий автономний калькулятор вартості, форма кошторису чи промо-віджет для вашого сайту без бекенду та щомісячних платежів.</p>
+              <ul class="spec-list">
+                <li data-i18n="s3_b1">Коректно працює на смартфонах і ПК без сторонніх залежностей</li>
+                <li data-i18n="s3_b2">Копіювання кошторису текстом та експорт у Excel UTF-8 BOM CSV</li>
+                <li data-i18n="s3_b3">Опціональний перемикач UA / EN / RU + 1 правка у вартості</li>
+              </ul>
+            </div>
+            <div class="ledger-action">
+              <a class="btn btn-secondary" href="#book" data-service="widget" data-i18n="s_cta">Узгодити обсяг</a>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- SERVICES -->
-    <section id="services" class="section-block section-alt">
+    <!-- INTERACTIVE BROWSER CLEANER WORKBENCH -->
+    <section id="live-demo" class="section-workbench">
       <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow" data-i18n="svc_eyebrow">FIXED-SCOPE SERVICES &middot; CLEAR CAPS</p>
-          <h2 data-i18n="svc_h2">Three focused deliverables with explicit acceptance criteria</h2>
-          <p class="subcopy" data-i18n="svc_sub">Every job starts with agreed columns, row caps, and one included revision. Short UA / EN / RU localization &amp; proofreading (up to 500 words) is also available on request.</p>
+        <div class="section-header-split">
+          <h2 data-i18n="demo_h2">Перевірте очищення таблиці в Excel CSV та Markdown наживо</h2>
+          <p class="section-lead" data-i18n="demo_sub">Перемикайте синтетичні демо-набори нижче — уся обробка працює локально в браузері з UTF-8 BOM і захистом від формул.</p>
         </div>
 
-        <div class="cards-3">
-          <article class="service-card is-featured">
-            <div class="service-top">
-              <span class="tag tag-accent" data-i18n="s1_tag">CORE OFFER #1</span>
-              <strong class="price-tag" data-i18n="s1_price">900 ₴ / $20</strong>
+        <div class="workbench">
+          <div class="workbench-bar">
+            <div class="preset-group" role="group" aria-label="Demo dataset presets">
+              <button id="presetEu" class="chip is-active" type="button" data-i18n="demo_p1">Таблиця постачальників (DEMO)</button>
+              <button id="presetSaas" class="chip" type="button" data-i18n="demo_p2">Формули та нулі (DEMO)</button>
             </div>
-            <h3 data-i18n="s1_title">Excel / CSV Cleanup &amp; Deduplication</h3>
-            <p data-i18n="s1_desc">Clean and normalize up to 1,000 rows using an agreed duplicate key, delivered as UTF-8 BOM CSV, formatted .xlsx, and a row-level Change Log.</p>
-            <ul class="bullet-list">
-              <li data-i18n="s1_b1">Preserves Cyrillic text and leading zeros (SKUs, postal codes, IDs)</li>
-              <li data-i18n="s1_b2">Neutralizes Excel formula-injection characters (=, +, -, @)</li>
-              <li data-i18n="s1_b3">Normalizes currencies &amp; flags every missing required field</li>
-            </ul>
-            <a class="btn btn-primary full" href="#book" data-service="cleanup" data-i18n="s_cta">Request Scope &amp; Sample</a>
-          </article>
-
-          <article class="service-card">
-            <div class="service-top">
-              <span class="tag" data-i18n="s2_tag">CORE OFFER #2</span>
-              <strong class="price-tag" data-i18n="s2_price">1,400 ₴ / $30</strong>
-            </div>
-            <h3 data-i18n="s2_title">Sourced Catalog or Directory (Up to 100 Rows)</h3>
-            <p data-i18n="s2_desc">Build a clean, structured product catalog or company directory from your export or permitted public pages — with verified source URLs on every row.</p>
-            <ul class="bullet-list">
-              <li data-i18n="s2_b1">Publicly accessible sources only (no login/access-control bypass)</li>
-              <li data-i18n="s2_b2">Exact source URL and verification date recorded per entry</li>
-              <li data-i18n="s2_b3">Missing fields explicitly flagged — zero invented contacts</li>
-            </ul>
-            <a class="btn btn-outline full" href="#book" data-service="catalog" data-i18n="s_cta">Request Scope &amp; Sample</a>
-          </article>
-
-          <article class="service-card">
-            <div class="service-top">
-              <span class="tag" data-i18n="s3_tag">WEB TOOL</span>
-              <strong class="price-tag" data-i18n="s3_price">1,800 ₴ / $40</strong>
-            </div>
-            <h3 data-i18n="s3_title">Responsive HTML5/JS Calculator or Mini-Widget</h3>
-            <p data-i18n="s3_desc">A lightweight, single-file interactive quote calculator, order estimator, or promo widget you can embed on any site with zero monthly SaaS cost.</p>
-            <ul class="bullet-list">
-              <li data-i18n="s3_b1">Works cleanly on mobile and desktop with zero external dependencies</li>
-              <li data-i18n="s3_b2">Includes instant text-copy summary and Excel UTF-8 BOM CSV export</li>
-              <li data-i18n="s3_b3">Optional UA / EN / RU interface switch + 1 revision included</li>
-            </ul>
-            <a class="btn btn-outline full" href="#book" data-service="widget" data-i18n="s_cta">Request Scope &amp; Sample</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- INTERACTIVE PROOF DEMO -->
-    <section id="live-demo" class="section-block">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow" data-i18n="demo_eyebrow">INTERACTIVE DEMO — RUNS IN YOUR BROWSER</p>
-          <h2 data-i18n="demo_h2">Test the live Table-to-CSV &amp; Markdown cleaner right now</h2>
-          <p class="subcopy" data-i18n="demo_sub">Switch synthetic demo datasets or toggle currency normalization below. CSV exports include UTF-8 BOM and formula-injection sanitization.</p>
-        </div>
-
-        <div class="demo-workbench">
-          <div class="demo-toolbar">
-            <div class="demo-presets">
-              <button id="presetEu" class="chip is-active" type="button" data-i18n="demo_p1">Synthetic Supplier Table (DEMO)</button>
-              <button id="presetSaas" class="chip" type="button" data-i18n="demo_p2">Formula &amp; Leading-Zero Test (DEMO)</button>
-            </div>
-            <label class="toggle-inline">
+            <label class="toggle-clean">
               <input id="demoCleanCurrency" type="checkbox" checked>
-              <span data-i18n="demo_strip">Normalize currency to pure numbers</span>
+              <span data-i18n="demo_strip">Очистити валюти в чисті числа</span>
             </label>
           </div>
 
-          <div class="demo-split">
-            <div class="demo-pane">
-              <h3 data-i18n="demo_source_h">Source Demo Table (Cyrillic, leading zeros &amp; mixed currencies)</h3>
-              <div tabindex="0" role="region" aria-label="Sample HTML table" class="table-wrapper">
-                <table id="demoSourceTable"></table>
+          <div class="workbench-split">
+            <div class="wb-pane">
+              <div class="wb-pane-head">
+                <h3 data-i18n="demo_source_h">Вихідна таблиця (кирилиця, нулі, валюти)</h3>
+              </div>
+              <div tabindex="0" role="region" aria-label="Sample HTML table" class="table-scroll">
+                <table id="demoSourceTable" class="data-table"></table>
               </div>
             </div>
 
-            <div class="demo-pane">
-              <div class="output-head">
-                <h3 data-i18n="demo_out_h">Cleaned Output Preview</h3>
-                <div class="output-btns">
-                  <button id="btnDemoCsv" class="btn btn-primary btn-sm" type="button" data-i18n="demo_dl_csv">Download Excel CSV</button>
-                  <button id="btnDemoMd" class="btn btn-outline btn-sm" type="button" data-i18n="demo_cp_md">Copy Markdown</button>
+            <div class="wb-pane wb-pane-dark">
+              <div class="wb-pane-head">
+                <h3 data-i18n="demo_out_h">Очищений результат</h3>
+                <div class="wb-actions">
+                  <button id="btnDemoCsv" class="btn btn-primary btn-sm" type="button" data-i18n="demo_dl_csv">Завантажити Excel CSV</button>
+                  <button id="btnDemoMd" class="btn btn-dark-ghost btn-sm" type="button" data-i18n="demo_cp_md">Копіювати Markdown</button>
                 </div>
               </div>
               <pre id="demoOutput" class="code-output"></pre>
@@ -206,73 +249,125 @@ Exports: UTF-8 BOM CSV + 2-sheet .xlsx + Change Log</code></pre>
       </div>
     </section>
 
-    <!-- VERIFIED WORKING DEMO FILES -->
-    <section id="proofs" class="section-block section-alt">
+    <!-- DEDICATED 9:16 VIDEO REELS CINEMA SCREENING ROOM -->
+    <section id="reels" class="section-cinema">
       <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow" data-i18n="proofs_eyebrow">VERIFIED DEMO SAMPLES &middot; INSPECT BEFORE HIRING</p>
-          <h2 data-i18n="proofs_h2">Three labeled demo deliverables you can inspect right now</h2>
-          <p class="subcopy" data-i18n="proofs_sub">All files below are clearly labeled as demonstration samples (synthetic or public-homepage test data) so you can inspect real formatting quality before agreeing on a task.</p>
+        <div class="cinema-header">
+          <div>
+            <h2 data-i18n="reels_h2">Вертикальний монтаж 9:16 для Reels, TikTok та Shorts</h2>
+            <p class="cinema-lead" data-i18n="reels_sub">15-секундні демонстраційні ролики власного монтажу: ритм під біт, безпечні зони титрів, кольорокорекція та зведений стереозвук -14 LUFS.</p>
+          </div>
+          <div class="cinema-specs" aria-label="Delivery technical specs">
+            <span>1080 &times; 1920</span>
+            <span>30 FPS · H.264</span>
+            <span>-14 LUFS Stereo</span>
+          </div>
         </div>
 
-        <div class="cards-3">
-          <article class="product-card">
-            <div class="service-top">
-              <span class="tag">DEMO #1 &middot; XLSX + CSV</span>
+        <div class="cinema-grid">
+          <article class="reel-stage">
+            <div class="reel-frame">
+              <video controls playsinline preload="metadata" poster="reel-1-poster.jpg">
+                <source src="Reel_1_Warsaw_Events_Promo_9x16.mp4" type="video/mp4">
+              </video>
             </div>
-            <h3 data-i18n="d1_title">Before/After Spreadsheet Cleanup</h3>
-            <p data-i18n="d1_desc">20 messy synthetic rows deduplicated to 16 clean records with preserved leading-zero SKUs, neutralized formula cells, and a 2-sheet .xlsx Change Log.</p>
-            <div class="output-btns" style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px;">
-              <a class="btn btn-primary btn-sm" href="clean_catalog_after_DEMO.xlsx" download data-i18n="d_dl_xlsx">Download .xlsx</a>
-              <a class="btn btn-outline btn-sm" href="clean_catalog_after_DEMO.csv" download data-i18n="d_dl_csv">Download .csv</a>
-              <a class="btn btn-outline btn-sm" href="cleanup_changelog_DEMO.md" target="_blank" rel="noopener noreferrer" data-i18n="d_view_log">Change Log</a>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <div class="service-top">
-              <span class="tag">DEMO #2 &middot; 10 LIVE URLS</span>
-            </div>
-            <h3 data-i18n="d2_title">10-Row Sourced Public Directory</h3>
-            <p data-i18n="d2_desc">10 public Ukrainian B2B SaaS homepages verified HTTP 200 with direct source URLs, observed contacts, and explicit missing-field flags.</p>
-            <div class="output-btns" style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px;">
-              <a class="btn btn-primary btn-sm" href="ua_b2b_saas_directory_10rows_DEMO.xlsx" download data-i18n="d_dl_xlsx">Download .xlsx</a>
-              <a class="btn btn-outline btn-sm" href="ua_b2b_saas_directory_10rows_DEMO.csv" download data-i18n="d_dl_csv">Download .csv</a>
+            <div class="reel-meta">
+              <div class="reel-meta-top">
+                <span class="reel-tag" data-i18n="reel1_tag">Івенти · Промо</span>
+                <span class="reel-dur">00:15 · 9:16</span>
+              </div>
+              <h3 data-i18n="reel1_title">Warsaw Nightlife &amp; VIP Events</h3>
+              <p data-i18n="reel1_desc">Монтаж у біт 124 BPM, теплий контраст шампанського, читабельні титри в safe-zone для івентів і клубних промо.</p>
             </div>
           </article>
 
-          <article class="product-card">
-            <div class="service-top">
-              <span class="tag">DEMO #3 &middot; HTML5 / JS</span>
+          <article class="reel-stage">
+            <div class="reel-frame">
+              <video controls playsinline preload="metadata" poster="reel-2-poster.jpg">
+                <source src="Reel_2_Luxury_Real_Estate_9x16.mp4" type="video/mp4">
+              </video>
             </div>
-            <h3 data-i18n="d3_title">Interactive Service Quote Calculator</h3>
-            <p data-i18n="d3_desc">Mobile-ready trilingual (UA / EN / RU) price estimator with express turnaround, discounts, copyable summary, and formula-safe CSV export.</p>
-            <div class="output-btns" style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px;">
-              <a class="btn btn-primary btn-sm" href="quote-calculator-DEMO.html" target="_blank" rel="noopener noreferrer" data-i18n="d_open_widget">Open Interactive Widget</a>
+            <div class="reel-meta">
+              <div class="reel-meta-top">
+                <span class="reel-tag" data-i18n="reel2_tag">Нерухомість · Преміум</span>
+                <span class="reel-dur">00:15 · 9:16</span>
+              </div>
+              <h3 data-i18n="reel2_title">Luxury Mediterranean &amp; Bali Villa</h3>
+              <p data-i18n="reel2_desc">Плавна архітектурна динаміка, акцентні виноски об’єкта, золотий грейд та збалансована лаунж-доріжка -14 LUFS.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="cinema-cta-bar">
+          <p data-i18n="reels_cta_note">Потрібен тестовий 15-секундний монтаж із ваших сирих матеріалів за 24 години?</p>
+          <a class="btn btn-primary" href="#book" data-i18n="reels_cta_btn">Замовити тестовий ролик</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VERIFIED DOWNLOADABLE DEMO SAMPLES -->
+    <section id="proofs" class="section-light">
+      <div class="wrap">
+        <div class="section-header-split">
+          <h2 data-i18n="proofs_h2">Перевірені демо-файли для оцінки стандарту роботи</h2>
+          <p class="section-lead" data-i18n="proofs_sub">Усі файли чесно позначені як демонстраційні (синтетичні або відкриті тестові дані), щоб ви перевірили якість оформлення до початку задачі.</p>
+        </div>
+
+        <div class="proofs-grid">
+          <article class="proof-col">
+            <span class="proof-format">XLSX + CSV + MD</span>
+            <h3 data-i18n="d1_title">Очищення таблиці «До / Після»</h3>
+            <p data-i18n="d1_desc">20 брудних синтетичних рядків очищено до 16 унікальних: збережено артикули з нулями, знешкоджено формули, додано 2-аркушевий .xlsx з Change Log.</p>
+            <div class="proof-links">
+              <a class="btn btn-primary btn-sm" href="clean_catalog_after_DEMO.xlsx" download data-i18n="d_dl_xlsx">Завантажити .xlsx</a>
+              <a class="btn btn-secondary btn-sm" href="clean_catalog_after_DEMO.csv" download data-i18n="d_dl_csv">Завантажити .csv</a>
+              <a class="btn btn-secondary btn-sm" href="cleanup_changelog_DEMO.md" target="_blank" rel="noopener noreferrer" data-i18n="d_view_log">Журнал змін</a>
+            </div>
+          </article>
+
+          <article class="proof-col">
+            <span class="proof-format">10 LIVE URLS · HTTP 200</span>
+            <h3 data-i18n="d2_title">Довідник на 10 публічних компаній</h3>
+            <p data-i18n="d2_desc">10 відкритих головних сторінок українських B2B SaaS (HTTP 200) із точними URL джерел, публічними контактами та прапорцями пропусків.</p>
+            <div class="proof-links">
+              <a class="btn btn-primary btn-sm" href="ua_b2b_saas_directory_10rows_DEMO.xlsx" download data-i18n="d_dl_xlsx">Завантажити .xlsx</a>
+              <a class="btn btn-secondary btn-sm" href="ua_b2b_saas_directory_10rows_DEMO.csv" download data-i18n="d_dl_csv">Завантажити .csv</a>
+            </div>
+          </article>
+
+          <article class="proof-col">
+            <span class="proof-format">HTML5 / JS · ZERO DEPS</span>
+            <h3 data-i18n="d3_title">Інтерактивний калькулятор послуг</h3>
+            <p data-i18n="d3_desc">Мобільний тримовний (UA / EN / RU) калькулятор із терміновістю, знижками, копіюванням заявки та безпечним експортом CSV.</p>
+            <div class="proof-links">
+              <a class="btn btn-primary btn-sm" href="quote-calculator-DEMO.html" target="_blank" rel="noopener noreferrer" data-i18n="d_open_widget">Відкрити живий віджет</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- BOOKING / DIRECT CONTACT -->
-    <section id="book" class="section-block">
-      <div class="wrap book-box">
-        <div>
-          <p class="eyebrow" data-i18n="book_eyebrow">FAST START &middot; CLEAR SCOPE BEFORE PAYMENT</p>
-          <h2 data-i18n="book_h2">Send your sample file or task brief</h2>
-          <p class="subcopy" data-i18n="book_sub">Share your columns, row count, or widget requirements in Ukrainian, English, or Russian. I confirm exact scope, turnaround, and approved settlement channel before work begins.</p>
+    <!-- WORKING DIRECT CONTACT & SCOPE DOCK -->
+    <section id="book" class="section-contact">
+      <div class="wrap contact-layout">
+        <div class="contact-copy">
+          <h2 data-i18n="book_h2">Надішліть приклад файлу, сирі відео або коротке ТЗ</h2>
+          <p class="section-lead" data-i18n="book_sub">Опишіть задачу українською, англійською чи російською — погоджуємо точний обсяг, термін і платформу розрахунку до старту робіт.</p>
+          <p class="direct-email-line">
+            <span data-i18n="book_direct_lbl">Пряма пошта:</span>
+            <a id="directEmailText" href="mailto:riazantsevivan123@gmail.com">riazantsevivan123@gmail.com</a>
+          </p>
         </div>
 
-        <div class="contact-card">
-          <div class="contact-methods">
-            <a id="ctaEmail" class="btn btn-primary" href="#book" data-i18n="book_btn_email">Email Task Brief</a>
-            <a id="ctaKabanchik" class="btn btn-outline" href="#book" target="_blank" rel="noopener noreferrer" hidden data-i18n="book_btn_kabanchik">Order via Kabanchik.ua</a>
-            <a id="ctaUseme" class="btn btn-outline" href="#book" target="_blank" rel="noopener noreferrer" hidden data-i18n="book_btn_useme">Settle via Useme</a>
-            <button id="btnCopyBrief" class="btn btn-outline" type="button" data-i18n="book_btn_copy">Copy Task Brief Template</button>
+        <div class="contact-dock">
+          <div class="contact-actions">
+            <a id="ctaEmail" class="btn btn-primary" href="mailto:riazantsevivan123@gmail.com?subject=FASTSTACK.DATA%20Task%20Brief" data-i18n="book_btn_email">Надіслати ТЗ на пошту</a>
+            <a id="ctaUseme" class="btn btn-secondary" href="https://useme.com/en/roles/contractor/735232/" target="_blank" rel="noopener noreferrer" data-i18n="book_btn_useme">Профіль і угода на Useme</a>
+            <a id="ctaKabanchik" class="btn btn-secondary" href="#book" target="_blank" rel="noopener noreferrer" hidden data-i18n="book_btn_kabanchik">Замовити на Kabanchik.ua</a>
+            <button id="btnCopyBrief" class="btn btn-secondary" type="button" data-i18n="book_btn_copy">Скопіювати шаблон ТЗ</button>
           </div>
           <p id="contactStatus" class="status-line" role="status" aria-live="polite"></p>
-          <p class="payment-note" data-i18n="book_pay_note">Payment and platform terms are confirmed upfront before starting any paid order.</p>
+          <p class="payment-note" data-i18n="book_pay_note">Усі умови, ліміти та спосіб оплати фіксуємо прозоро до початку виконання.</p>
         </div>
       </div>
     </section>
@@ -280,12 +375,11 @@ Exports: UTF-8 BOM CSV + 2-sheet .xlsx + Change Log</code></pre>
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <span>FASTSTACK.DATA &middot; CET (UTC+1)</span>
-      <span data-i18n="footer_note">Static zero-tracker portfolio &middot; UA / EN / RU</span>
+      <span class="footer-brand">FASTSTACK.DATA &middot; CET (UTC+1)</span>
+      <span data-i18n="footer_note">Статичне портфоліо без трекерів · UA / EN / RU</span>
     </div>
   </footer>
 
   <script src="app.js"></script>
 </body>
 </html>
-
