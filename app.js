@@ -34,6 +34,8 @@ const SPECIMEN_DATA = {
 
 const I18N = {
   en: {
+    page_title: 'FASTSTACK.DATA — Excel/CSV Cleanup, Sourced Catalogs, Web Widgets & 9:16 Reels',
+    menu_label: 'Toggle navigation',
     nav_services: 'Services',
     nav_demo: 'Live Cleaner',
     nav_reels: '9:16 Reels',
@@ -129,6 +131,8 @@ const I18N = {
     brief_copied: 'Task brief template copied — paste it into email, Useme, Telegram, or Freelancehunt.'
   },
   ua: {
+    page_title: 'FASTSTACK.DATA — Очищення Excel/CSV, каталоги з джерелами, веб-віджети та 9:16 Reels',
+    menu_label: 'Відкрити або закрити навігацію',
     nav_services: 'Послуги',
     nav_demo: 'Живе демо',
     nav_reels: 'Відео Reels',
@@ -224,6 +228,8 @@ const I18N = {
     brief_copied: 'Шаблон ТЗ скопійовано — вставте його в лист, Useme, Telegram або Freelancehunt.'
   },
   ru: {
+    page_title: 'FASTSTACK.DATA — Очистка Excel/CSV, каталоги с источниками, веб-виджеты и 9:16 Reels',
+    menu_label: 'Открыть или закрыть навигацию',
     nav_services: 'Услуги',
     nav_demo: 'Живое демо',
     nav_reels: 'Видео Reels',
@@ -518,6 +524,8 @@ const PRESETS = {
     currentLang = I18N[lang] ? lang : 'ua';
     document.documentElement.lang = currentLang === 'ua' ? 'uk' : currentLang;
     const dict = I18N[currentLang];
+    if (dict.page_title) document.title = dict.page_title;
+    if (dict.menu_label && els.btnMenuToggle) els.btnMenuToggle.setAttribute('aria-label', dict.menu_label);
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       const key = el.getAttribute('data-i18n');
       if (dict[key]) el.textContent = dict[key];
