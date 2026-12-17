@@ -3,673 +3,371 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ivan Riazantsev | AI Video &amp; Ad Creative Showreel</title>
-  <meta name="description" content="Playable 9:16 AI video ad concepts, code-driven motion reels, and a 2-minute production pipeline walkthrough by Ivan Riazantsev. Built for DTC testing and white-label agency speed." />
+  <title>Ivan Riazantsev | Short-Form Tech Motion Reels</title>
+  <meta name="description" content="Original short-form tech, SaaS, and creator motion reels by Ivan Riazantsev. Code-driven UI, terminal, and product storytelling with Whisper-synced captions and voice-first sound." />
   <meta name="theme-color" content="#090A0C" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Crect width='24' height='24' rx='6' fill='%23090A0C'/%3E%3Crect x='2.25' y='2.25' width='19.5' height='19.5' rx='4.5' stroke='%23F3EFE6' stroke-width='1.75'/%3E%3Cpath d='M9.75 8.25L15.75 12L9.75 15.75V8.25Z' fill='%23C8F35B'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Crect width='24' height='24' rx='6' fill='%23090A0C'/%3E%3Crect x='2.25' y='2.25' width='19.5' height='19.5' rx='4.5' stroke='%23F4F2EC' stroke-width='1.75'/%3E%3Cpath d='M9.75 8.25L15.75 12L9.75 15.75V8.25Z' fill='%23C8F35B'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <a class="skip-link" href="#main" data-i18n="skip">Skip to showreel</a>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to selected work</a>
+
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5L8 5.5z" fill="currentColor" /></symbol>
+    <symbol id="icon-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1" fill="currentColor" /><rect x="14" y="5" width="4" height="14" rx="1" fill="currentColor" /></symbol>
+    <symbol id="icon-volume" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><path d="M15.54 8.46a5 5 0 0 1 0 7.07" /><path d="M19.07 4.93a10 10 0 0 1 0 14.14" /></symbol>
+    <symbol id="icon-muted" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><line x1="23" y1="9" x2="17" y2="15" /><line x1="17" y1="9" x2="23" y2="15" /></symbol>
+    <symbol id="icon-fullscreen" viewBox="0 0 24 24"><polyline points="15 3 21 3 21 9" /><line x1="21" y1="3" x2="14" y2="10" /><polyline points="9 21 3 21 3 15" /><line x1="3" y1="21" x2="10" y2="14" /></symbol>
+    <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5" /><path d="M12 19l-7-7 7-7" /></symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14" /><path d="M12 5l7 7-7 7" /></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></symbol>
+  </svg>
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <div class="brand-cluster">
-        <a class="brand-link" href="#top" aria-label="Ivan Riazantsev Showreel">
+      <div class="header-identity">
+        <a class="brand-link" href="#top" aria-label="Ivan Riazantsev">
           <svg class="brand-mark" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <rect x="2.25" y="2.25" width="19.5" height="19.5" rx="4.5" stroke="currentColor" stroke-width="1.75" />
             <path d="M9.75 8.25L15.75 12L9.75 15.75V8.25Z" fill="#C8F35B" />
           </svg>
-          <span class="brand-name" data-i18n="brandName">Ivan Riazantsev</span>
+          <span data-i18n="brandName">Ivan Riazantsev</span>
         </a>
-        <a class="back-link" href="../" data-i18n-aria="backPortfolioAria">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M19 12H5" />
-            <path d="M12 19l-7-7 7-7" />
-          </svg>
+        <a class="back-link" href="../" data-i18n-aria="backPortfolioAria" aria-label="Back to main portfolio">
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-arrow-left" /></svg>
           <span data-i18n="backPortfolio">Main Portfolio</span>
         </a>
       </div>
 
-      <nav class="site-nav" aria-label="Primary">
-        <a href="#catalog" data-i18n="navCatalog">Showreel</a>
-        <a href="#walkthrough" data-i18n="navWalkthrough">Workflow</a>
-        <a href="#pipeline" data-i18n="navPipeline">Pipeline</a>
+      <nav class="site-nav" aria-label="Primary" data-i18n-aria="navLabel">
+        <a href="#work" data-i18n="navWork">Work</a>
+        <a href="#craft" data-i18n="navCraft">Craft</a>
         <a href="#contact" data-i18n="navContact">Contact</a>
       </nav>
 
       <div class="header-actions">
-        <div class="lang-switch" role="group" aria-label="Language switch">
+        <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="languageLabel">
           <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
           <button type="button" class="lang-btn" data-lang-btn="ua" aria-pressed="false">UA</button>
         </div>
-        <a class="btn btn-primary btn-sm header-cta" href="#contact" data-i18n="headerCta">Book Test Cut</a>
+        <a class="btn btn-primary btn-sm header-cta" href="#contact" data-i18n="headerCta">Discuss a reel</a>
       </div>
     </div>
   </header>
 
-  <main id="main">
-    <!-- SCREEN 1: HERO SCREENING STAGE -->
-    <section id="top" class="hero">
+  <main id="main" tabindex="-1">
+    <section id="top" class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1 data-i18n="heroTitle">AI Video &amp; Ad Creative Showreel</h1>
-          <p class="hero-lead" data-i18n="heroLead">
-            Playable 9:16 performance ad concepts, code-driven motion reels, and a modular AI production workflow built for fast hook testing and broadcast-ready -14 LUFS sound.
-          </p>
+          <h1 id="hero-title" data-i18n="heroTitle">Short-Form Tech, SaaS &amp; Creator Motion Reels</h1>
+          <p class="hero-lead" data-i18n="heroLead">Code-driven motion for software, AI tools, and creator products. Crisp UI and terminal demos, selective 3D cutaways, Whisper-synced captions, and a voice-first sound mix.</p>
 
-          <div class="queue-block" aria-label="Featured screening queue">
-            <div class="queue-header">
-              <span class="queue-title" data-i18n="queueTitle">Instant Screening Queue</span>
-              <span class="queue-hint mono" data-i18n="queueHint">Click to load on stage</span>
-            </div>
-            <div class="queue-list" role="tablist" aria-label="Hero reels">
-              <button
-                type="button"
-                class="queue-item is-active"
-                role="tab"
-                aria-selected="true"
-                data-hero-reel="showreel"
-              >
-                <span class="queue-index mono">01</span>
-                <span class="queue-meta">
-                  <strong data-i18n="q1Title">30s Agency Spec Showreel (3 Hooks)</strong>
-                  <span data-i18n="q1Sub">Spec Showreel · Pixar 3D + UGC + Clinical VSL</span>
-                </span>
-                <span class="queue-dur mono">0:32</span>
-              </button>
-
-              <button
-                type="button"
-                class="queue-item"
-                role="tab"
-                aria-selected="false"
-                data-hero-reel="ad01"
-              >
-                <span class="queue-index mono">02</span>
-                <span class="queue-meta">
-                  <strong data-i18n="q2Title">Pixar 3D Barrier Story: Skincare Spec Ad</strong>
-                  <span data-i18n="q2Sub">Spec Concept · Character Consistency + Synced SFX</span>
-                </span>
-                <span class="queue-dur mono">0:18</span>
-              </button>
-
-              <button
-                type="button"
-                class="queue-item"
-                role="tab"
-                aria-selected="false"
-                data-hero-reel="reel01"
-              >
-                <span class="queue-index mono">03</span>
-                <span class="queue-meta">
-                  <strong data-i18n="q3Title">4 Free GitHub AI Tools: Kinetic UI Reel</strong>
-                  <span data-i18n="q3Sub">Original Editorial Series · HyperFrames + GSAP</span>
-                </span>
-                <span class="queue-dur mono">1:04</span>
-              </button>
-            </div>
-          </div>
+          <ul class="capability-list" aria-label="Production capabilities" data-i18n-aria="capabilitiesLabel">
+            <li data-i18n="capability1">HyperFrames + GSAP</li>
+            <li data-i18n="capability2">UI + terminal demos</li>
+            <li data-i18n="capability3">Whisper-synced captions</li>
+            <li data-i18n="capability4">Voice-first -14 LUFS mix</li>
+          </ul>
 
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#catalog" data-i18n="heroPrimaryCta">Explore All 8 Works</a>
-            <a class="btn btn-ghost" href="#walkthrough" data-i18n="heroSecondaryCta">Watch 2-Min Pipeline</a>
+            <a class="btn btn-primary" href="#work">
+              <span data-i18n="heroPrimaryCta">Watch the reels</span>
+              <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-arrow-right" /></svg>
+            </a>
+            <a class="btn btn-ghost" href="#contact" data-i18n="heroSecondaryCta">Start a project</a>
           </div>
 
-          <p class="hero-baseline" data-i18n="heroBaseline">
-            8 playable cuts · 9:16 &amp; 16:9 · -14 LUFS mastered · Spec &amp; original pieces clearly&nbsp;labeled
-          </p>
+          <div class="screening-selector">
+            <div class="selector-heading">
+              <h2 data-i18n="selectorTitle">Screening room</h2>
+              <span class="mono" data-i18n="selectorHint">Select a reel</span>
+            </div>
+            <div class="selector-list">
+              <button type="button" class="selector-item is-active" data-hero-reel="reel01" aria-pressed="true">
+                <span class="selector-index mono">01</span>
+                <span class="selector-copy">
+                  <strong data-i18n="reel01Title">4 Free GitHub AI Tools</strong>
+                  <span data-i18n="reel01Short">Developer tools · Kinetic UI</span>
+                </span>
+                <span class="selector-duration mono">1:04</span>
+              </button>
+              <button type="button" class="selector-item" data-hero-reel="reel02" aria-pressed="false">
+                <span class="selector-index mono">02</span>
+                <span class="selector-copy">
+                  <strong data-i18n="reel02Title">4 Local Open-Source Creator Tools</strong>
+                  <span data-i18n="reel02Short">Creator stack · Local workflows</span>
+                </span>
+                <span class="selector-duration mono">1:04</span>
+              </button>
+              <button type="button" class="selector-item" data-hero-reel="reel03" aria-pressed="false">
+                <span class="selector-index mono">03</span>
+                <span class="selector-copy">
+                  <strong data-i18n="reel03Title">4 Open-Source Backend &amp; API Tools</strong>
+                  <span data-i18n="reel03Short">SaaS infrastructure · Product motion</span>
+                </span>
+                <span class="selector-duration mono">0:57</span>
+              </button>
+            </div>
+          </div>
+
+          <p class="hero-baseline" data-i18n="heroBaseline">3 original reels · 9:16 · 30 fps · EN / UA</p>
         </div>
 
         <div class="hero-stage">
-          <div class="phone-frame phone-frame--hero" data-player-card="hero">
-            <div class="video-viewport ratio-9-16">
-              <video
+          <figure class="stage-figure" data-player-card="hero">
+            <div class="stage-topline">
+              <span class="stage-label" data-i18n="nowScreening">Now screening</span>
+              <span id="hero-episode" class="mono">Cinema 01</span>
+            </div>
+            <div class="stage-frame">
+              <div class="video-viewport ratio-9-16">
+                <video
                 id="hero-video"
                 class="video-el"
-                src="./assets/media/agency-spec-showreel-30s.mp4"
-                poster="./assets/media/agency-spec-showreel-30s-poster.jpg"
+                src="./assets/media/reel01-github-ai-tools.mp4"
+                poster="./assets/media/reel01-github-ai-tools-poster.jpg"
+                width="720"
+                height="1280"
                 playsinline
                 preload="metadata"
+                data-player-title-key="reel01Title"
+                aria-label="4 Free GitHub AI Tools"
               ></video>
 
-              <button type="button" class="center-play" data-action="play" aria-label="Play video">
-                <svg class="icon-play" width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M8 5.5v13l10.5-6.5L8 5.5z" />
-                </svg>
-                <svg class="icon-pause" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <rect x="6" y="5" width="4" height="14" rx="1" />
-                  <rect x="14" y="5" width="4" height="14" rx="1" />
-                </svg>
+              <button type="button" class="center-play" data-action="play" aria-label="Play 4 Free GitHub AI Tools">
+                <svg class="icon-play" width="28" height="28" aria-hidden="true"><use href="#icon-play" /></svg>
+                <svg class="icon-pause" width="26" height="26" aria-hidden="true"><use href="#icon-pause" /></svg>
               </button>
 
               <div class="player-bar">
-                <button type="button" class="ctrl-btn" data-action="play" aria-label="Play or pause">
-                  <svg class="icon-play" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M8 5.5v13l10.5-6.5L8 5.5z" />
-                  </svg>
-                  <svg class="icon-pause" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <rect x="6" y="5" width="4" height="14" rx="1" />
-                    <rect x="14" y="5" width="4" height="14" rx="1" />
-                  </svg>
+                <button type="button" class="ctrl-btn" data-action="play" aria-label="Play or pause 4 Free GitHub AI Tools">
+                  <svg class="icon-play" width="16" height="16" aria-hidden="true"><use href="#icon-play" /></svg>
+                  <svg class="icon-pause" width="16" height="16" aria-hidden="true"><use href="#icon-pause" /></svg>
                 </button>
-
-                <input type="range" class="seek-bar" min="0" max="100" step="0.1" value="0" aria-label="Seek timeline" />
-
-                <span class="timecode mono" data-timecode>0:00 / 0:32</span>
-
-                <button type="button" class="ctrl-btn" data-action="mute" aria-label="Toggle sound">
-                  <svg class="icon-vol-on" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
-                    <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
-                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
-                  </svg>
-                  <svg class="icon-vol-off" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
-                    <line x1="23" y1="9" x2="17" y2="15" />
-                    <line x1="17" y1="9" x2="23" y2="15" />
-                  </svg>
+                <input type="range" class="seek-bar" min="0" max="1000" step="1" value="0" aria-label="Seek 4 Free GitHub AI Tools" />
+                <span class="timecode mono" data-timecode>0:00 / 1:04</span>
+                <button type="button" class="ctrl-btn" data-action="mute" aria-label="Mute 4 Free GitHub AI Tools">
+                  <svg class="icon-vol-on" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-volume" /></svg>
+                  <svg class="icon-vol-off" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-muted" /></svg>
                 </button>
-
-                <button type="button" class="ctrl-btn" data-action="fullscreen" aria-label="Fullscreen">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="15 3 21 3 21 9" />
-                    <polyline points="9 21 3 21 3 15" />
-                    <line x1="21" y1="3" x2="14" y2="10" />
-                    <line x1="3" y1="21" x2="10" y2="14" />
-                  </svg>
-                </button>
+                <button type="button" class="ctrl-btn" data-action="fullscreen" aria-label="Fullscreen 4 Free GitHub AI Tools">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-fullscreen" /></svg>
+                </div>
               </div>
             </div>
-
-            <div class="hero-stage-footer">
-              <div class="hero-stage-info">
-                <strong id="hero-active-title" data-i18n="q1Title">30s Agency Spec Showreel (3 Hooks)</strong>
-                <span id="hero-active-spec" class="mono">9:16 · 0:32 · -14.0 LUFS · Spec Showreel</span>
-              </div>
-            </div>
-          </div>
+            <figcaption class="stage-caption">
+              <strong id="hero-active-title" data-i18n="reel01Title">4 Free GitHub AI Tools</strong>
+              <span id="hero-active-spec" class="mono">9:16 · 1:04 · -14.1 LUFS · Original editorial</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <!-- CATALOG SECTION: FILTERABLE ALL 8 WORKS -->
-    <section id="catalog" class="section catalog-section">
+    <section id="work" class="section work-section" aria-labelledby="work-title">
       <div class="wrap">
         <div class="section-head">
           <div class="section-head-copy">
-            <h2 data-i18n="catalogTitle">Selected Reels &amp; Spec Ads</h2>
-            <p class="section-lead" data-i18n="catalogLead">
-              Every DTC piece is a self-produced spec concept demonstrating format range; Cinema-v3 episodes are original AI &amp; developer motion reels.
-            </p>
+            <h2 id="work-title" data-i18n="workTitle">Three reels. One visual system.</h2>
+            <p class="section-lead" data-i18n="workLead">Original Cinema-v3 editorials built around useful software, precise motion, and sound that carries the story.</p>
           </div>
-
-          <div class="filter-tabs" role="tablist" aria-label="Filter portfolio by category">
-            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">
-              <span data-i18n="filterAll">All</span>
-              <span class="tab-count mono">8</span>
-            </button>
-            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="dtc">
-              <span data-i18n="filterDtc">DTC Performance Ads</span>
-              <span class="tab-count mono">4</span>
-            </button>
-            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="reels">
-              <span data-i18n="filterReels">Dynamic Motion Reels</span>
-              <span class="tab-count mono">3</span>
-            </button>
-            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="workflow">
-              <span data-i18n="filterWorkflow">Workflow Walkthrough</span>
-              <span class="tab-count mono">1</span>
-            </button>
-          </div>
+          <p class="section-meta mono" data-i18n="workMeta">Selected work / 01—03</p>
         </div>
 
-        <!-- FEATURED FULL-WIDTH CARD: 30s AGENCY SPEC SHOWREEL -->
-        <article class="featured-card" data-category="dtc" data-player-card="showreel-featured">
-          <div class="featured-media">
-            <div class="video-viewport ratio-9-16">
-              <video
-                class="video-el"
-                src="./assets/media/agency-spec-showreel-30s.mp4"
-                poster="./assets/media/agency-spec-showreel-30s-poster.jpg"
-                playsinline
-                preload="metadata"
-              ></video>
-              <button type="button" class="center-play" data-action="play" aria-label="Play 30s Agency Spec Showreel">
-                <svg class="icon-play" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
-                <svg class="icon-pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
-              </button>
-              <div class="player-bar">
-                <button type="button" class="ctrl-btn" data-action="play" aria-label="Play or pause">
-                  <svg class="icon-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
-                  <svg class="icon-pause" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
-                </button>
-                <input type="range" class="seek-bar" min="0" max="100" step="0.1" value="0" aria-label="Seek timeline" />
-                <span class="timecode mono" data-timecode>0:00 / 0:32</span>
-                <button type="button" class="ctrl-btn" data-action="mute" aria-label="Toggle sound">
-                  <svg class="icon-vol-on" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><path d="M15.54 8.46a5 5 0 0 1 0 7.07" /><path d="M19.07 4.93a10 10 0 0 1 0 14.14" /></svg>
-                  <svg class="icon-vol-off" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><line x1="23" y1="9" x2="17" y2="15" /><line x1="17" y1="9" x2="23" y2="15" /></svg>
-                </button>
-                <button type="button" class="ctrl-btn" data-action="fullscreen" aria-label="Fullscreen">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9" /><polyline points="9 21 3 21 3 15" /><line x1="21" y1="3" x2="14" y2="10" /><line x1="3" y1="21" x2="10" y2="14" /></svg>
-                </button>
-              </div>
+        <div class="reel-grid">
+          <article class="reel-card" data-player-card="reel01">
+            <div class="card-topline">
+              <span class="episode-number mono">Cinema 01</span>
+              <span class="card-category" data-i18n="categoryDev">Developer tools</span>
             </div>
-          </div>
-
-          <div class="featured-body">
-            <h3 data-i18n="fShowreelTitle">30s Agency Spec Showreel: 3 Direct-Response Angles</h3>
-            <p class="provenance-line" data-i18n="provSpecShowreel">Spec Concept / Self-Produced Pipeline · Meta &amp; TikTok 9:16</p>
-            <p class="card-desc" data-i18n="fShowreelDesc">
-              Compiled for performance creative directors who need to see format range in 30 seconds: rapid cuts across Pixar-style 3D character storytelling, POV UGC hook pacing, and clinical B-roll mini-VSL framing.
-            </p>
-
-            <ol class="beat-list">
-              <li>
-                <span class="mono beat-tc">0:00 – 0:08</span>
-                <span data-i18n="beat1">Hook A: 3D Pixar-style dry skin barrier story &amp; hydration shield</span>
-              </li>
-              <li>
-                <span class="mono beat-tc">0:08 – 0:16</span>
-                <span data-i18n="beat2">Hook B: POV morning routine drama targeting $90 pilling creams</span>
-              </li>
-              <li>
-                <span class="mono beat-tc">0:16 – 0:32</span>
-                <span data-i18n="beat3">Hook C: Clinical B-roll VSL stability meter &amp; safe-zone CTA card</span>
-              </li>
-            </ol>
-
-            <dl class="spec-grid">
-              <div class="spec-cell">
-                <dt data-i18n="specFormat">Format</dt>
-                <dd class="mono">9:16 · 30fps · 0:32</dd>
-              </div>
-              <div class="spec-cell">
-                <dt data-i18n="specAudio">Audio Master</dt>
-                <dd class="mono">-14.0 LUFS · -1.5 dBTP</dd>
-              </div>
-              <div class="spec-cell">
-                <dt data-i18n="specTools">Tools Used</dt>
-                <dd>Nano Banana · Veo · HyperFrames ·&nbsp;FFmpeg</dd>
-              </div>
-            </dl>
-          </div>
-        </article>
-
-        <!-- BALANCED 3x2 GRID: 3 DTC SPEC ADS + 3 DYNAMIC MOTION REELS -->
-        <div class="reel-grid" id="reel-grid">
-          <!-- CARD 1: DTC AD #1 -->
-          <article class="reel-card" data-category="dtc" data-player-card="ad01">
-            <div class="video-viewport ratio-9-16">
-              <video
-                class="video-el"
-                src="./assets/media/ad01-pixar-barrier-story.mp4"
-                poster="./assets/media/ad01-pixar-barrier-story-poster.jpg"
-                playsinline
-                preload="metadata"
-              ></video>
-              <button type="button" class="center-play" data-action="play" aria-label="Play Pixar 3D Barrier Story">
-                <svg class="icon-play" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
-                <svg class="icon-pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
-              </button>
-              <div class="player-bar">
-                <button type="button" class="ctrl-btn" data-action="play" aria-label="Play or pause">
-                  <svg class="icon-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
-                  <svg class="icon-pause" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
-                </button>
-                <input type="range" class="seek-bar" min="0" max="100" step="0.1" value="0" aria-label="Seek timeline" />
-                <span class="timecode mono" data-timecode>0:00 / 0:18</span>
-                <button type="button" class="ctrl-btn" data-action="mute" aria-label="Toggle sound">
-                  <svg class="icon-vol-on" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><path d="M15.54 8.46a5 5 0 0 1 0 7.07" /><path d="M19.07 4.93a10 10 0 0 1 0 14.14" /></svg>
-                  <svg class="icon-vol-off" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><line x1="23" y1="9" x2="17" y2="15" /><line x1="17" y1="9" x2="23" y2="15" /></svg>
-                </button>
-                <button type="button" class="ctrl-btn" data-action="fullscreen" aria-label="Fullscreen">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9" /><polyline points="9 21 3 21 3 15" /><line x1="21" y1="3" x2="14" y2="10" /><line x1="3" y1="21" x2="10" y2="14" /></svg>
-                </button>
-              </div>
-            </div>
-            <div class="card-body">
-              <h3 data-i18n="ad01Title">Pixar 3D Barrier Story</h3>
-              <p class="provenance-line" data-i18n="provSpec">Spec Concept / Self-Produced Pipeline</p>
-              <p class="card-desc" data-i18n="ad01Desc">
-                Consistent 3D character arc from dry-barrier thumb-stop to 72-hour hydration dome, built with Meta safe-zone overlays and beat-synced water &amp; sparkle SFX.
-              </p>
-              <div class="spec-footer">
-                <span class="mono">9:16 · 0:18 · -14.6 LUFS</span>
-                <span class="spec-tools">Nano Banana · HyperFrames · GSAP</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- CARD 2: DTC AD #2 -->
-          <article class="reel-card" data-category="dtc" data-player-card="ad02">
-            <div class="video-viewport ratio-9-16">
-              <video
-                class="video-el"
-                src="./assets/media/ad02-ugc-drama-hook.mp4"
-                poster="./assets/media/ad02-ugc-drama-hook-poster.jpg"
-                playsinline
-                preload="metadata"
-              ></video>
-              <button type="button" class="center-play" data-action="play" aria-label="Play UGC Drama Hook">
-                <svg class="icon-play" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
-                <svg class="icon-pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
-              </button>
-              <div class="player-bar">
-                <button type="button" class="ctrl-btn" data-action="play" aria-label="Play or pause">
-                  <svg class="icon-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
-                  <svg class="icon-pause" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
-                </button>
-                <input type="range" class="seek-bar" min="0" max="100" step="0.1" value="0" aria-label="Seek timeline" />
-                <span class="timecode mono" data-timecode>0:00 / 0:18</span>
-                <button type="button" class="ctrl-btn" data-action="mute" aria-label="Toggle sound">
-                  <svg class="icon-vol-on" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><path d="M15.54 8.46a5 5 0 0 1 0 7.07" /><path d="M19.07 4.93a10 10 0 0 1 0 14.14" /></svg>
-                  <svg class="icon-vol-off" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><line x1="23" y1="9" x2="17" y2="15" /><line x1="17" y1="9" x2="23" y2="15" /></svg>
-                </button>
-                <button type="button" class="ctrl-btn" data-action="fullscreen" aria-label="Fullscreen">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9" /><polyline points="9 21 3 21 3 15" /><line x1="21" y1="3" x2="14" y2="10" /><line x1="3" y1="21" x2="10" y2="14" /></svg>
-                </button>
-              </div>
-            </div>
-            <div class="card-body">
-              <h3 data-i18n="ad02Title">UGC Drama Hook: Morning Routine</h3>
-              <p class="provenance-line" data-i18n="provSpec">Spec Concept / Self-Produced Pipeline</p>
-              <p class="card-desc" data-i18n="ad02Desc">
-                Contrarian POV opening calling out pilling $90 creams under SPF, paired with 8-second absorption texture B-roll and sidechain-ducked neural voiceover.
-              </p>
-              <div class="spec-footer">
-                <span class="mono">9:16 · 0:18 · -14.4 LUFS</span>
-                <span class="spec-tools">HyperFrames · Neural VO · FFmpeg</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- CARD 3: DTC AD #3 -->
-          <article class="reel-card" data-category="dtc" data-player-card="ad03">
-            <div class="video-viewport ratio-9-16">
-              <video
-                class="video-el"
-                src="./assets/media/ad03-clinical-broll-vsl.mp4"
-                poster="./assets/media/ad03-clinical-broll-vsl-poster.jpg"
-                playsinline
-                preload="metadata"
-              ></video>
-              <button type="button" class="center-play" data-action="play" aria-label="Play Clinical B-Roll VSL">
-                <svg class="icon-play" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
-                <svg class="icon-pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
-              </button>
-              <div class="player-bar">
-                <button type="button" class="ctrl-btn" data-action="play" aria-label="Play or pause">
-                  <svg class="icon-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
-                  <svg class="icon-pause" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
-                </button>
-                <input type="range" class="seek-bar" min="0" max="100" step="0.1" value="0" aria-label="Seek timeline" />
-                <span class="timecode mono" data-timecode>0:00 / 0:18</span>
-                <button type="button" class="ctrl-btn" data-action="mute" aria-label="Toggle sound">
-                  <svg class="icon-vol-on" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><path d="M15.54 8.46a5 5 0 0 1 0 7.07" /><path d="M19.07 4.93a10 10 0 0 1 0 14.14" /></svg>
-                  <svg class="icon-vol-off" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><line x1="23" y1="9" x2="17" y2="15" /><line x1="17" y1="9" x2="23" y2="15" /></svg>
-                </button>
-                <button type="button" class="ctrl-btn" data-action="fullscreen" aria-label="Fullscreen">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9" /><polyline points="9 21 3 21 3 15" /><line x1="21" y1="3" x2="14" y2="10" /><line x1="3" y1="21" x2="10" y2="14" /></svg>
-                </button>
-              </div>
-            </div>
-            <div class="card-body">
-              <h3 data-i18n="ad03Title">Clinical B-Roll VSL: Potency Proof</h3>
-              <p class="provenance-line" data-i18n="provSpec">Spec Concept / Self-Produced Pipeline</p>
-              <p class="card-desc" data-i18n="ad03Desc">
-                Ingredient-truth mini-VSL highlighting UV-blocking amber glass, animated stability bars, and a 3-step routine with swappable JSON hook configs.
-              </p>
-              <div class="spec-footer">
-                <span class="mono">9:16 · 0:18 · -14.6 LUFS</span>
-                <span class="spec-tools">HyperFrames · GSAP · Audio-Studio CLI</span>
-              </div>
-            </div>
-          </article>
-
-          <!-- CARD 4: MOTION REEL #1 -->
-          <article class="reel-card" data-category="reels" data-player-card="reel01">
             <div class="video-viewport ratio-9-16">
               <video
                 class="video-el"
                 src="./assets/media/reel01-github-ai-tools.mp4"
                 poster="./assets/media/reel01-github-ai-tools-poster.jpg"
+                width="720"
+                height="1280"
+                loading="lazy"
                 playsinline
                 preload="metadata"
+                data-player-title-key="reel01Title"
+                aria-label="4 Free GitHub AI Tools"
+                aria-describedby="reel01-desc"
               ></video>
-              <button type="button" class="center-play" data-action="play" aria-label="Play 4 Free GitHub AI Tools Reel">
-                <svg class="icon-play" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
-                <svg class="icon-pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
+              <button type="button" class="center-play" data-action="play" aria-label="Play 4 Free GitHub AI Tools">
+                <svg class="icon-play" width="26" height="26" aria-hidden="true"><use href="#icon-play" /></svg>
+                <svg class="icon-pause" width="24" height="24" aria-hidden="true"><use href="#icon-pause" /></svg>
               </button>
               <div class="player-bar">
-                <button type="button" class="ctrl-btn" data-action="play" aria-label="Play or pause">
-                  <svg class="icon-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
-                  <svg class="icon-pause" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
+                <button type="button" class="ctrl-btn" data-action="play" aria-label="Play or pause 4 Free GitHub AI Tools">
+                  <svg class="icon-play" width="15" height="15" aria-hidden="true"><use href="#icon-play" /></svg>
+                  <svg class="icon-pause" width="15" height="15" aria-hidden="true"><use href="#icon-pause" /></svg>
                 </button>
-                <input type="range" class="seek-bar" min="0" max="100" step="0.1" value="0" aria-label="Seek timeline" />
+                <input type="range" class="seek-bar" min="0" max="1000" step="1" value="0" aria-label="Seek 4 Free GitHub AI Tools" />
                 <span class="timecode mono" data-timecode>0:00 / 1:04</span>
-                <button type="button" class="ctrl-btn" data-action="mute" aria-label="Toggle sound">
-                  <svg class="icon-vol-on" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><path d="M15.54 8.46a5 5 0 0 1 0 7.07" /><path d="M19.07 4.93a10 10 0 0 1 0 14.14" /></svg>
-                  <svg class="icon-vol-off" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><line x1="23" y1="9" x2="17" y2="15" /><line x1="17" y1="9" x2="23" y2="15" /></svg>
+                <button type="button" class="ctrl-btn" data-action="mute" aria-label="Mute 4 Free GitHub AI Tools">
+                  <svg class="icon-vol-on" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-volume" /></svg>
+                  <svg class="icon-vol-off" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-muted" /></svg>
                 </button>
-                <button type="button" class="ctrl-btn" data-action="fullscreen" aria-label="Fullscreen">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9" /><polyline points="9 21 3 21 3 15" /><line x1="21" y1="3" x2="14" y2="10" /><line x1="3" y1="21" x2="10" y2="14" /></svg>
+                <button type="button" class="ctrl-btn" data-action="fullscreen" aria-label="Fullscreen 4 Free GitHub AI Tools">
+                  <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-fullscreen" /></svg>
                 </button>
               </div>
             </div>
             <div class="card-body">
               <h3 data-i18n="reel01Title">4 Free GitHub AI Tools</h3>
-              <p class="provenance-line" data-i18n="provEditorial">Original AI &amp; Dev Editorial Series</p>
-              <p class="card-desc" data-i18n="reel01Desc">
-                Tactile @rourke-style motion graphics covering Cline, Crawl4AI, Docling, and ComfyUI with Whisper-synced kinetic captions and crisp UI cuts.
-              </p>
-              <div class="spec-footer">
-                <span class="mono">9:16 · 1:04 · -14.0 LUFS</span>
-                <span class="spec-tools">HyperFrames · GSAP · Whisper · Kokoro</span>
+              <p class="provenance-line" data-i18n="provEditorial">Original editorial series</p>
+              <p class="card-desc" id="reel01-desc" data-i18n="reel01Desc">Cline, Crawl4AI, Docling, and ComfyUI explained through tactile code windows, kinetic captions, and crisp developer-tool UI.</p>
+              <div class="card-specs mono">
+                <span>9:16 · 1:04 · 30 fps</span>
+                <span>-14.1 LUFS · 720×1280</span>
               </div>
             </div>
           </article>
 
-          <!-- CARD 5: MOTION REEL #2 -->
-          <article class="reel-card" data-category="reels" data-player-card="reel02">
+          <article class="reel-card" data-player-card="reel02">
+            <div class="card-topline">
+              <span class="episode-number mono">Cinema 09</span>
+              <span class="card-category" data-i18n="categoryCreator">Creator stack</span>
+            </div>
             <div class="video-viewport ratio-9-16">
               <video
                 class="video-el"
                 src="./assets/media/reel02-local-creator-stack.mp4"
                 poster="./assets/media/reel02-local-creator-stack-poster.jpg"
+                width="720"
+                height="1280"
+                loading="lazy"
                 playsinline
                 preload="metadata"
+                data-player-title-key="reel02Title"
+                aria-label="4 Local Open-Source Creator Tools"
+                aria-describedby="reel02-desc"
               ></video>
-              <button type="button" class="center-play" data-action="play" aria-label="Play Local AI Creator Stack Reel">
-                <svg class="icon-play" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
-                <svg class="icon-pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
+              <button type="button" class="center-play" data-action="play" aria-label="Play 4 Local Open-Source Creator Tools">
+                <svg class="icon-play" width="26" height="26" aria-hidden="true"><use href="#icon-play" /></svg>
+                <svg class="icon-pause" width="24" height="24" aria-hidden="true"><use href="#icon-pause" /></svg>
               </button>
               <div class="player-bar">
-                <button type="button" class="ctrl-btn" data-action="play" aria-label="Play or pause">
-                  <svg class="icon-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
-                  <svg class="icon-pause" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
+                <button type="button" class="ctrl-btn" data-action="play" aria-label="Play or pause 4 Local Open-Source Creator Tools">
+                  <svg class="icon-play" width="15" height="15" aria-hidden="true"><use href="#icon-play" /></svg>
+                  <svg class="icon-pause" width="15" height="15" aria-hidden="true"><use href="#icon-pause" /></svg>
                 </button>
-                <input type="range" class="seek-bar" min="0" max="100" step="0.1" value="0" aria-label="Seek timeline" />
+                <input type="range" class="seek-bar" min="0" max="1000" step="1" value="0" aria-label="Seek 4 Local Open-Source Creator Tools" />
                 <span class="timecode mono" data-timecode>0:00 / 1:04</span>
-                <button type="button" class="ctrl-btn" data-action="mute" aria-label="Toggle sound">
-                  <svg class="icon-vol-on" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><path d="M15.54 8.46a5 5 0 0 1 0 7.07" /><path d="M19.07 4.93a10 10 0 0 1 0 14.14" /></svg>
-                  <svg class="icon-vol-off" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><line x1="23" y1="9" x2="17" y2="15" /><line x1="17" y1="9" x2="23" y2="15" /></svg>
+                <button type="button" class="ctrl-btn" data-action="mute" aria-label="Mute 4 Local Open-Source Creator Tools">
+                  <svg class="icon-vol-on" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-volume" /></svg>
+                  <svg class="icon-vol-off" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-muted" /></svg>
                 </button>
-                <button type="button" class="ctrl-btn" data-action="fullscreen" aria-label="Fullscreen">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9" /><polyline points="9 21 3 21 3 15" /><line x1="21" y1="3" x2="14" y2="10" /><line x1="3" y1="21" x2="10" y2="14" /></svg>
+                <button type="button" class="ctrl-btn" data-action="fullscreen" aria-label="Fullscreen 4 Local Open-Source Creator Tools">
+                  <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-fullscreen" /></svg>
                 </button>
               </div>
             </div>
             <div class="card-body">
               <h3 data-i18n="reel02Title">4 Local Open-Source Creator Tools</h3>
-              <p class="provenance-line" data-i18n="provEditorial">Original AI &amp; Dev Editorial Series</p>
-              <p class="card-desc" data-i18n="reel02Desc">
-                Code-rendered motion reel covering Whisper.cpp, Kokoro ONNX TTS, yt-dlp, and LosslessCut with millisecond SFX cues and tight safe-zone typography.
-              </p>
-              <div class="spec-footer">
-                <span class="mono">9:16 · 1:04 · -15.5 LUFS</span>
-                <span class="spec-tools">HyperFrames · GSAP · Kokoro ONNX</span>
+              <p class="provenance-line" data-i18n="provEditorial">Original editorial series</p>
+              <p class="card-desc" id="reel02-desc" data-i18n="reel02Desc">Whisper.cpp, Kokoro ONNX, yt-dlp, and LosslessCut connected into a local creator workflow with waveform motion and readable product beats.</p>
+              <div class="card-specs mono">
+                <span>9:16 · 1:04 · 30 fps</span>
+                <span>-15.6 LUFS · 720×1280</span>
               </div>
             </div>
           </article>
 
-          <!-- CARD 6: MOTION REEL #3 -->
-          <article class="reel-card" data-category="reels" data-player-card="reel03">
+          <article class="reel-card" data-player-card="reel03">
+            <div class="card-topline">
+              <span class="episode-number mono">Cinema 17</span>
+              <span class="card-category" data-i18n="categorySaas">SaaS infrastructure</span>
+            </div>
             <div class="video-viewport ratio-9-16">
               <video
                 class="video-el"
                 src="./assets/media/reel03-backend-api-tools.mp4"
                 poster="./assets/media/reel03-backend-api-tools-poster.jpg"
+                width="720"
+                height="1280"
+                loading="lazy"
                 playsinline
                 preload="metadata"
+                data-player-title-key="reel03Title"
+                aria-label="4 Open-Source Backend & API Tools"
+                aria-describedby="reel03-desc"
               ></video>
-              <button type="button" class="center-play" data-action="play" aria-label="Play Backend & API Tools Reel">
-                <svg class="icon-play" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
-                <svg class="icon-pause" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
+              <button type="button" class="center-play" data-action="play" aria-label="Play 4 Open-Source Backend & API Tools">
+                <svg class="icon-play" width="26" height="26" aria-hidden="true"><use href="#icon-play" /></svg>
+                <svg class="icon-pause" width="24" height="24" aria-hidden="true"><use href="#icon-pause" /></svg>
               </button>
               <div class="player-bar">
-                <button type="button" class="ctrl-btn" data-action="play" aria-label="Play or pause">
-                  <svg class="icon-play" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
-                  <svg class="icon-pause" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
+                <button type="button" class="ctrl-btn" data-action="play" aria-label="Play or pause 4 Open-Source Backend & API Tools">
+                  <svg class="icon-play" width="15" height="15" aria-hidden="true"><use href="#icon-play" /></svg>
+                  <svg class="icon-pause" width="15" height="15" aria-hidden="true"><use href="#icon-pause" /></svg>
                 </button>
-                <input type="range" class="seek-bar" min="0" max="100" step="0.1" value="0" aria-label="Seek timeline" />
+                <input type="range" class="seek-bar" min="0" max="1000" step="1" value="0" aria-label="Seek 4 Open-Source Backend & API Tools" />
                 <span class="timecode mono" data-timecode>0:00 / 0:57</span>
-                <button type="button" class="ctrl-btn" data-action="mute" aria-label="Toggle sound">
-                  <svg class="icon-vol-on" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><path d="M15.54 8.46a5 5 0 0 1 0 7.07" /><path d="M19.07 4.93a10 10 0 0 1 0 14.14" /></svg>
-                  <svg class="icon-vol-off" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><line x1="23" y1="9" x2="17" y2="15" /><line x1="17" y1="9" x2="23" y2="15" /></svg>
+                <button type="button" class="ctrl-btn" data-action="mute" aria-label="Mute 4 Open-Source Backend & API Tools">
+                  <svg class="icon-vol-on" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-volume" /></svg>
+                  <svg class="icon-vol-off" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-muted" /></svg>
                 </button>
-                <button type="button" class="ctrl-btn" data-action="fullscreen" aria-label="Fullscreen">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9" /><polyline points="9 21 3 21 3 15" /><line x1="21" y1="3" x2="14" y2="10" /><line x1="3" y1="21" x2="10" y2="14" /></svg>
+                <button type="button" class="ctrl-btn" data-action="fullscreen" aria-label="Fullscreen 4 Open-Source Backend & API Tools">
+                  <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-fullscreen" /></svg>
                 </button>
               </div>
             </div>
             <div class="card-body">
               <h3 data-i18n="reel03Title">4 Open-Source Backend &amp; API Tools</h3>
-              <p class="provenance-line" data-i18n="provEditorial">Original AI &amp; Dev Editorial Series</p>
-              <p class="card-desc" data-i18n="reel03Desc">
-                Fast-paced software explainer featuring FastAPI, Hono, Bun, and Bruno through tactile UI cards, digital click SFX, and broadcast-leveled narration.
-              </p>
-              <div class="spec-footer">
-                <span class="mono">9:16 · 0:57 · -14.0 LUFS</span>
-                <span class="spec-tools">HyperFrames · GSAP · Whisper · FFmpeg</span>
+              <p class="provenance-line" data-i18n="provEditorial">Original editorial series</p>
+              <p class="card-desc" id="reel03-desc" data-i18n="reel03Desc">FastAPI, Hono, Bun, and Bruno framed as a sharp product story: build, run, and test APIs through clean UI choreography and voice-led pacing.</p>
+              <div class="card-specs mono">
+                <span>9:16 · 0:57 · 30 fps</span>
+                <span>-14.0 LUFS · 720×1280</span>
               </div>
             </div>
           </article>
         </div>
-
-        <!-- FULL-WIDTH 16:9 WORKFLOW WALKTHROUGH CARD -->
-        <article id="walkthrough" class="walkthrough-card" data-category="workflow" data-player-card="workflow">
-          <div class="walkthrough-head">
-            <div>
-              <h3 data-i18n="wfTitle">2-Minute AI Production Workflow Walkthrough</h3>
-              <p class="provenance-line" data-i18n="provWalkthrough">Self-Produced Pipeline Demo · 16:9 Widescreen · Ukrainian Voiceover + English Visuals</p>
-            </div>
-            <div class="walkthrough-specs mono">16:9 · 2:00 · -14.7 LUFS</div>
-          </div>
-
-          <div class="video-viewport ratio-16-9">
-            <video
-              class="video-el"
-              src="./assets/media/workflow-walkthrough-2min.mp4"
-              poster="./assets/media/workflow-walkthrough-2min-poster.jpg"
-              playsinline
-              preload="metadata"
-            ></video>
-            <button type="button" class="center-play" data-action="play" aria-label="Play 2-Minute AI Production Workflow Walkthrough">
-              <svg class="icon-play" width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
-              <svg class="icon-pause" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
-            </button>
-            <div class="player-bar">
-              <button type="button" class="ctrl-btn" data-action="play" aria-label="Play or pause">
-                <svg class="icon-play" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5L8 5.5z" /></svg>
-                <svg class="icon-pause" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1" /><rect x="14" y="5" width="4" height="14" rx="1" /></svg>
-              </button>
-              <input type="range" class="seek-bar" min="0" max="100" step="0.1" value="0" aria-label="Seek timeline" />
-              <span class="timecode mono" data-timecode>0:00 / 2:00</span>
-              <button type="button" class="ctrl-btn" data-action="mute" aria-label="Toggle sound">
-                <svg class="icon-vol-on" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><path d="M15.54 8.46a5 5 0 0 1 0 7.07" /><path d="M19.07 4.93a10 10 0 0 1 0 14.14" /></svg>
-                <svg class="icon-vol-off" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><line x1="23" y1="9" x2="17" y2="15" /><line x1="17" y1="9" x2="23" y2="15" /></svg>
-              </button>
-              <button type="button" class="ctrl-btn" data-action="fullscreen" aria-label="Fullscreen">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9" /><polyline points="9 21 3 21 3 15" /><line x1="21" y1="3" x2="14" y2="10" /><line x1="3" y1="21" x2="10" y2="14" /></svg>
-              </button>
-            </div>
-          </div>
-
-          <div class="walkthrough-footer">
-            <p class="card-desc" data-i18n="wfDesc">
-              Inside the actual production system: prompt architecture, character consistency plates, JSON-driven HyperFrames + GSAP timelines for 60-second hook swaps, automated -14 LUFS voice/SFX mixing, and contact-sheet visual QA.
-            </p>
-            <div class="spec-tools-inline">
-              <span class="mono">HyperFrames · GSAP · Nano Banana · Veo · Whisper · FFmpeg</span>
-            </div>
-          </div>
-        </article>
       </div>
     </section>
 
-    <!-- PIPELINE & ENGAGEMENT SECTION -->
-    <section id="pipeline" class="section pipeline-section">
+    <section id="craft" class="section craft-section" aria-labelledby="craft-title">
       <div class="wrap">
         <div class="section-head">
           <div class="section-head-copy">
-            <h2 data-i18n="pipelineTitle">From Creative Brief to Final MP4</h2>
-            <p class="section-lead" data-i18n="pipelineLead">
-              Repeatable code-assisted workflow built so hook swaps, copy revisions, and bilingual EN/UA renders take minutes instead of full timeline rebuilds.
-            </p>
+            <h2 id="craft-title" data-i18n="craftTitle">Built frame by frame.</h2>
+            <p class="section-lead" data-i18n="craftLead">A repeatable motion system for explaining complex products without losing pace, clarity, or personality.</p>
           </div>
+          <p class="section-meta mono" data-i18n="craftMeta">Script → motion → captions → mix</p>
         </div>
 
-        <ol class="stage-strip">
-          <li class="stage-item">
-            <span class="stage-step mono">01</span>
-            <h3 data-i18n="st1Title">Hook Matrix &amp; Shot Script</h3>
-            <p data-i18n="st1Desc">Break the offer into 3 distinct opening angles (story, contrarian UGC, clinical proof) with exact 2-second thumb-stop pacing.</p>
+        <ol class="craft-grid">
+          <li class="craft-item">
+            <span class="craft-step mono">01</span>
+            <h3 data-i18n="craft1Title">Editorial systems</h3>
+            <p data-i18n="craft1Desc">Utility-led scripts and shot logic that give every frame a job: orient, demonstrate, prove, or move forward.</p>
           </li>
-          <li class="stage-item">
-            <span class="stage-step mono">02</span>
-            <h3 data-i18n="st2Title">Visual Consistency Plates</h3>
-            <p data-i18n="st2Desc">Generate character sheets, product plates, and AI B-roll with locked lighting, framing, and safe margins before animation begins.</p>
+          <li class="craft-item">
+            <span class="craft-step mono">02</span>
+            <h3 data-i18n="craft2Title">Code-driven motion</h3>
+            <p data-i18n="craft2Desc">HyperFrames + GSAP timelines, tactile UI and terminal demos, with selective Blender cutaways when depth explains more.</p>
           </li>
-          <li class="stage-item">
-            <span class="stage-step mono">03</span>
-            <h3 data-i18n="st3Title">Code-Driven Motion &amp; Safe Zones</h3>
-            <p data-i18n="st3Desc">Assemble scenes in HyperFrames + GSAP so headlines, CTAs, and 3–5 opening hooks can be swapped cleanly via config.</p>
+          <li class="craft-item">
+            <span class="craft-step mono">03</span>
+            <h3 data-i18n="craft3Title">Caption sync</h3>
+            <p data-i18n="craft3Desc">Whisper-timed kinetic text, deliberate reading beats, and safe-zone typography built for small screens.</p>
           </li>
-          <li class="stage-item">
-            <span class="stage-step mono">04</span>
-            <h3 data-i18n="st4Title">-14 LUFS Mix &amp; Frame QA</h3>
-            <p data-i18n="st4Desc">Master EN/UA voiceover, SFX hits, and sidechain-ducked music to -14 LUFS, then audit contact sheets frame by frame before delivery.</p>
+          <li class="craft-item">
+            <span class="craft-step mono">04</span>
+            <h3 data-i18n="craft4Title">Voice-first mix</h3>
+            <p data-i18n="craft4Desc">Narration leads. SFX and music support. Broadcast-level loudness targeting around -14 LUFS keeps the story clear.</p>
           </li>
         </ol>
 
-        <div class="tracks-split">
-          <div class="track-col">
-            <h3 data-i18n="trackATitle">For In-House Teams &amp; Remote Roles</h3>
-            <p data-i18n="trackADesc">
-              Available for full-time or part-time remote AI Video Editor / Performance Creative Producer roles. Fluent English for US/EU DTC accounts, native Ukrainian, disciplined Slack/Discord handoffs, and ready for a paid or scoped test assignment.
-            </p>
-            <ul class="track-list">
-              <li data-i18n="trackA1">Meta Reels, TikTok &amp; YouTube Shorts (9:16 + 4:5 + 16:9)</li>
-              <li data-i18n="trackA2">Separate voice, SFX, and music stems for 1-round revisions</li>
-              <li data-i18n="trackA3">Custom agentic automation for fast weekly creative volume</li>
-            </ul>
-          </div>
-
-          <div class="track-col">
-            <h3 data-i18n="trackBTitle">For Performance &amp; Creative Agencies</h3>
-            <p data-i18n="trackBDesc">
-              White-label AI video &amp; motion graphics overflow partner. Send a brief or winning static angle and receive clean, editable 9:16 video variants ready for your client ad accounts with zero branding friction.
-            </p>
-            <ul class="track-list">
-              <li data-i18n="trackB1">Rapid hook-variant packs (3–5 opening hooks per body)</li>
-              <li data-i18n="trackB2">Spec-to-production creative prototyping before full shoots</li>
-              <li data-i18n="trackB3">Consistent -14 LUFS loudness and Meta UI safe-zone checks</li>
-            </ul>
-          </div>
+        <div class="provenance-note">
+          <span class="provenance-mark" aria-hidden="true">↳</span>
+          <p data-i18n="honestyNote">Original editorial productions. Product interfaces shown in the reels are illustrative demo UI, not client endorsements. No fabricated customers or performance claims.</p>
         </div>
       </div>
     </section>
@@ -678,40 +376,28 @@
   <footer id="contact" class="site-footer">
     <div class="wrap footer-inner">
       <div class="footer-lead">
-        <h2 data-i18n="contactTitle">Ready to Test a Creative Concept?</h2>
-        <p data-i18n="contactLead">
-          Send a product URL, brief, or role description directly. I respond with a concrete format breakdown and turnaround estimate.
-        </p>
+        <h2 data-i18n="contactTitle">Have a product worth explaining?</h2>
+        <p data-i18n="contactLead">Send the tool, workflow, or idea. I’ll reply with a clear motion direction, format, and next step.</p>
       </div>
 
       <div class="footer-actions">
         <a class="email-link" href="mailto:riazantsevivan123@gmail.com">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="2" y="4" width="20" height="16" rx="2" />
-            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-          </svg>
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-mail" /></svg>
           <span>riazantsevivan123@gmail.com</span>
         </a>
         <button type="button" class="btn btn-ghost btn-sm" id="copy-email-btn" data-email="riazantsevivan123@gmail.com">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="9" y="9" width="13" height="13" rx="2" />
-            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
-          </svg>
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-copy" /></svg>
           <span data-i18n="copyEmail">Copy Email</span>
         </button>
         <a class="btn btn-ghost btn-sm" href="../">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M19 12H5" />
-            <path d="M12 19l-7-7 7-7" />
-          </svg>
+          <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#icon-arrow-left" /></svg>
           <span data-i18n="backMainBtn">Back to Main Portfolio</span>
         </a>
+        <span id="copy-status" class="visually-hidden" aria-live="polite"></span>
       </div>
 
       <div class="footer-meta">
-        <p data-i18n="honestyNote">
-          Honest provenance: All skincare ads and the 30s agency reel are self-produced spec concepts created to demonstrate pipeline capability. Cinema-v3 reels are original editorial pieces. No third-party client endorsements or paid ROAS figures are claimed.
-        </p>
+        <p data-i18n="footerNote">Short-form tech motion · EN / UA · Available for product and creator-tool storytelling.</p>
         <p class="mono footer-copy">© 2026 Ivan Riazantsev</p>
       </div>
     </div>

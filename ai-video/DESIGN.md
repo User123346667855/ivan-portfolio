@@ -1,50 +1,96 @@
-# DESIGN.md — AI Video & Ad Creative Showreel Microsite
+# DESIGN.md — Short-Form Tech Motion Screening Room
 
-## 1. Surface Mode & Physical Scene
-- **Surface Mode:** `Experience` + `Persuade` — a dark screening-room portfolio where playable video artifacts lead immediately on the first viewport and the UI chrome recedes behind the work.
-- **Physical Scene:** Creative director's color-grading suite and mobile-first screening bay — calibrated deep obsidian surfaces so 9:16 vertical ad frames and studio-paper motion graphics pop with true tonal separation without glare or neon distraction.
-- **Target Audiences:**
-  - **Track A (Work.ua / Product Teams, `?lang=ua`):** Ukrainian hiring managers and performance leads evaluating AI video production fluency, speed, safe-zone discipline, and audio polish.
-  - **Track B (White-Label Agencies, default `EN`):** US/EU creative directors evaluating modular hook-testing speed, visual consistency, and ready-to-run deliverable hygiene.
-- **Primary Action:** Play the lead showreel immediately on Screen 1, filter by production format, and initiate a test-creative or role inquiry via `riazantsevivan123@gmail.com`.
+## 1. Intent
 
-## 2. Color System (Restrained Obsidian + Warm Ivory + Electric Signal)
-No purple/violet hues, no neon background glows, no gradient text, and no cream-card defaults.
+A bilingual EN/UA microsite for Ivan Riazantsev's short-form tech, SaaS, and creator motion reels. The page should read like a quiet screening room: the work leads, the interface stays out of the way, and every claim is grounded in original editorial production.
 
-| Token | Value | Role | Contrast Check |
-|---|---|---|---|
-| `--bg` | `#090A0C` | Primary obsidian screening canvas | Base |
-| `--surface` | `#111317` | Card body / structural container | 1.15x step |
-| `--surface-raised` | `#181B21` | Interactive control surface / phone bezel | 1.35x step |
-| `--border` | `#262A33` | Subtle 1px structural hairline | Crisp edge |
-| `--border-strong` | `#3A404D` | Hover / active non-accent hairline | Clear state |
-| `--ink` | `#F3EFE6` | Primary warm ivory typography | `17.4:1` on `--bg` |
-| `--ink-muted` | `#A9A49A` | Secondary warm stone copy | `7.9:1` on `--bg` |
-| `--ink-dim` | `#847F76` | Tertiary metadata / spec labels | `4.9:1` on `--surface` |
-| `--accent` | `#C8F35B` | Subtle electric citron signal (primary CTA, active play state, focus ring, timeline progress) | `14.8:1` on `--bg` |
-| `--accent-ink` | `#090A0C` | Ink placed on `--accent` surfaces | `14.8:1` on `--accent` |
+**Audience:** developers, product teams, SaaS founders, creator-tool teams, and creative leads who need crisp motion explanation rather than advertising pastiche.
 
-## 3. Typography (Verified EN + UA Cyrillic Coverage)
-- **Display & UI Sans:** `Manrope` (`400`, `500`, `600`, `700`, `800`) — loaded from Google Fonts with verified `cyrillic`, `cyrillic-ext`, `latin`, and `latin-ext` subsets (full Ukrainian `Є`, `І`, `Ї`, `Ґ` glyph parity).
-  - `h1`: `clamp(2.25rem, 4vw, 3.65rem)`, weight `800`, line-height `1.04`, tracking `-0.035em`.
-  - `h2`: `clamp(1.65rem, 2.5vw, 2.35rem)`, weight `700`, line-height `1.12`, tracking `-0.025em`.
-  - `h3`: `1.125rem`, weight `700`, line-height `1.28`, tracking `-0.015em`.
-  - Body: `1rem` (`16px`), weight `400`, line-height `1.6`, max measure `64ch`.
-- **Technical Measurements Only:** `JetBrains Mono` (`400`, `500`) — strictly restricted to real numerical/technical readouts (timecodes `0:32`, resolutions `9:16`, loudness `-14.0 LUFS`, frame rates `30fps`) with `font-variant-numeric: tabular-nums`. Never used as decorative copy.
+**Primary action:** play a reel, then start a conversation at `riazantsevivan123@gmail.com`.
 
-## 4. First Viewport & Layout Rhythm
-- **Screen 1 (`1440×900`):** Single-row 64px top bar (`Ivan Riazantsev` + `← Main Portfolio`, section anchors, `EN / UA` switcher, contact CTA) over an asymmetric 2-column screening stage:
-  - Left column: Direct `h1` (zero eyebrow/kicker above heading), 2-line factual summary, 3-item instant Screening Queue switcher (`30s Agency Spec Showreel`, `Pixar 3D Barrier Story`, `4 Free GitHub AI Tools`), primary + secondary CTAs, and one-line inline technical baseline.
-  - Right column: Commandingly framed playable `9:16` phone viewport (`aspect-ratio: 9/16`, sized to fit completely above the fold at `900px` viewport height) with sharp poster, play/pause, seek bar, timecode, mute/unmute, and fullscreen controls.
-- **Catalog (`#catalog`):** Category filter tabs (`All`, `DTC Performance Ads`, `Dynamic Motion Reels`, `Workflow Walkthrough`) orchestrating zero-orphan layouts across every filter state:
-  - Featured full-width 2-column showcase card for the `30s Agency Spec Showreel` (`9:16` player + 3-hook beat breakdown).
-  - Balanced 3-column desktop grid (`1` col mobile, `2` col tablet, `3` col desktop) for the 3 DTC Skincare Spec Ads and 3 Cinema-v3 Dynamic Motion Reels.
-  - Full-width `16:9` widescreen cinema screening card for the `2-Minute AI Production Workflow Walkthrough`.
-- **Pipeline & Collaboration (`#pipeline`):** Concise 4-stage sequential production chain (real workflow order) + 2-column honest engagement breakdown (Track A In-House/Remote Roles vs. Track B White-Label Agency Partner).
-- **Footer (`#contact`):** Direct email (`riazantsevivan123@gmail.com`) with one-click copy, back-link (`../`), and explicit spec/original provenance note.
+**Publication set:** three original Cinema-v3 editorial reels:
+1. `reel01-github-ai-tools` — 4 Free GitHub AI Tools.
+2. `reel02-local-creator-stack` — 4 Local Open-Source Creator Tools.
+3. `reel03-backend-api-tools` — 4 Open-Source Backend & API Tools.
 
-## 5. Motion, Controls & Accessibility Floor
-- **Video Hygiene:** Every `<video>` carries a crisp extracted high-contrast `.jpg` poster (never black frame 0), `playsinline`, `preload="metadata"`, and `-movflags +faststart`. Playing one video automatically pauses all others.
-- **Custom Controls:** Unified SVG icon set (`1.75px` stroke, zero emoji icons) providing Play/Pause, click/drag timeline scrub, Mute/Unmute, and native Fullscreen toggle.
-- **Browser Surfaces:** Themed `::selection`, custom slim dark scrollbars, high-contrast `:focus-visible` rings (`2px solid #C8F35B`, `outline-offset: 3px`), explicit `[hidden] { display: none !important; }`, and `@media (prefers-reduced-motion: reduce)` compliance.
-- **Bans Enforced:** Zero eyebrows/kickers above headings, zero gradient text, zero left-border accent bars, zero nested cards, zero fake client logos or ROAS figures, zero horizontal overflow (`0px` at `1440px` and `390px`).
+The structure is deliberately ready for three additional Cinema-v4 reels without redesigning the page.
+
+## 2. Approaches Considered
+
+- **Editorial screening room — selected.** A strong typographic introduction, one large hero player, three-work selector, and a balanced three-card grid. It gives three works enough visual weight and scales cleanly to six.
+- **Video wall.** More thumbnails above the fold, but it makes the current set feel sparse and turns the page into a feed.
+- **Case-study tunnel.** Useful for long breakdowns, but it hides the actual reels behind navigation and overstates the available material.
+
+## 3. Visual System
+
+| Token | Value | Role |
+|---|---|---|
+| `--bg` | `#090A0C` | Screening-room canvas |
+| `--surface` | `#101216` | Reel cards and structural panels |
+| `--surface-raised` | `#181C21` | Controls and hover surfaces |
+| `--border` | `#272B33` | Hairline structure |
+| `--border-strong` | `#414855` | Active and interactive edges |
+| `--ink` | `#F4F2EC` | Primary typography |
+| `--ink-muted` | `#B1B0AA` | Body and secondary typography |
+| `--ink-dim` | `#94938D` | Technical metadata |
+| `--accent` | `#C8F35B` | Active selection, focus, play state |
+| `--accent-ink` | `#090A0C` | Text on accent surfaces |
+
+No gradient text, decorative glow, fake client logos, invented metrics, or stock imagery. Sharp 10–16 px corner radii keep the interface editorial rather than toy-like.
+
+## 4. Typography
+
+- **Manrope** for display and UI: weights 400, 500, 600, 700, 800; Cyrillic-safe Google Fonts request including Ukrainian glyphs.
+- **JetBrains Mono** for actual measurements only: episode numbers, aspect ratio, duration, frame rate, and loudness.
+- Fluid type uses `clamp()` with `rem` bounds. Paragraphs stay near 60–68 characters; headings use balanced wrapping.
+
+## 5. First Viewport
+
+At 1440×900, a compact header sits above an asymmetric two-column composition:
+
+- **Left:** direct `h1` — “Short-Form Tech, SaaS & Creator Motion Reels” — followed by a concise positioning paragraph, four capability cues, two CTAs, and the three-reel screening selector.
+- **Right:** one 9:16 custom player in a restrained device frame, with the active title, episode number, and measured technical metadata below it.
+
+The hero player begins with `reel01-github-ai-tools`. Selecting another reel changes its source and poster without adding or removing DOM.
+
+## 6. Showcase Grid
+
+`#work` contains exactly three equal-weight reel cards. Each card has:
+
+- A real 720×1280 MP4 with its matching extracted poster.
+- A custom HTML5 control bar: play/pause, seek, timecode, mute, fullscreen.
+- Episode number, English/Ukrainian title, concise craft description, and technical metadata.
+- `loading="lazy"`, explicit `width`/`height`, and `preload="metadata"` for offscreen players.
+
+The CSS grid uses three explicit desktop columns, two tablet columns, and one mobile column. Future Cinema-v4 cards can be appended in source order; the player and translation setup are data-driven.
+
+## 7. Craft Story
+
+A four-step strip explains the actual production language:
+
+1. **Editorial systems** — sharp utility-led scripts and shot logic.
+2. **Code-driven motion** — HyperFrames + GSAP timelines, tactile UI/terminal demos, selective Blender cutaways.
+3. **Caption sync** — Whisper-timed kinetic text with deliberate safe zones.
+4. **Voice-first mix** — narration led, SFX supported, broadcast target around -14 LUFS.
+
+## 8. Interaction & Accessibility
+
+- EN/UA switcher supports `?lang=ua`, updates `document.documentElement.lang`, title, description, copy, ARIA labels, and URL state.
+- Hero selection uses native buttons with `aria-pressed`, not a falsely implemented tab pattern.
+- Custom controls are native buttons and a labeled range input with visible focus states.
+- Playing one video pauses every other video.
+- Poster and source paths are relative; all links and media remain local except the font request.
+- Skip link, semantic landmarks, one `h1`, ordered headings, reduced-motion handling, and high-contrast focus rings are mandatory.
+- Copy Email uses the Clipboard API with a manual-selection fallback and a polite live status.
+
+## 9. Honest Provenance
+
+These are original editorial productions. Product interfaces shown inside the reels are illustrative demo UI, not claims of client work or endorsements. No fabricated customers, paid campaigns, performance figures, or third-party logos are presented as portfolio evidence.
+
+## 10. Verification
+
+- `node --check app.js`
+- Case-insensitive forbidden-reference scan across the complete project.
+- Media decode and poster-dimension checks.
+- `design-gate` exit 0 with desktop/mobile visual inspection.
+- Check EN and UA layouts, language state, all three hero sources, playback controls, copy feedback, and absence of broken media.
