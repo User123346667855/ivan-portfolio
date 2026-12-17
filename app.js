@@ -344,7 +344,7 @@ const PRESETS = {
 (function initPortfolio() {
   'use strict';
 
-  let currentLang = 'ua';
+  let currentLang = 'en';
   let currentPreset = 'eu';
   let specimenMode = 'after';
 
@@ -521,7 +521,8 @@ const PRESETS = {
   }
 
   function setLang(lang) {
-    currentLang = I18N[lang] ? lang : 'ua';
+    const normalized = lang === 'uk' ? 'ua' : lang;
+    currentLang = I18N[normalized] ? normalized : 'en';
     document.documentElement.lang = currentLang === 'ua' ? 'uk' : currentLang;
     const dict = I18N[currentLang];
     if (dict.page_title) document.title = dict.page_title;
@@ -624,7 +625,8 @@ const PRESETS = {
   });
 
   applyConfigLinks();
-  setLang('ua');
+  const initialLang = new URLSearchParams(window.location.search).get('lang') || 'en';
+  setLang(initialLang);
   renderSpecimen();
   renderDemo();
 })();
