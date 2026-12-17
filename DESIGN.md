@@ -1,10 +1,10 @@
 # DESIGN.md — FASTSTACK.DATA Portfolio
 
 ## Direction Contract
-- **Surface Mode:** Persuade + Experience (freelance data/web deliverables + 9:16 Reels editing showcase).
+- **Surface Mode:** Persuade + Experience (freelance data/web deliverables + Dev/AI Motion Reels showcase).
 - **Audience & Primary Job:** E-commerce founders, agency leads, and creators arriving from Useme, Freelancehunt, Reddit, Telegram, and email pitches (`/` for Excel/CSV cleanup, sourced catalogs, HTML5/JS widgets; `#reels` for 9:16 Reels/Shorts/TikTok editing).
 - **Primary Conversion Action:** Send a sample file or brief via verified direct email (`riazantsevivan123@gmail.com`), settle via verified Useme contractor profile (`https://useme.com/en/roles/contractor/735232/`), or copy the structured trilingual brief.
-- **Thesis (What This Page Owns & Refuses):** Refuses warm-beige AI default cards, uppercase eyebrows, system `Segoe UI`, and static faux-terminal fluff. Leads immediately above the fold with a live interactive Before → After Spreadsheet Specimen demonstrating preserved leading-zero SKUs, Cyrillic integrity, and neutralized Excel formulas — followed by a hairline architectural pricing ledger, live in-browser CSV/Markdown cleaner, and a dedicated Deep Obsidian (`#0B101B`) Cinema Screening Room for the two playable 1080×1920 9:16 Reels with extracted still posters.
+- **Thesis (What This Page Owns & Refuses):** Refuses warm-beige AI default cards, uppercase eyebrows, system `Segoe UI`, and static faux-terminal fluff. Leads immediately above the fold with a live interactive Before → After Spreadsheet Specimen demonstrating preserved leading-zero SKUs, Cyrillic integrity, and neutralized Excel formulas — followed by a hairline architectural pricing ledger, live in-browser CSV/Markdown cleaner, and a dedicated Deep Obsidian (`#0B101B`) Cinema Screening Room showcasing Ivan's latest high-craft Dev/AI Motion Reels (kinetic UI and code-rendered motion, hosted in `./ai-video/`).
 
 ## Palette (Committed Dual-Surface Studio)
 - **Daylight Paper Ground:** `#F3F5F8` (cool architectural alabaster, never warm cream/beige)
