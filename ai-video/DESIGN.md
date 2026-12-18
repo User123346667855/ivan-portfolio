@@ -2,18 +2,18 @@
 
 ## 1. Intent
 
-A bilingual EN/UA microsite for Ivan Riazantsev's short-form tech, SaaS, and creator motion reels. The page should read like a quiet screening room: the work leads, the interface stays out of the way, and every claim is grounded in original editorial production.
+A trilingual EN/UA/RU microsite for Ivan Riazantsev's short-form tech, SaaS, and creator motion reels. The page should read like a quiet screening room: the work leads, the interface stays out of the way, and every claim is grounded in original editorial production.
 
 **Audience:** developers, product teams, SaaS founders, creator-tool teams, and creative leads who need crisp motion explanation rather than advertising pastiche.
 
 **Primary action:** play a reel, then start a conversation at `riazantsevivan123@gmail.com`.
 
-**Publication set:** three original Cinema-v3 editorial reels:
+**Publication set:** three original Cinema-v5 editorial reels:
 1. `reel01-github-ai-tools` — 4 Free GitHub AI Tools.
 2. `reel02-local-creator-stack` — 4 Local Open-Source Creator Tools.
 3. `reel03-backend-api-tools` — 4 Open-Source Backend & API Tools.
 
-The structure is deliberately ready for three additional Cinema-v4 reels without redesigning the page.
+The structure is deliberately ready for additional Cinema-v5 reels without redesigning the page.
 
 ## 2. Approaches Considered
 
@@ -57,25 +57,25 @@ The hero player begins with `reel01-github-ai-tools`. Selecting another reel cha
 
 `#work` contains exactly three equal-weight reel cards. Each card has:
 
-- A real 720×1280 MP4 with its matching extracted poster.
+- A real 1080×1920 MP4 with its matching extracted poster.
 - A custom HTML5 control bar: play/pause, seek, timecode, mute, fullscreen.
-- Episode number, English/Ukrainian title, concise craft description, and technical metadata.
+- Episode number, EN/UA/RU title, concise craft description, and technical metadata.
 - `loading="lazy"`, explicit `width`/`height`, and `preload="metadata"` for offscreen players.
 
-The CSS grid uses three explicit desktop columns, two tablet columns, and one mobile column. Future Cinema-v4 cards can be appended in source order; the player and translation setup are data-driven.
+The CSS grid uses three explicit desktop columns, two tablet columns, and one mobile column. Future Cinema-v5 cards can be appended in source order; the player and translation setup are data-driven.
 
 ## 7. Craft Story
 
 A four-step strip explains the actual production language:
 
 1. **Editorial systems** — sharp utility-led scripts and shot logic.
-2. **Code-driven motion** — HyperFrames + GSAP timelines, tactile UI/terminal demos, selective Blender cutaways.
+2. **Code-driven motion** — HyperFrames + deterministic GSAP choreography, tactile screen-native product UI, and terminal demos built for clarity.
 3. **Caption sync** — Whisper-timed kinetic text with deliberate safe zones.
-4. **Voice-first mix** — narration led, SFX supported, broadcast target around -14 LUFS.
+4. **Voice-first mix** — natural studio voiceover led, SFX supported, broadcast mastering at -14.1 LUFS.
 
 ## 8. Interaction & Accessibility
 
-- EN/UA switcher supports `?lang=ua`, updates `document.documentElement.lang`, title, description, copy, ARIA labels, and URL state.
+- EN/UA/RU switcher supports `?lang=ua` and `?lang=ru`, updates `document.documentElement.lang`, title, description, copy, ARIA labels, and URL state.
 - Hero selection uses native buttons with `aria-pressed`, not a falsely implemented tab pattern.
 - Custom controls are native buttons and a labeled range input with visible focus states.
 - Playing one video pauses every other video.
@@ -93,4 +93,4 @@ These are original editorial productions. Product interfaces shown inside the re
 - Case-insensitive forbidden-reference scan across the complete project.
 - Media decode and poster-dimension checks.
 - `design-gate` exit 0 with desktop/mobile visual inspection.
-- Check EN and UA layouts, language state, all three hero sources, playback controls, copy feedback, and absence of broken media.
+- Check EN, UA, and RU layouts, language state, all three hero sources, playback controls, copy feedback, and absence of broken media.

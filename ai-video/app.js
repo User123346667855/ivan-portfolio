@@ -7,33 +7,33 @@
     reel01: {
       src: './assets/media/reel01-github-ai-tools.mp4',
       poster: './assets/media/reel01-github-ai-tools-poster.jpg',
-      duration: '1:04',
-      episode: 'Cinema 01',
+      duration: '0:41',
+      episode: 'Cinema-v5 01',
       titleKey: 'reel01Title',
-      loudness: '-14.07 LUFS'
+      loudness: '-14.1 LUFS'
     },
     reel02: {
       src: './assets/media/reel02-local-creator-stack.mp4',
       poster: './assets/media/reel02-local-creator-stack-poster.jpg',
-      duration: '1:04',
-      episode: 'Cinema 09',
+      duration: '0:40',
+      episode: 'Cinema-v5 02',
       titleKey: 'reel02Title',
-      loudness: '-14.04 LUFS'
+      loudness: '-14.1 LUFS'
     },
     reel03: {
       src: './assets/media/reel03-backend-api-tools.mp4',
       poster: './assets/media/reel03-backend-api-tools-poster.jpg',
-      duration: '0:57',
-      episode: 'Cinema 17',
+      duration: '0:44',
+      episode: 'Cinema-v5 03',
       titleKey: 'reel03Title',
-      loudness: '-14.01 LUFS'
+      loudness: '-14.1 LUFS'
     }
   };
 
   const I18N = {
     en: {
       pageTitle: 'Ivan Riazantsev | Short-Form Tech Motion Reels',
-      pageDesc: 'Original short-form tech, SaaS, and creator motion reels by Ivan Riazantsev. Code-driven UI, terminal, and product storytelling with Whisper-synced captions and voice-first sound.',
+      pageDesc: 'Original short-form tech, SaaS, and creator motion reels by Ivan Riazantsev. Screen-native product UI motion, deterministic GSAP choreography, Whisper-synced captions, studio voiceover, and -14.1 LUFS mastering.',
       skip: 'Skip to selected work',
       brandName: 'Ivan Riazantsev',
       backPortfolio: 'Main Portfolio',
@@ -45,12 +45,12 @@
       languageLabel: 'Language',
       headerCta: 'Discuss a reel',
       heroTitle: 'Short-Form Tech, SaaS & Creator Motion Reels',
-      heroLead: 'Code-driven motion for software, AI tools, and creator products. Crisp UI and terminal demos, selective 3D cutaways, Whisper-synced captions, and a voice-first sound mix.',
+      heroLead: 'Code-driven motion for software, AI tools, and creator products. Screen-native product UI motion, terminal demos, Whisper-synced captions, and natural studio voiceover.',
       capabilitiesLabel: 'Production capabilities',
       capability1: 'HyperFrames + GSAP',
       capability2: 'UI + terminal demos',
       capability3: 'Whisper-synced captions',
-      capability4: 'Voice-first -14 LUFS mix',
+      capability4: 'Studio voice · -14.1 LUFS',
       heroPrimaryCta: 'Watch the reels',
       heroSecondaryCta: 'Start a project',
       selectorTitle: 'Screening room',
@@ -61,17 +61,17 @@
       reel02Short: 'Creator stack · Local workflows',
       reel03Title: '4 Open-Source Backend & API Tools',
       reel03Short: 'SaaS infrastructure · Product motion',
-      heroBaseline: '3 original reels · 9:16 · 30 fps · EN / UA',
+      heroBaseline: '3 original reels · 9:16 · 30 fps · EN / UA / RU',
       nowScreening: 'Now screening',
       workTitle: 'Three reels. One visual system.',
-      workLead: 'Original Cinema-v4 editorials built around useful software, selective Blender 3D cutaways, precise motion, and voice-first sound.',
+      workLead: 'Original Cinema-v5 editorials built around useful software, screen-native product UI, precise motion, and natural studio voiceover.',
       workMeta: 'Selected work / 01—03',
       categoryDev: 'Developer tools',
       categoryCreator: 'Creator stack',
       categorySaas: 'SaaS infrastructure',
       provEditorial: 'Original editorial series',
       reel01Desc: 'Cline, Crawl4AI, Docling, and ComfyUI explained through tactile code windows, kinetic captions, and crisp developer-tool UI.',
-      reel02Desc: 'Whisper.cpp, Kokoro ONNX, yt-dlp, and LosslessCut connected into a local creator workflow with waveform motion and readable product beats.',
+      reel02Desc: 'Whisper.cpp, Kokoro-82M, yt-dlp, and LosslessCut connected into a local creator workflow with waveform motion and readable product beats.',
       reel03Desc: 'FastAPI, Hono, Bun, and Bruno framed as a sharp product story: build, run, and test APIs through clean UI choreography and voice-led pacing.',
       craftTitle: 'Built frame by frame.',
       craftLead: 'A repeatable motion system for explaining complex products without losing pace, clarity, or personality.',
@@ -79,11 +79,11 @@
       craft1Title: 'Editorial systems',
       craft1Desc: 'Utility-led scripts and shot logic that give every frame a job: orient, demonstrate, prove, or move forward.',
       craft2Title: 'Code-driven motion',
-      craft2Desc: 'HyperFrames + GSAP timelines, tactile UI and terminal demos, with selective Blender cutaways when depth explains more.',
+      craft2Desc: 'HyperFrames + deterministic GSAP choreography, tactile screen-native UI and terminal demos, and product-led motion built for clarity.',
       craft3Title: 'Caption sync',
       craft3Desc: 'Whisper-timed kinetic text, deliberate reading beats, and safe-zone typography built for small screens.',
       craft4Title: 'Voice-first mix',
-      craft4Desc: 'Narration leads. SFX and music support. Broadcast-level loudness targeting around -14 LUFS keeps the story clear.',
+      craft4Desc: 'Natural studio voiceover leads. SFX and music support. -14.1 LUFS mastering keeps the story clear.',
       honestyNote: 'Original editorial productions. Product interfaces shown in the reels are illustrative demo UI, not client endorsements. No fabricated customers or performance claims.',
       contactTitle: 'Have a product worth explaining?',
       contactLead: 'Send the tool, workflow, or idea. I’ll reply with a clear motion direction, format, and next step.',
@@ -91,7 +91,7 @@
       copiedEmail: 'Copied',
       copyFailed: 'Copy failed',
       backMainBtn: 'Back to Main Portfolio',
-      footerNote: 'Short-form tech motion · EN / UA · Available for product and creator-tool storytelling.',
+      footerNote: 'Short-form tech motion · EN / UA / RU · Available for product and creator-tool storytelling.',
       play: 'Play',
       pause: 'Pause',
       playPause: 'Play or pause',
@@ -103,7 +103,7 @@
     },
     ua: {
       pageTitle: 'Іван Рязанцев | Короткі tech-моушн-рілзи',
-      pageDesc: 'Оригінальні короткі tech-, SaaS- і creator-моушн-рілзи Івана Рязанцева. Кодовий UI, термінальні та продуктові історії з титрами за Whisper і голосовим міксом.',
+      pageDesc: 'Оригінальні короткі tech-, SaaS- і creator-моушн-рілзи Івана Рязанцева. Нативний продуктовий UI-моушн, детермінована GSAP-хореографія, титри за Whisper, студійна озвучка та мастеринг -14.1 LUFS.',
       skip: 'Перейти до вибраних робіт',
       brandName: 'Іван Рязанцев',
       backPortfolio: 'Головне портфоліо',
@@ -115,12 +115,12 @@
       languageLabel: 'Мова',
       headerCta: 'Обговорити рілз',
       heroTitle: 'Короткі моушн-рілзи про tech, SaaS і creator-інструменти',
-      heroLead: 'Кодова моушн-графіка для софту, AI-інструментів і продуктів для авторів. Чіткі UI- та термінальні демо, вибіркові 3D-вставки, титри за Whisper і звук, у якому першим іде голос.',
+      heroLead: 'Кодова моушн-графіка для софту, AI-інструментів і продуктів для авторів. Нативний продуктовий UI-моушн, термінальні демо, титри за Whisper і природна студійна озвучка.',
       capabilitiesLabel: 'Можливості продакшну',
       capability1: 'HyperFrames + GSAP',
       capability2: 'UI + термінальні демо',
       capability3: 'Титри за Whisper',
-      capability4: 'Voice-first мікс -14 LUFS',
+      capability4: 'Студійний голос · -14.1 LUFS',
       heroPrimaryCta: 'Дивитися рілзи',
       heroSecondaryCta: 'Почати проєкт',
       selectorTitle: 'Кімната перегляду',
@@ -131,17 +131,17 @@
       reel02Short: 'Creator stack · локальні процеси',
       reel03Title: '4 open-source інструменти для Backend та API',
       reel03Short: 'SaaS-інфраструктура · продуктовий моушн',
-      heroBaseline: '3 оригінальні рілзи · 9:16 · 30 fps · EN / UA',
+      heroBaseline: '3 оригінальні рілзи · 9:16 · 30 fps · EN / UA / RU',
       nowScreening: 'Зараз на екрані',
       workTitle: 'Три рілзи. Одна візуальна система.',
-      workLead: 'Оригінальні редакційні серії Cinema-v4 про корисний софт, вибіркові 3D-вставки Blender, точний моушн і voice-first звук.',
+      workLead: 'Оригінальні редакційні серії Cinema-v5 про корисний софт, нативний продуктовий UI-моушн, точний моушн і природну студійну озвучку.',
       workMeta: 'Вибрані роботи / 01—03',
       categoryDev: 'Developer-інструменти',
       categoryCreator: 'Creator stack',
       categorySaas: 'SaaS-інфраструктура',
       provEditorial: 'Оригінальна редакційна серія',
       reel01Desc: 'Cline, Crawl4AI, Docling і ComfyUI — через тактильні кодові вікна, кінетичні титри та чистий developer-інтерфейс.',
-      reel02Desc: 'Whisper.cpp, Kokoro ONNX, yt-dlp і LosslessCut в одному локальному creator-процесі: рух хвиль, зрозумілі продуктові біти.',
+      reel02Desc: 'Whisper.cpp, Kokoro-82M, yt-dlp і LosslessCut в одному локальному creator-процесі: рух хвиль, зрозумілі продуктові біти.',
       reel03Desc: 'FastAPI, Hono, Bun і Bruno в чіткій продуктовій історії: створення, запуск і тестування API через UI-хореографію та голосовий темп.',
       craftTitle: 'Зібрано покадрово.',
       craftLead: 'Повторювана моушн-система для пояснення складних продуктів без втрати темпу, ясності й характеру.',
@@ -149,11 +149,11 @@
       craft1Title: 'Редакційна система',
       craft1Desc: 'Сценарій і логіка кадрів, де кожен має задачу: орієнтувати, демонструвати, доводити або рухати історію далі.',
       craft2Title: 'Кодовий моушн',
-      craft2Desc: 'Таймлайни HyperFrames + GSAP, тактильні UI- та термінальні демо й вибіркові Blender-вставки, коли глибина пояснює більше.',
+      craft2Desc: 'Таймлайни HyperFrames + детермінована GSAP-хореографія, тактильний нативний продуктовий UI, термінальні демо та продуктовий моушн для ясності.',
       craft3Title: 'Синхронні титри',
       craft3Desc: 'Кінетичний текст за таймінгом Whisper, вимірювані паузи для читання й типографіка в безпечних зонах.',
       craft4Title: 'Voice-first мікс',
-      craft4Desc: 'Голос веде історію. SFX і музика підтримують. Орієнтація на broadcast-рівень близько -14 LUFS тримає звук зрозумілим.',
+      craft4Desc: 'Природна студійна озвучка веде історію. SFX і музика підтримують. Мастеринг -14.1 LUFS тримає звук зрозумілим.',
       honestyNote: 'Оригінальні редакційні роботи. Інтерфейси продуктів у рілзах — ілюстративні демо UI, а не підтвердження співпраці з клієнтами. Жодних вигаданих клієнтів або показників.',
       contactTitle: 'Є продукт, який варто пояснити?',
       contactLead: 'Надішліть інструмент, процес чи ідею. Відповім із чітким моушн-напрямом, форматом і наступним кроком.',
@@ -161,7 +161,7 @@
       copiedEmail: 'Скопійовано',
       copyFailed: 'Не вдалося скопіювати',
       backMainBtn: 'До головного портфоліо',
-      footerNote: 'Короткі tech-моушн-рілзи · EN / UA · для продуктів і creator-інструментів.',
+      footerNote: 'Короткі tech-моушн-рілзи · EN / UA / RU · для продуктів і creator-інструментів.',
       play: 'Дивитися',
       pause: 'Пауза',
       playPause: 'Відтворити або поставити на паузу',
@@ -170,6 +170,76 @@
       fullscreen: 'На весь екран',
       seek: 'Перемотати',
       playerError: 'Не вдалося завантажити рілз. Спробуйте ще раз.'
+    },
+    ru: {
+      pageTitle: 'Иван Рязанцев | Короткие tech-моушн-рилзы',
+      pageDesc: 'Оригинальные короткие tech-, SaaS- и creator-моушн-рилзы Ивана Рязанцева. Кодовый UI, терминальные и продуктовые истории с субтитрами по Whisper и естественной студийной озвучкой.',
+      skip: 'Перейти к избранным работам',
+      brandName: 'Иван Рязанцев',
+      backPortfolio: 'Главное портфолио',
+      backPortfolioAria: 'Вернуться в главное портфолио',
+      navLabel: 'Основная навигация',
+      navWork: 'Работы',
+      navCraft: 'Подход',
+      navContact: 'Контакты',
+      languageLabel: 'Язык',
+      headerCta: 'Обсудить рилз',
+      heroTitle: 'Короткие моушн-рилзы про tech, SaaS и creator-инструменты',
+      heroLead: 'Кодовая моушн-графика для софта, AI-инструментов и продуктов для авторов. Нативный продуктовый UI-моушн, терминальные демо, субтитры по Whisper и естественная студийная озвучка.',
+      capabilitiesLabel: 'Возможности продакшена',
+      capability1: 'HyperFrames + GSAP',
+      capability2: 'UI + терминальные демо',
+      capability3: 'Субтитры по Whisper',
+      capability4: 'Студийный голос · -14.1 LUFS',
+      heroPrimaryCta: 'Смотреть рилзы',
+      heroSecondaryCta: 'Начать проект',
+      selectorTitle: 'Комната просмотра',
+      selectorHint: 'Выберите рилз',
+      reel01Title: '4 бесплатных GitHub AI-инструмента',
+      reel01Short: 'Developer-инструменты · кинетический UI',
+      reel02Title: '4 локальных open-source инструмента для авторов',
+      reel02Short: 'Creator stack · локальные процессы',
+      reel03Title: '4 open-source инструмента для Backend и API',
+      reel03Short: 'SaaS-инфраструктура · продуктовый моушн',
+      heroBaseline: '3 оригинальных рилза · 9:16 · 30 fps · EN / UA / RU',
+      nowScreening: 'Сейчас на экране',
+      workTitle: 'Три рилза. Одна визуальная система.',
+      workLead: 'Оригинальные редакционные серии Cinema-v5 о полезном софте, нативном продуктовом UI-моушне, точном моушне и естественной студийной озвучке.',
+      workMeta: 'Избранные работы / 01—03',
+      categoryDev: 'Developer-инструменты',
+      categoryCreator: 'Creator stack',
+      categorySaas: 'SaaS-инфраструктура',
+      provEditorial: 'Оригинальная редакционная серия',
+      reel01Desc: 'Cline, Crawl4AI, Docling и ComfyUI — через тактильные кодовые окна, кинетические субтитры и чистый developer-интерфейс.',
+      reel02Desc: 'Whisper.cpp, Kokoro-82M, yt-dlp и LosslessCut в одном локальном creator-процессе: движение волн и читабельные продуктовые блоки.',
+      reel03Desc: 'FastAPI, Hono, Bun и Bruno в четкой продуктовой истории: создание, запуск и тестирование API через UI-хореографию и голосовой темп.',
+      craftTitle: 'Собрано покадрово.',
+      craftLead: 'Повторяемая моушн-система для объяснения сложных продуктов без потери темпа, ясности и характера.',
+      craftMeta: 'Сценарий → моушн → субтитры → микс',
+      craft1Title: 'Редакционная система',
+      craft1Desc: 'Сценарий и логика кадров, где у каждого есть задача: ориентировать, демонстрировать, доказывать или двигать историю дальше.',
+      craft2Title: 'Кодовый моушн',
+      craft2Desc: 'Таймлайны HyperFrames + детерминированная GSAP-хореография, тактильный нативный продуктовый UI, терминальные демо и продуктовый моушн для ясности.',
+      craft3Title: 'Синхронные субтитры',
+      craft3Desc: 'Кинетический текст по таймингу Whisper, выверенные паузы для чтения и типографика в безопасных зонах.',
+      craft4Title: 'Voice-first микс',
+      craft4Desc: 'Естественная студийная озвучка ведет историю. SFX и музыка поддерживают. Мастеринг -14.1 LUFS держит звук понятным.',
+      honestyNote: 'Оригинальные редакционные работы. Интерфейсы продуктов в рилзах — иллюстративные демо UI, а не подтверждение сотрудничества с клиентами. Никаких выдуманных клиентов или показателей.',
+      contactTitle: 'Есть продукт, который стоит объяснить?',
+      contactLead: 'Пришлите инструмент, процесс или идею. Отвечу с четким моушн-направлением, форматом и следующим шагом.',
+      copyEmail: 'Скопировать email',
+      copiedEmail: 'Скопировано',
+      copyFailed: 'Не удалось скопировать',
+      backMainBtn: 'В главное портфолио',
+      footerNote: 'Короткие tech-моушн-рилзы · EN / UA / RU · для продуктов и creator-инструментов.',
+      play: 'Смотреть',
+      pause: 'Пауза',
+      playPause: 'Воспроизвести или поставить на паузу',
+      mute: 'Выключить звук',
+      unmute: 'Включить звук',
+      fullscreen: 'На весь экран',
+      seek: 'Перемотать',
+      playerError: 'Не удалось загрузить рилз. Попробуйте еще раз.'
     }
   };
 
@@ -253,7 +323,9 @@
         seek.value = String(Math.round(progress * 10));
         seek.style.setProperty('--progress', `${progress}%`);
       }
-      if (timecode) timecode.textContent = `${formatTime(current)} / ${formatTime(duration, true)}`;
+      const cardKey = card.dataset.playerCard;
+      const fallbackDur = cardKey === 'hero' ? HERO_REELS[currentHeroKey]?.duration : HERO_REELS[cardKey]?.duration;
+      if (timecode) timecode.textContent = `${formatTime(current)} / ${duration > 0 ? formatTime(duration, true) : (fallbackDur || '0:00')}`;
       updatePlayerLabels(card);
     }
 
@@ -376,11 +448,11 @@
   }
 
   function applyLanguage(language, syncUrl) {
-    const normalized = language === 'ua' || language === 'uk' ? 'ua' : 'en';
+    const normalized = language === 'ua' || language === 'uk' ? 'ua' : (language === 'ru' ? 'ru' : 'en');
     currentLang = normalized;
     const dict = I18N[normalized];
 
-    document.documentElement.lang = normalized === 'ua' ? 'uk' : 'en';
+    document.documentElement.lang = normalized === 'ua' ? 'uk' : normalized;
     document.title = dict.pageTitle;
     const description = document.querySelector('meta[name="description"]');
     if (description) description.setAttribute('content', dict.pageDesc);
@@ -410,8 +482,8 @@
     if (syncUrl && window.history && typeof window.history.replaceState === 'function') {
       try {
         const url = new URL(window.location.href);
-        if (normalized === 'ua') url.searchParams.set('lang', 'ua');
-        else url.searchParams.delete('lang');
+        if (normalized === 'en') url.searchParams.delete('lang');
+        else url.searchParams.set('lang', normalized);
         window.history.replaceState({}, '', url.toString());
       } catch (_) {}
     }
