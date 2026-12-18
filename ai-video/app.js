@@ -10,7 +10,7 @@
       duration: '1:04',
       episode: 'Cinema 01',
       titleKey: 'reel01Title',
-      loudness: '-14.1 LUFS'
+      loudness: '-14.07 LUFS'
     },
     reel02: {
       src: './assets/media/reel02-local-creator-stack.mp4',
@@ -18,7 +18,7 @@
       duration: '1:04',
       episode: 'Cinema 09',
       titleKey: 'reel02Title',
-      loudness: '-15.6 LUFS'
+      loudness: '-14.04 LUFS'
     },
     reel03: {
       src: './assets/media/reel03-backend-api-tools.mp4',
@@ -26,7 +26,7 @@
       duration: '0:57',
       episode: 'Cinema 17',
       titleKey: 'reel03Title',
-      loudness: '-14.0 LUFS'
+      loudness: '-14.01 LUFS'
     }
   };
 
@@ -64,7 +64,7 @@
       heroBaseline: '3 original reels · 9:16 · 30 fps · EN / UA',
       nowScreening: 'Now screening',
       workTitle: 'Three reels. One visual system.',
-      workLead: 'Original Cinema-v3 editorials built around useful software, precise motion, and sound that carries the story.',
+      workLead: 'Original Cinema-v4 editorials built around useful software, selective Blender 3D cutaways, precise motion, and voice-first sound.',
       workMeta: 'Selected work / 01—03',
       categoryDev: 'Developer tools',
       categoryCreator: 'Creator stack',
@@ -134,7 +134,7 @@
       heroBaseline: '3 оригінальні рілзи · 9:16 · 30 fps · EN / UA',
       nowScreening: 'Зараз на екрані',
       workTitle: 'Три рілзи. Одна візуальна система.',
-      workLead: 'Оригінальні редакційні серії Cinema-v3 про корисний софт, точний моушн і звук, що тримає історію.',
+      workLead: 'Оригінальні редакційні серії Cinema-v4 про корисний софт, вибіркові 3D-вставки Blender, точний моушн і voice-first звук.',
       workMeta: 'Вибрані роботи / 01—03',
       categoryDev: 'Developer-інструменти',
       categoryCreator: 'Creator stack',
